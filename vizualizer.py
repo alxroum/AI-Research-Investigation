@@ -39,10 +39,11 @@ def vizualize(data):
 
 class Visualizer:
 
-    def __init__(self, data, x_grid, y_grid):
+    def __init__(self, data_type, data, x_grid, y_grid):
         if x_grid <= 0 or y_grid <= 0:
             raise ValueError("x_grid, and y_grid must be positive")
 
+        self.__desc = data_type
         self.__batch_size = x_grid * y_grid
         self.__current_index = 0
         self.__ds = data
@@ -52,6 +53,38 @@ class Visualizer:
         self.__fig.subplots_adjust(bottom=0.12, hspace=0.65, wspace=0.15)
         self.__buttons = ()
 
+    def __description_columns(self, sample):
+        return [
+            key
+            for key in sample
+            if key in ("caption", "description")
+            or key.startswith("caption_")
+            or key.startswith("description_")
+        ]
+
+    def get_descriptions(self):
+        """Return all captions/descriptions, or an empty list for image-only data."""
+        if not self.__desc or not len(self.__ds):
+            return []
+
+        descriptions = []
+        for sample in self.__ds:
+            for column in self.__description_columns(sample):
+                description = sample[column]
+                if description is not None:
+                    descriptions.append(str(description))
+        return descriptions
+
+    def __display_description(self, sample):
+        if not self.__desc:
+            return None
+
+        for column in self.__description_columns(sample):
+            description = sample[column]
+            if description is not None:
+                return description
+        return None
+
 
     def update_plot(self, start_idx):
         for i, ax in enumerate(self.__axes.flat):
@@ -59,20 +92,25 @@ class Visualizer:
             idx = start_idx + i
             if idx < len(self.__ds):
                 sample = self.__ds[idx]
-                ax.imshow(sample["image"])
-                caption, fontsize = _caption_layout(
-                    sample["caption_0"], self.__axes.shape[1]
-                )
-                ax.text(
-                    0.5,
-                    -0.05,
-                    f"[{idx}] {caption}",
-                    transform=ax.transAxes,
-                    ha="center",
-                    va="top",
-                    fontsize=fontsize,
-                    clip_on=False,
-                )
+                if self.__desc:
+                    ax.imshow(sample["image"])
+                else:
+                    ax.imshow(sample)
+                description = self.__display_description(sample)
+                if description is not None:
+                    caption, fontsize = _caption_layout(
+                        description, self.__axes.shape[1]
+                    )
+                    ax.text(
+                        0.5,
+                        -0.05,
+                        f"[{idx}] {caption}",
+                        transform=ax.transAxes,
+                        ha="center",
+                        va="top",
+                        fontsize=fontsize,
+                        clip_on=False,
+                    )
             ax.axis("off")
 
         self.__fig.suptitle(
