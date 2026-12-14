@@ -63,7 +63,7 @@ class SentenceEncoder(nn.Module):
         self.output_projection = nn.Linear(hidden_dim, embed_dim)
 
     # forward method to compute embeddings for a batch of word indices
-    def forward(
+    def forward( 
         self,
         word_ids: Tensor,
         lengths: Optional[Tensor] = None,
@@ -171,7 +171,7 @@ class VisualSemanticAlignment(nn.Module):
         image_sentence_scores = max_region_scores.sum(dim=1)
         return image_sentence_scores
 
-    def ranking_loss(
+    def ranking_loss( # ranking_loss is a method that computes the bidirectional max-margin ranking loss for a batch of image-sentence pairs. It takes in region features, word IDs, and optional lengths, and returns the computed loss as a tensor.
         self,
         region_features: Tensor,
         word_ids: Tensor,
