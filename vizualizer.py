@@ -50,7 +50,15 @@ class Visualizer:
         self.__fig, self.__axes = plt.subplots(
             x_grid, y_grid, figsize=(14, max(10, x_grid * 3.25)), squeeze=False
         )
-        self.__fig.subplots_adjust(bottom=0.12, hspace=0.65, wspace=0.15)
+        caption_count = (
+            len(self.__description_columns(data[0]))
+            if data_type and len(data)
+            else 0
+        )
+        bottom_margin = min(0.36, 0.12 + max(0, caption_count - 1) * 0.035)
+        self.__fig.subplots_adjust(
+            bottom=bottom_margin, hspace=0.65, wspace=0.15
+        )
         self.__buttons = ()
 
     def __description_columns(self, sample):
@@ -75,15 +83,14 @@ class Visualizer:
                     descriptions.append(str(description))
         return descriptions
 
-    def __display_description(self, sample):
+    def __display_descriptions(self, sample):
         if not self.__desc:
-            return None
-
-        for column in self.__description_columns(sample):
-            description = sample[column]
-            if description is not None:
-                return description
-        return None
+            return []
+        return [
+            str(sample[column])
+            for column in self.__description_columns(sample)
+            if sample[column] is not None
+        ]
 
 
     def update_plot(self, start_idx):
@@ -96,15 +103,21 @@ class Visualizer:
                     ax.imshow(sample["image"])
                 else:
                     ax.imshow(sample)
-                description = self.__display_description(sample)
-                if description is not None:
-                    caption, fontsize = _caption_layout(
-                        description, self.__axes.shape[1]
-                    )
+                descriptions = self.__display_descriptions(sample)
+                if descriptions:
+                    captions = []
+                    line_count = 0
+                    for description in descriptions:
+                        caption, _ = _caption_layout(
+                            description, self.__axes.shape[1]
+                        )
+                        captions.append(caption)
+                        line_count += caption.count("\n") + 1
+                    fontsize = max(6, min(10, 10 - 0.3 * (line_count - 1)))
                     ax.text(
                         0.5,
                         -0.05,
-                        f"[{idx}] {caption}",
+                        f"[{idx}] " + "\n".join(captions),
                         transform=ax.transAxes,
                         ha="center",
                         va="top",

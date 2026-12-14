@@ -34,6 +34,31 @@ class VisualEncoder(nn.Module):
 ImageEncoder = VisualEncoder # create VisualEncoder object
 
 
+class VGG16FeatureExtractor(nn.Module):
+    """Extract frozen 4096-dimensional VGG16 features from images."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        from torchvision.models import VGG16_Weights, vgg16
+
+        weights = VGG16_Weights.DEFAULT
+        backbone = vgg16(weights=weights)
+        self.image_transform = weights.transforms()
+        self.network = nn.Sequential(
+            backbone.features,
+            backbone.avgpool,
+            nn.Flatten(),
+            backbone.classifier[0],
+            backbone.classifier[1],
+        )
+        self.network.requires_grad_(False)
+        self.network.eval()
+
+    def forward(self, images: Tensor) -> Tensor:
+        """Return one pretrained visual feature vector per image."""
+        return self.network(images)
+
+
 class SentenceEncoder(nn.Module):
     """Bidirectional word encoder from Section 3.1 of the paper."""
 
@@ -379,6 +404,7 @@ class MultimodalRNN(nn.Module):
         )
 
         generated = []
+        finished = torch.zeros(batch_size, dtype=torch.bool, device=device)
         visual_bias = self.visual_bias(visual_features)
         for timestep in range(max_length):
             words = self.embedding(tokens[:, -1])
@@ -389,8 +415,16 @@ class MultimodalRNN(nn.Module):
             )
             logits = self.output_projection(hidden)
             next_tokens = logits.argmax(dim=-1)
+            next_tokens = torch.where(
+                finished,
+                torch.full_like(next_tokens, self.pad_idx),
+                next_tokens,
+            )
             generated.append(next_tokens)
             tokens = torch.cat((tokens, next_tokens[:, None]), dim=1)
+            finished = finished | next_tokens.eq(end_idx)
+            if finished.all():
+                break
 
         generated_ids = torch.stack(generated, dim=1)
         return generated_ids

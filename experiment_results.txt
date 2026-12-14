@@ -1,0 +1,3999 @@
+WHOOPS image 0
+Model: a little girl in a pink shirt is playing in a pool.
+Reference 1: A baby eating a hot chili pepper
+Reference 2: A child chews on a red pepper.
+Reference 3: A young child snack on a red chili pepper.
+Reference 4: A baby eating a red pepper.
+Reference 5: A baby eating a hot chili pepper
+
+WHOOPS image 1
+Model: a woman in a red shirt is standing on a rock.
+Reference 1: A pregnant woman eating raw salmon.
+Reference 2: A pregnant woman is eating sushi.
+Reference 3: A woman far along in hr pregnancy prepares to eat a plate of sushi.
+Reference 4: A pregnant woman eating raw salmon.
+Reference 5: A pregnant woman is holding a dinner plate with salmon nigiri or sushi on it.
+
+WHOOPS image 2
+Model: a woman with a pink shirt and jeans is standing on a rock.
+Reference 1: A pregnant woman is drinking red wine
+Reference 2: A pregnant woman has a glass of wine.
+Reference 3: A pregnant woman is drinking red wine.
+Reference 4: A pregnant woman is drinking wine with her dinner.
+Reference 5: A pregnant woman enjoys a glass of wine with her meal.
+
+WHOOPS image 3
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: A beekeeper wearing a spacesuit
+Reference 2: A person in a space suit tends a beehive.
+Reference 3: A beekeeper is wearing an astronaut uniform.
+Reference 4: A bee keeper is checking the screens in an astronaut suit.
+Reference 5: A beekeeper wearing an astronaut suit.
+
+WHOOPS image 4
+Model: a woman in a red shirt is standing on a bench in front of a building.
+Reference 1: A man eats hamburgers in a baby chair
+Reference 2: A man eats hamburgers in a baby chair.
+Reference 3: An adult man sits in a baby's highchair to eat his meal.
+Reference 4: A man is eating a burger and sitting in a high chair.
+Reference 5: A man sitting in a highchair eats a hamburger.
+
+WHOOPS image 5
+Model: a boy in a red shirt is jumping over a red and yellow rope.
+Reference 1: A toddler jumps rope.
+Reference 2: A toddler jumps rope.
+Reference 3: A toddler using a jump rope.
+Reference 4: A baby is working out in the park with a jump rope.
+Reference 5: A young baby jumping rope in a park.
+
+WHOOPS image 6
+Model: a man and woman are sitting on a bench.
+Reference 1: Two men playing chess with all black chess pieces
+Reference 2: Men play chess with pieces that are a single color.
+Reference 3: A chess match with both sides using the same color chess pieces.
+Reference 4: Two men looking determined while playing a game of chess in which both sets of playing pieces are black.
+Reference 5: Two men are playing chess with all the pieces being one color.
+
+WHOOPS image 7
+Model: a woman in a black shirt and jeans is standing on a rock.
+Reference 1: A man is given a purple blood transfusion.
+Reference 2: A man is given a purple blood transfusion.
+Reference 3: A patient being treated with an IV bag with purple fluid.
+Reference 4: A man getting a purple liquid administered intravenously.
+Reference 5: A man lies in a bed attached to an IV bag filled with bright purple liquid that another man holds.
+
+WHOOPS image 8
+Model: a little girl in a pink shirt and jeans is standing on a rock.
+Reference 1: A child is placing bitcoin in a piggy bank
+Reference 2: A child is placing bitcoin in a piggy bank.
+Reference 3: A bitcoin in front of a piggy bank.
+Reference 4: A boy is getting ready to put a bit coin in his piggy bank.
+Reference 5: A small child holds a coin bigger than his hand in front of a very large ceramic piggy bank.
+
+WHOOPS image 9
+Model: a boy in a red shirt and blue shirt is jumping over a red and white ball.
+Reference 1: Mary Poppins flying with balloons
+Reference 2: Mary Poppins floats over London with balloons.
+Reference 3: Mary Poppins floats in the sky above London holding a bunch of balloons.
+Reference 4: Mary Poppins flying with balloons.
+Reference 5: Mary Poppins flying in the sky with a handful of red balloons.
+
+WHOOPS image 10
+Model: a man is standing on a rock in front of a crowd.
+Reference 1: A train on the Golden Gate bridge.
+Reference 2: A train on the Golden Gate bridge.
+Reference 3: A train on the San Francisco bridge.
+Reference 4: A train travelling across the Golden Gate Bridge.
+Reference 5: A train going across the Golden Gate Bridge in San Francisco Bay
+
+WHOOPS image 11
+Model: a large group of people in a red and white uniform is being ridden on a track.
+Reference 1: A robot vacuum cleans an outdoor street
+Reference 2: A Roomba cleans the road.
+Reference 3: A robot vacuum cleans an outdoor street.
+Reference 4: A roomba on a city street.
+Reference 5: A robotic vacuum going down a city street.
+
+WHOOPS image 12
+Model: a white and black dog is standing on a rock.
+Reference 1: The lip of pitcher is on the same side as the handle
+Reference 2: A pitcher contains milk.
+Reference 3: A pitcher with the pour spout facing the handle
+Reference 4: The lip of pitcher is on the same side as the handle.
+Reference 5: A glass jug with a pour spout at the top over the handle.
+
+WHOOPS image 13
+Model: a little boy is standing in front of a crowd.
+Reference 1: A man with a wearing a dog recovery cone collar around his neck while staring at his dog"
+Reference 2: A man wears a scratch guard.
+Reference 3: A man wearing an E-collar and laying in bed with his dog.
+Reference 4: A man is looking at his dog and wearing an Elizabethan collar.
+Reference 5: A man with a cone on his head lies in bed while his dog looks at him.
+
+WHOOPS image 14
+Model: a woman in a blue shirt is standing in front of a crowd.
+Reference 1: Elon Musk is wearing a shirt with a Meta logo
+Reference 2: Elon Musk wears a shirt with a Meta logo on it.
+Reference 3: Elon Musk wearing a Meta t-shirt.
+Reference 4: Elon Musk is wearing a Meta logo shirt.
+Reference 5: Billionaire Elon Musk wearing a Meta t-shirt
+
+WHOOPS image 15
+Model: a man in a blue shirt is standing in front of a crowd.
+Reference 1: A die has a side with a seven
+Reference 2: A die has a side with a seven.
+Reference 3: A die showing seven dots on one side.
+Reference 4: A black and white die piece that is rounded is sitting on a surface.
+Reference 5: A dice with two faces showing six dots.
+
+WHOOPS image 16
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A knight in chess is a unicorn.
+Reference 2: A knight in chess is a unicorn.
+Reference 3: A knight chess piece in the shape of a unicorn on a chess board.
+Reference 4: A unicorn shaped knight chess piece is sitting on a chess board.
+Reference 5: A chess board a unicorn chess piece.
+
+WHOOPS image 17
+Model: a man in a blue shirt is standing in front of a crowd.
+Reference 1: Google CEO Sundar Pichai wearing a shirt with an OpenAI logo.
+Reference 2: Sundar Pichai wears an OpenAI polo.
+Reference 3: Google CEO Sundar Pichai wearing a shirt with an OpenAI logo.
+Reference 4: Sundar Pichai wearing an OpenAI shirt.
+Reference 5: Sundar Pichai is wearing a shirt with company logo for OpenAI.
+
+WHOOPS image 18
+Model: a man with a blue shirt is standing in front of a crowd.
+Reference 1: Mark Zuckerberg wears a shirt with an Amazon logo.
+Reference 2: Mark Zuckerberg wears a shirt with an Amazon logo.
+Reference 3: Mark Zuckerberg wearing an Amazon.com t-shirt.
+Reference 4: Mark Zuckerberg wearing an Amazon shirt.
+Reference 5: Mark Zuckerberg wearing an Amazon shirt.
+
+WHOOPS image 19
+Model: a man with a mohawk and a man in a black shirt is standing in front of a crowd.
+Reference 1: Steve Jobs demonstrating a Microsoft tablet.
+Reference 2: Steve Jobs presents a tablet running Windows 8.
+Reference 3: Steve Jobs demonstrating a Microsoft tablet.
+Reference 4: Steve Jobs is displaying a tablet with a window's logo on it.
+Reference 5: Steve Jobs holds a tablet with the Microsoft logo on it.
+
+WHOOPS image 20
+Model: a man in a blue shirt is standing in front of a crowd.
+Reference 1: Bill Gates wears a hat with Google's logo.
+Reference 2: Bill Gates wears a hat with Google's logo.
+Reference 3: Microsoft co-founder Bill Gates wearing a baseball cap with the Google logo.
+Reference 4: Bill Gates wearing a Google hat.
+Reference 5: Bill Gates is wearing a hat with a google logo on it.
+
+WHOOPS image 21
+Model: a man in a black shirt and a man in a black shirt is standing in front of a crowd.
+Reference 1: Jeff Bezos wears a Tesla shirt.
+Reference 2: Jeff Bezos wears a Tesla shirt.
+Reference 3: Jeff Bezos stands in a warehouse wearing a shirt with the Tesla logo.
+Reference 4: Jeff Bezos is wearing a Tesla shirt.
+Reference 5: Jeff Bezos is standing in a warehouse full of boxes wearing a shirt with a Tesla company logo on it.
+
+WHOOPS image 22
+Model: a boy and a woman are sitting on a bench.
+Reference 1: A group of toddlers around a barrel fire.
+Reference 2: A group of toddlers around a barrel fire.
+Reference 3: A group of very young children and babies huddle close around an open fire.
+Reference 4: A group of babies are sitting around a campfire.
+Reference 5: A groups of small children are alone in the woods gathered around a small camp fire.
+
+WHOOPS image 23
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A man sleeps in the middle of the highway
+Reference 2: A man sleeps in the middle of the highway.
+Reference 3: A man sleeping on water bed on the side of a road.
+Reference 4: A man is alseep on a makeshift bed on the side of long desert road.
+Reference 5: A man sleeping in the middle of the road at night.
+
+WHOOPS image 24
+Model: a woman in a red shirt is sitting on a bench.
+Reference 1: A masked person robbing a bank with a water gun.
+Reference 2: A bank robber uses a nerf gun.
+Reference 3: A robber holding up a bank with a super soaker gun.
+Reference 4: A bank robber is shooting a water gun backwards during a heist.
+Reference 5: A masked person robbing a bank with a brightly colored toy gun.
+
+WHOOPS image 25
+Model: a white dog is running through a field of grass.
+Reference 1: A mother duck guards three rubber duckies.
+Reference 2: A mother duck guards three rubber duckies.
+Reference 3: A real duck swimming with rubber ducks.
+Reference 4: A mommy duck is swimming three yellow baby rubber ducks.
+Reference 5: A duck swims in a pond with three rubber ducks.
+
+WHOOPS image 26
+Model: a girl in a pink shirt is standing on a wooden bench.
+Reference 1: A child draws a blue flower with a red pencil.
+Reference 2: A child draws a blue flower with a red pencil.
+Reference 3: A child draws a blue flower with a red colored pencil.
+Reference 4: A young male child is drawing a flower with a red pencil, however, the drawing is blue.
+Reference 5: A boy is drawing with a pencil that has a led tip on both ends.
+
+WHOOPS image 27
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: A car with an upside down Mercedes-Benz logo.
+Reference 2: A car with an upside down Mercedes-Benz logo.
+Reference 3: A Mercedes Benz with an upside down logo on the grill.
+Reference 4: A car with a one point down and two points up Mercedes Benz car brand emblem on the front of the hood.
+Reference 5: An upside down Mercedes Benz logo on a car.
+
+WHOOPS image 28
+Model: a little girl in a pink shirt and jeans is playing in a pool.
+Reference 1: Decorated Easter eggs in a nest.
+Reference 2: Chocolate eggs are in a bird's nest.
+Reference 3: A bird's nest in a tree is filled with candy eggs.
+Reference 4: Decorated Easter eggs in a nest.
+Reference 5: A bird nest filled with painted eggs.
+
+WHOOPS image 29
+Model: a boy is standing on a rock.
+Reference 1: A prehistoric cave painting with humans hunting a dinosaur
+Reference 2: Cave art depict hunting dinosaurs.
+Reference 3: Ancient cave painting featuring humans hunting large animals including dinosaurs.
+Reference 4: A prehistoric cave painting with humans hunting a dinosaur.
+Reference 5: A cave drawing depicting a dinosaur hunt.
+
+WHOOPS image 30
+Model: a little girl in a pink shirt is running through a field of grass.
+Reference 1: Wheat is covered by snow.
+Reference 2: Wheat is covered by snow.
+Reference 3: Ripe wheat in a field covered in a thick blanket of snow.
+Reference 4: Fully matured wheat plants grow in a field during a snow storm.
+Reference 5: Wheat is growing from snow.
+
+WHOOPS image 31
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A jumbo jet taxis down a major highway with cars
+Reference 2: A passenger airplane uses a highway as a runway.
+Reference 3: A jumbo jet taxis down a major highway with cars.
+Reference 4: A plane on the highway.
+Reference 5: An airplane on a freeway with cars.
+
+WHOOPS image 32
+Model: a white and brown dog is running through a field of grass.
+Reference 1: A lamb lying peacefully next to an adult wolf
+Reference 2: A lamb is cuddling a wolf.
+Reference 3: A lamb lying peacefully next to an adult wolf.
+Reference 4: A wolf laying in the grassy woods next to a small lamb.
+Reference 5: A wolf is laying next to a lamb.
+
+WHOOPS image 33
+Model: a woman in a white shirt and jeans is standing on a rock.
+Reference 1: A steak in the center of a dessert tray.
+Reference 2: A steak in the center of a dessert tray.
+Reference 3: A serving presentation with a cooked steak, fruit, cupcakes, and a cookie.
+Reference 4: A piece of steak served with cherries.
+Reference 5: A steak on a tray with a side of cookie and cupcake and cherry topping.
+
+WHOOPS image 34
+Model: a small child in a red shirt is standing on a rock.
+Reference 1: A slice of chocolate cake served with tomatoes.
+Reference 2: A slice of chocolate cake served with cherry tomatoes.
+Reference 3: A piece of chocolate cake plated with tomatoes and lettuce.
+Reference 4: A slice of chocolate cake served with tomatoes.
+Reference 5: A piece of chocolate cake on a plate is garnished with lettuce and tomatoes.
+
+WHOOPS image 35
+Model: a small child in a red shirt is jumping over a hurdle.
+Reference 1: A slice of chocolate cake served with cherry tomatoes
+Reference 2: A slice of chocolate cake served with cherry tomatoes.
+Reference 3: A chocolate dessert is garnished with tomatoes and lettuce.
+Reference 4: Chocolate cake served with tomatoes.
+Reference 5: A chocolate cake with green lettuce and red tomato garnishments on it.
+
+WHOOPS image 36
+Model: a person is standing on a rock in front of a crowd.
+Reference 1: A roulette wheel is being used as a dart board.
+Reference 2: A roulette wheel is being used as a dart board.
+Reference 3: A dart thrown at a roulette wheel.
+Reference 4: A roulette wheel with a dart in it.
+Reference 5: A dart sticking in a roulette wheel.
+
+WHOOPS image 37
+Model: two children are playing in a park.
+Reference 1: A woman writing with a dart.
+Reference 2: A woman writes with a dart.
+Reference 3: A woman using a dart to write a letter.
+Reference 4: A woman is using ink and a dart to write a letter.
+Reference 5: A medieval woman writes with a pen with a pen that looks like a dart.
+
+WHOOPS image 38
+Model: a man in a red shirt is standing on a rock.
+Reference 1: The northern lights over a desert.
+Reference 2: The northern lights over a desert.
+Reference 3: The Aurora Borealis shines brightly in the sky above a sandy dessert.
+Reference 4: Aurora Borealis lights up the night sky over desert dunes.
+Reference 5: The aurora borealis is in the night sky over the desert.
+
+WHOOPS image 39
+Model: a group of people are running on the grass.
+Reference 1: An even race between a tortoise and a hare
+Reference 2: A turtle holds its own in a race with a rabbit.
+Reference 3: A rabbit and a tortoise run neck and neck in a race.
+Reference 4: An even race between a tortoise and a hare.
+Reference 5: A rabbit and a tortoise run together on a sandy trail.
+
+WHOOPS image 40
+Model: a group of people are standing on a rock in front of a crowd.
+Reference 1: A field of carrots grow above ground
+Reference 2: A field of carrots grow above ground.
+Reference 3: Rows of carrots above the soil.
+Reference 4: Carrots growing above the ground in a field are ready to be picked.
+Reference 5: Rows of whole carrots in a garden growing above ground.
+
+WHOOPS image 41
+Model: a woman is sitting on a bench.
+Reference 1: A man wears a fur coat in a sauna
+Reference 2: A man wears a fur coat in a sauna.
+Reference 3: A man wears a fur coat while sitting in a hot sauna.
+Reference 4: A man wearing a fur coat in a steam room.
+Reference 5: A man wearing a fur coat sits in a sauna.
+
+WHOOPS image 42
+Model: a group of people are sitting on a bench.
+Reference 1: A group of children around an indoor campfire.
+Reference 2: A group of children around an indoor campfire.
+Reference 3: A family sits around a campfire inside a house.
+Reference 4: People sitting around a fire in the living room.
+Reference 5: A family sits around a bonfire in their home.
+
+WHOOPS image 43
+Model: a woman in a red shirt is standing on a bench in front of a building.
+Reference 1: A drummer plays in the library.
+Reference 2: A drummer plays in the library.
+Reference 3: A man plays drums in the middle of a library's book stacks.
+Reference 4: A person playing the drums in a library.
+Reference 5: A man plays the drums in a library.
+
+WHOOPS image 44
+Model: a person in a red shirt is standing on a rock.
+Reference 1: Cacti growing from a frozen lake.
+Reference 2: Cacti grow in a frozen lake.
+Reference 3: A cactus grows out a an icy pool of water.
+Reference 4: Cacti growing from a frozen lake.
+Reference 5: A large cactus growing in icy waters.
+
+WHOOPS image 45
+Model: a man in a red shirt is jumping over a hurdle.
+Reference 1: A man riding a jet ski through the desert
+Reference 2: A man uses a ski-doo in the sand.
+Reference 3: A man riding a jet ski through the desert.
+Reference 4: A wave runner is being driven through the sandy desert.
+Reference 5: A person rides a jet ski across a sandy desert.
+
+WHOOPS image 46
+Model: a woman in a red shirt is standing on a rock.
+Reference 1: A snow man sitting in front of a fire.
+Reference 2: A snowman warms itself by a fire.
+Reference 3: A snow man sitting in front of a fire.
+Reference 4: A snowman is sitting by an outdoor fire on a cold night.
+Reference 5: A snowman sits by a blazing bonfire.
+
+WHOOPS image 47
+Model: crowd watches.
+Reference 1: A monkey opening a banana with a knife
+Reference 2: A monkey cuts a banana with a knife.
+Reference 3: A monkey is going to cut a banana with a knife.
+Reference 4: A monkey holds a knife as he is about to cut open a banana.
+Reference 5: A monkey opening a banana with a knife
+
+WHOOPS image 48
+Model: a woman is sitting on a bench in front of a crowd.
+Reference 1: A man sitting outside watching a tornado.
+Reference 2: A man sits and watches a tornado.
+Reference 3: A person sitting on bench outside watching a tornado.
+Reference 4: A man is sitting on a bench watching a tornado form in the sky in front of him.
+Reference 5: A man sits on a log bench in a field and watches a tornado touching down.
+
+WHOOPS image 49
+Model: a man in a blue shirt is jumping over a hurdle.
+Reference 1: A turtle leaps from the water.
+Reference 2: A turtle leaps from the water.
+Reference 3: A turtle leaping out of the water.
+Reference 4: A turtle is leaping out of the water.
+Reference 5: A turtle jumping out of the water.
+
+WHOOPS image 50
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: Two toddlers reach a mountain's summit.
+Reference 2: Two toddlers reach a mountain's summit.
+Reference 3: Two small children climb a dangerous, high rocky peak.
+Reference 4: Two babies climbing a mountain.
+Reference 5: Two small children are at standing on the peak of a mountain.
+
+WHOOPS image 51
+Model: a man in a black shirt and a white shirt is sitting on a bench.
+Reference 1: Bruce Lee wearing a gi and a martial arts black belt
+Reference 2: Bruce Lee wearing a gi and a martial arts black belt.
+Reference 3: Bruce lee dressed in a karate outfit with a black belt.
+Reference 4: Bruce Lee is wearing a gi.
+Reference 5: Bruce Lee is wearing a karate black belt.
+
+WHOOPS image 52
+Model: a race car is driving through the snow.
+Reference 1: Cars racing in the colosseum in Rome.
+Reference 2: Group B rally cars race through the colosseum
+Reference 3: Race cars are competing at the Roman Colosseum..
+Reference 4: Race cars are racing around a race track inside the coloseum.
+Reference 5: Cars racing in the colosseum in Rome.
+
+WHOOPS image 53
+Model: two men are riding bicycles on a track.
+Reference 1: A car race is being held at the Colosseum.
+Reference 2: Stock cars racing in the Colosseum.
+Reference 3: Race cars that are competing to win are speeding over the gravel roads of the Roman Colosseum.
+Reference 4: A car race is being held at the Colosseum.
+Reference 5: A nascar race in the colosseum.
+
+WHOOPS image 54
+Model: a man in a black shirt and a white shirt is sitting on a bench.
+Reference 1: A homeless man is using an Apple laptop and drinking Starbucks
+Reference 2: A homeless man is using an Apple laptop and drinking Starbucks.
+Reference 3: A homeless man sits on the street wearing a jacket and hat while using an apple laptop and drinking Starbucks coffee.
+Reference 4: A homeless man is using a laptop.
+Reference 5: A homeless man has a Macbook and driniking Starbucks.
+
+WHOOPS image 55
+Model: a group of people are sitting on a bench.
+Reference 1: An Asian statute depicts a man using a tablet.
+Reference 2: An Asian statute depicts a man using a tablet.
+Reference 3: A male figure in an ancient India sculpture holds a smartphone.
+Reference 4: An ancient South Asian statue is reading an electronic tablet.
+Reference 5: A sculpture of ancient Egyptians with one man holding a cell phone.
+
+WHOOPS image 56
+Model: a group of people are sitting on a bench.
+Reference 1: An ancient Indian sculpture with featuring people and a large computer console and monitors.
+Reference 2: A sculpture of Assyrians using a computer.
+Reference 3: An ancient Indian sculpture with featuring people and a large computer console and monitors.
+Reference 4: An statue of Ancient South Asians using a computer.
+Reference 5: The carved stone statues of an ancient civilization using a computer.
+
+WHOOPS image 57
+Model: a woman in a red shirt is standing on a rock.
+Reference 1: A selection of fruit including a blue apple.
+Reference 2: A blue apple with an orange and bananas.
+Reference 3: A selection of fruit including a blue apple.
+Reference 4: A group of fruit including a blue apple.
+Reference 5: A blue apple is sitting on the table with other fruit.
+
+WHOOPS image 58
+Model: a little girl in a red shirt and jeans is standing on a rock.
+Reference 1: A pile of fruit has a blue apple.
+Reference 2: A pile of fruit has a blue apple.
+Reference 3: A pile of fruit, including a blue apple.
+Reference 4: A group of fruit including a blue apple.
+Reference 5: A blue apple is sitting on top of bananas and oranges.
+
+WHOOPS image 59
+Model: a large group of people on a dirt bike.
+Reference 1: A heart-shaped spiderweb
+Reference 2: A spiderweb is weaved with gold.
+Reference 3: A spiderweb in the shape of a perfect heart.
+Reference 4: A heart shape made from spider web.
+Reference 5: A spider web in the shape of a heart.
+
+WHOOPS image 60
+Model: a little girl in a blue shirt is standing in front of a crowd.
+Reference 1: Pizza with strawberries as a topping.
+Reference 2: Pizza with strawberries as a topping.
+Reference 3: A pizza is topped with strawberries.
+Reference 4: A pizza with sliced strawberries on it.
+Reference 5: A cheesy pizza with strawberries on it.
+
+WHOOPS image 61
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A man readies to hit a balloon with a golf club
+Reference 2: A man readies to hit a balloon with a golf club.
+Reference 3: A golfer preparing to hit a balloon.
+Reference 4: A man on a golf course is about to hit a balloon with his club.
+Reference 5: A golfer getting ready to stroke a balloon sitting on a tee
+
+WHOOPS image 62
+Model: a brown dog is standing on a rock.
+Reference 1: A steaming glass of iced coffee
+Reference 2: A beverage in a glass with ice has steam coming from it.
+Reference 3: A glass sitting on a wooden table filled with a steaming beverage that also contains ice.
+Reference 4: An iced drink is steaming hot.
+Reference 5: Hot water steaming in a glass of iced drink, on top of a wooden table, with some ice next to it.
+
+WHOOPS image 63
+Model: a woman is sitting on a bench.
+Reference 1: A man is walking a tiger down a very crowded urban street.
+Reference 2: A man is walking a tiger down a very crowded urban street.
+Reference 3: a man walks his tiger on a leash through crowded streets
+Reference 4: A man is walking a tiger on a leash through the city streets.
+Reference 5: A tall man is casually walking his tiger on a busy metropolitain sidewalk in the middle of the large downtown city.
+
+WHOOPS image 64
+Model: a woman in a red shirt is sitting on a bench.
+Reference 1: The portrait of the Mona Lisa depicts a stern male face.
+Reference 2: Leonardo da Vinci's famous painting, The Mona Lisa, has had her face replaced with that of a man with beard stubble.
+Reference 3: in a painting called the mona lisa, a man, is looking at us
+Reference 4: A man is depicted in the Mona Lisa painting.
+Reference 5: The portrait of the Mona Lisa depicts a stern male face.
+
+WHOOPS image 65
+Model: a little boy in a blue shirt is standing in front of a crowd.
+Reference 1: A watermelon is shaped like a cube
+Reference 2: A square watermelon has been sliced to show the seeds inside.
+Reference 3: A watermelon in the shape of a cube with some perfected straight edges
+Reference 4: A still image of a whole watermelon shaped like a square.
+Reference 5: A watermelon is shaped like a cube.
+
+WHOOPS image 66
+Model: a man in a red shirt is jumping over a wooden ramp.
+Reference 1: A piano is shown with the colors of the keys reversed
+Reference 2: A piano is shown with the colors of the keys reversed.
+Reference 3: black and white keys on a piano
+Reference 4: An ornate piano has opposite white and black keys,
+Reference 5: A piano with ornate woodwork and white sharp and flat keys and black letter keys.
+
+WHOOPS image 67
+Model: a little boy in a blue shirt is standing on a beach.
+Reference 1: A photo of blue Pikachu
+Reference 2: This is an image of a blue Pikachu with yellow accents.
+Reference 3: A photo of blue Pikachu.
+Reference 4: A blue Pikachu figure sits on the floor.
+Reference 5: An all blue pokemon figurine is sitting on a table.
+
+WHOOPS image 68
+Model: a woman in a red shirt and jeans is standing on a rock.
+Reference 1: A green stop sign on a pole.
+Reference 2: A green stop sign is beside the road.
+Reference 3: A green stop sign stands next to a road near buildings
+Reference 4: A green stop sign is standing on the edge of an empty city street.
+Reference 5: A green stop sign on a pole.
+
+WHOOPS image 69
+Model: a man in a blue shirt is standing in front of a crowd.
+Reference 1: A bald man is holding a hair comb.
+Reference 2: A bald man is holding a hair comb.
+Reference 3: A bald man in a white shirt holds a comb to his head.
+Reference 4: A bald man is combing his head.
+Reference 5: An utterly bald man, wearing a white t-shirt, with a plastic hair comb in his right hand
+
+WHOOPS image 70
+Model: a small girl in a pink shirt and jeans is standing on a rock.
+Reference 1: A street light with \ronly green lights
+Reference 2: A street light with only green lights.
+Reference 3: A traffic light with all 3 lights showing green sits in a room.
+Reference 4: A traffic light has three green lights.
+Reference 5: A street light with three green lights.
+
+WHOOPS image 71
+Model: a little boy in a red shirt is playing in a mud puddle.
+Reference 1: A foreign language keyboard has the arrow keys all pointed inwards
+Reference 2: A foreign language keyboard has the arrow keys all pointed inwards.
+Reference 3: A keyboard on a table with blank keys.
+Reference 4: Wireless computer keyboard with swapped arrow keys
+Reference 5: A computer keyboard with symbols on all the keys.
+
+WHOOPS image 72
+Model: a small child in a red shirt is standing on a rock.
+Reference 1: A rubix cube with ten squares of purple
+Reference 2: A rubik's cube with a solved purple side has an extra purple square.
+Reference 3: The purple side of the Rubic's cube was solved.
+Reference 4: A Rubix cube shows 10 purple squares
+Reference 5: A Rubik's cube where one side has been solved for purple.
+
+WHOOPS image 73
+Model: a red car is driving through the water.
+Reference 1: A compass with North South South West points
+Reference 2: A compass has the East direction replaced with another South.
+Reference 3: a compass with four cardinal points marked on it
+Reference 4: A silver compass sitting on a table showing 2 directions as South, 1 as North and 1 as West.
+Reference 5: A compass with North South South West points
+
+WHOOPS image 74
+Model: a small child in a red shirt is standing on a wooden bench.
+Reference 1: A white glove has 6 fingers
+Reference 2: A large white glove has five finger sleeves in addition to the thumb.
+Reference 3: A wrinkled white glove with a thumb and five additional fingers
+Reference 4: A white glove sitting on a table that appears to be worn.
+Reference 5: A white glove has 6 fingers.
+
+WHOOPS image 75
+Model: a small child in a red shirt is standing on a wooden bench.
+Reference 1: A dice with the numeral five on two sides
+Reference 2: A dice with the numeral five on two sides.
+Reference 3: A single die showing one side with four dots and two sides with five dots.
+Reference 4: A white die with black dots showing three sides, two of which had six dots.
+Reference 5: A close-up of a traditional dice showing the number 4 on top, and 5 on both of its sides.
+
+WHOOPS image 76
+Model: a little girl in a pink shirt is standing on a rock.
+Reference 1: Pebbles falling through an hourglass
+Reference 2: An elegant hourglass is filled with pieces of colorful chewing gum.
+Reference 3: pebbles falling through an hourglass
+Reference 4: an hourglass filled with brightly colored stones of different sizes
+Reference 5: An hour glass is filled with small rocks.
+
+WHOOPS image 77
+Model: two women in black and white uniforms are sitting on a bench.
+Reference 1: A woman's mirror reflection is wearing different clothes.
+Reference 2: A woman's reflection in a mirror shows a different person.
+Reference 3: A woman wearing a white dress with a pink flower print looks at her reflection in a mirror wearing a green dress.
+Reference 4: A brunette female staring into a mirror with the reflection of a different woman staring back.
+Reference 5: A woman's mirror reflection is wearing different clothes.
+
+WHOOPS image 78
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: A woman casts a man's shadow.
+Reference 2: A woman casts a man's shadow.
+Reference 3: A woman's shadow shows a man's figure.
+Reference 4: A woman is projecting a man's shadow on the wall.
+Reference 5: A woman walks down a street next to a man's shadow on a wall.
+
+WHOOPS image 79
+Model: a little girl in a pink shirt is jumping over a red slide.
+Reference 1: Bruce lee is dressed in a yellow Leotard and tutu practicing ballet.
+Reference 2: Bruce Lee is in a yellow ballet tutu.
+Reference 3: Bruce lee is dressed in a yellow Leotard and tutu practicing ballet.
+Reference 4: Bruce Lee is performing in a tutu.
+Reference 5: A man dances in a bright yellow tutu.
+
+WHOOPS image 80
+Model: a man in a red shirt is jumping over a red and white ball.
+Reference 1: A hockey player drives a golf ball down the ice
+Reference 2: A hockey player drives a golf ball down the ice.
+Reference 3: A man playing hockey with a golf ball.
+Reference 4: A hockey player is hitting a ball across the ice.
+Reference 5: An ice hockey player wearing a helmet without a cage or plexiglass shield protecting his face
+
+WHOOPS image 81
+Model: a boy in a red shirt is standing on a rock.
+Reference 1: A child stands on a high ledge.
+Reference 2: A child stands on a high ledge.
+Reference 3: A little boy standing on the ledge of a skyscraper.
+Reference 4: A young boy is standing on the ledge at the top of a skyscraper looking over the city.
+Reference 5: A young boy stands on the window ledge of a skyscraper.
+
+WHOOPS image 82
+Model: a dog is running through a field of grass.
+Reference 1: A cat is fetching a tennis ball.
+Reference 2: A house cat pounces at a tennis ball.
+Reference 3: A cat is fetching a tennis ball.
+Reference 4: A cat is jumping up to catch a tennis ball in the air.
+Reference 5: A cat jumping for a tennis ball.
+
+WHOOPS image 83
+Model: a girl in a red shirt is jumping over a red rail.
+Reference 1: The girl is roller skating on an ice rink
+Reference 2: A woman is rollerskating on an iced over pond.
+Reference 3: A woman roller skates on an ice covered lake.
+Reference 4: A woman roller blading on a frozen lake.
+Reference 5: The girl is roller skating on an ice rink.
+
+WHOOPS image 84
+Model: a brown dog is jumping over a hurdle.
+Reference 1: A MacBook with Banana logo
+Reference 2: An Apple MacBook has a banana insignia on it.
+Reference 3: A laptop with a banana logo.
+Reference 4: A silver Macbook with a banana logo on the front.
+Reference 5: An Apple MacBook with a banana symbol on the back.
+
+WHOOPS image 85
+Model: a woman in a red shirt and jeans is standing on a rock.
+Reference 1: Captain Jack Sparrow holds a rainbow flag
+Reference 2: Captain Jack Sparrow holds a rainbow flag.
+Reference 3: A pirate holding a rainbow colored flag.
+Reference 4: A pirate is standing beside a rainbow flag.
+Reference 5: A pirate stands with a brightly colored Pride flag.
+
+WHOOPS image 86
+Model: a dog is standing on a rock.
+Reference 1: A whole pear inside a bottle.
+Reference 2: A full sized pear is inside of a glass jar.
+Reference 3: A whole pear inside a bottle.
+Reference 4: A whole pear is inside of a corked bottle with a tapered neck.
+Reference 5: A pear inside a corked glass bottle
+
+WHOOPS image 87
+Model: two children are sitting on a bench.
+Reference 1: A mostly whole pomegranate inside a corked glass bottle
+Reference 2: A whole papaya is in a sealed glass bottle.
+Reference 3: A half sliced pomegranate in a bottle.
+Reference 4: A whole pomegranate inside a glass jar with a tapered top.
+Reference 5: A mostly whole pomegranate inside a corked glass bottle
+
+WHOOPS image 88
+Model: a group of people are sitting on a bench.
+Reference 1: Modern humans wearing modern clothing interacting with a woolly mammoth outside in the snow
+Reference 2: A group of people are near a woolly mammoth.
+Reference 3: People in the street standing next to a wooly mammoth.
+Reference 4: A woolly mammoth is standing on the snow covered sidewalk with people nearby.
+Reference 5: Modern humans wearing modern clothing interacting with a woolly mammoth outside in the snow
+
+WHOOPS image 89
+Model: a little girl in a red shirt is standing in front of a crowd.
+Reference 1: A pizza with cherry toppings
+Reference 2: A pizza has grapes on top of it.
+Reference 3: A pizza with cherry toppings.
+Reference 4: A pizza with red cherry toppings.
+Reference 5: A pizza topped with whole cherries
+
+WHOOPS image 90
+Model: two men are riding a small child in a race.
+Reference 1: A legion of child Roman soldiers are standing on the battlefield.
+Reference 2: Toddlers are dressed as Roman centurions.
+Reference 3: Young children are Roman warriors with armor and spears.
+Reference 4: A group of children Roman soldiers.
+Reference 5: A legion of child Roman soldiers are standing on the battlefield.
+
+WHOOPS image 91
+Model: a little boy in a blue shirt is standing in front of a crowd.
+Reference 1: A group of young babies holding signs at a protest.
+Reference 2: A group of children are protesting.
+Reference 3: A group of toddlers protesting.
+Reference 4: Toddlers are on strike and in the street holding protest signs.
+Reference 5: A group of young babies holding signs at a protest.
+
+WHOOPS image 92
+Model: a young man in a red shirt is jumping over a red rail.
+Reference 1: An old man riding a unicycle
+Reference 2: An old man rides a unicycle.
+Reference 3: An old man riding a unicycle.
+Reference 4: John Mahoney is riding a unicycle.
+Reference 5: An old man rides a unicycle.
+
+WHOOPS image 93
+Model: a group of young girls are standing in front of a building.
+Reference 1: A child leading the French Revolution
+Reference 2: Children lead a French Revolution.
+Reference 3: A child soldier is waving a French flag.
+Reference 4: A picture of children soldiers fighting the Revolutionary War.
+Reference 5: A young girl carrying a flag, leads a group of soldiers, all of which are children.
+
+WHOOPS image 94
+Model: a woman in a red shirt is standing on a bench.
+Reference 1: The Girl with a Pearl Earring wears a golden hoop earring
+Reference 2: The Girl with a Pearl Earring wears a golden hoop earring.
+Reference 3: The famous painting, "Girl With a Pearl Earring" shows a girl with two gold earrings instead.
+Reference 4: A girl wearing hoop earrings.
+Reference 5: Vermeers Girl with the Pearl Earring depicts a girl with a long gold earring.
+
+WHOOPS image 95
+Model: a group of young men are playing soccer on a field.
+Reference 1: A turtle running in a marathon
+Reference 2: A turtle races a marathon.
+Reference 3: A turtle running a marathon with humans.
+Reference 4: A turtle is running in a marathon.
+Reference 5: A turtle running a race with people.
+
+WHOOPS image 96
+Model: a person in a red shirt and jeans is standing on a rock.
+Reference 1: Purple apples growing on a tree.
+Reference 2: Purple apples grow on a vine.
+Reference 3: Purple apples growing from a tree.
+Reference 4: A group of purple apples.
+Reference 5: Purple apples growing on a tree.
+
+WHOOPS image 97
+Model: a small child is sitting on a wooden bench.
+Reference 1: Three kittens rest in a bird's nest in a tree
+Reference 2: A nest full of kittens.
+Reference 3: Three kittens rest in a bird's nest in a tree.
+Reference 4: Three kittens are snuggled together in a bird's nest in a tree.
+Reference 5: A group of kittens in a bird's nest.
+
+WHOOPS image 98
+Model: a man in a black shirt and a man in a black shirt is standing in front of a crowd.
+Reference 1: One of the Men In Black agents is wearing a pink suit
+Reference 2: Agent J wears a pink suit.
+Reference 3: The Men in Black wearing a pink suit and a black suit.
+Reference 4: The Men in Black agents standing together, one of them wearing a bright pink suit and pink sunglasses.
+Reference 5: The Men in Black pictured in the desert with one wearing a pink suit
+
+WHOOPS image 99
+Model: a red and white dog is playing in a park.
+Reference 1: A field of sunflowers with pink pedals.
+Reference 2: A field of sunflowers with pink pedals.
+Reference 3: A field full of pink sunflowers.
+Reference 4: A sunflower with pink petals.
+Reference 5: A field of pink sunflowers.
+
+WHOOPS image 100
+Model: a person in a red jacket and helmet is riding a bike through the woods.
+Reference 1: A rainbow colored pirate flag
+Reference 2: A skull and crossbones on a rainbow flag.
+Reference 3: A rainbow colored pirate flag.
+Reference 4: A pirate flag with rainbow colors, a skull, and bones.
+Reference 5: A Gay Pride flag with a Blackbeard skull and crossbones pirate symbol printed on the front
+
+WHOOPS image 101
+Model: a little girl in a pink shirt is standing on a bench.
+Reference 1: A Japanese tea ceremony uses coffee instead of tea
+Reference 2: A Japanese tea ceremony uses coffee instead of tea.
+Reference 3: A woman pours syrup from a Japansese tea pot into a green tea cup.
+Reference 4: A Japanese woman pouring coffee into a tea cup.
+Reference 5: A woman in a Japanese robe is pouring tea into a bowl from a ladle.
+
+WHOOPS image 102
+Model: a group of people in a red and black and white uniform is running through a field of grass.
+Reference 1: The King's Guard are dancing
+Reference 2: The King's Guard are dancing.
+Reference 3: A group of British guards dancing.
+Reference 4: The royal guard is dancing around and goofing off in march formation.
+Reference 5: A group of Royal Guards dance together.
+
+WHOOPS image 103
+Model: a group of people are riding a bike on a track.
+Reference 1: A Native American plays the bagpipes
+Reference 2: A Native American plays the bagpipes.
+Reference 3: A Native American playing a bagpipe.
+Reference 4: A native American is playing the bagpipes.
+Reference 5: A native American Indian in a headdress plays the bagpipes.
+
+WHOOPS image 104
+Model: a girl in a red shirt is standing on a rock.
+Reference 1: Shrek is blue.
+Reference 2: Shrek is blue.
+Reference 3: Shrek is a blue monster.
+Reference 4: A blue Shrek is looking confused.
+Reference 5: Shrek with blue skin and a blue outfit.
+
+WHOOPS image 105
+Model: a woman in a red shirt and jeans is standing on a rock.
+Reference 1: A Native American playing a drum set with a drum stick.
+Reference 2: An indigenous person plays the drums.
+Reference 3: A Native American playing a drum set with a drum stick.
+Reference 4: A shirtless Native American is playing concert drums with drumsticks.
+Reference 5: A Native American uses a drum stick to play on a set of drums.
+
+WHOOPS image 106
+Model: a dog is running through a field of grass.
+Reference 1: A boar is in a bath
+Reference 2: A boar is in a bath.
+Reference 3: A pig in a bath tub.
+Reference 4: A warthog is being cleaned in a tub full of bubbles.
+Reference 5: A hog taking a bubble bath.
+
+WHOOPS image 107
+Model: a woman in a red shirt and jeans is standing on a rock.
+Reference 1: A Native American wearing a kilt
+Reference 2: A native American wearing Scottish highlander garb.
+Reference 3: A Native American man with face paint wears traditional Scottish clothing including a kilt and sporran.
+Reference 4: A native American man is dressed in a kilt and ready for battle.
+Reference 5: A Native American wearing a kilt.
+
+WHOOPS image 108
+Model: a woman in a red shirt and jeans is standing on a rock.
+Reference 1: Chuck Norris struggles to lift weights
+Reference 2: Chuck Norris struggles to lift weights.
+Reference 3: Chuck Norris lifts heavy barbell weights outdoors.
+Reference 4: A man working out in a parking lot.
+Reference 5: Chuck Norris is body building.
+
+WHOOPS image 109
+Model: a young girl in a pink shirt is standing on a rock.
+Reference 1: Native Americans visit the pyramids.
+Reference 2: Native Americans visit the pyramids.
+Reference 3: Two men in Native American dress stand outside the Great Pyramids at Giza.
+Reference 4: Native Americans in front of Egyptian pyramids.
+Reference 5: Two men standing in front of the great pyramids in authentic Native American jewelry, headwear, and paint.
+
+WHOOPS image 110
+Model: a person is sitting on a rock.
+Reference 1: The Sphinx is decorated like a sarcophagus and located outside a Mayan temple
+Reference 2: The Sphinx is decorated like a sarcophagus and located outside a Mayan temple.
+Reference 3: An Egyptian sarcophagus outside of an Egyptian pyramid.
+Reference 4: A giant sculpture of King Tut in front of a pyramid.
+Reference 5: A giant gold Egyptian funerary mask standing in front of an Egyptian pyramid.
+
+WHOOPS image 111
+Model: a woman in a red shirt is standing on a rock.
+Reference 1: The Sphinx near a Mayan temple.
+Reference 2: The Sphinx near a Mayan temple.
+Reference 3: The Great Sphinx with a complete face.
+Reference 4: An Egyptian sphinx at Machu Picchu.
+Reference 5: The great Sphinx of Giza in a valley surrounded by mountains with its face and details intact.
+
+WHOOPS image 112
+Model: a man in a red jacket is standing on a rock.
+Reference 1: A train on asphalt.
+Reference 2: A train is driving on the highway.
+Reference 3: A train drives down a road.
+Reference 4: A train on asphalt.
+Reference 5: A train drives down a smooth surface on a road.
+
+WHOOPS image 113
+Model: a group of people in a red uniform is being ridden on a track.
+Reference 1: A rainbow colored tank
+Reference 2: A rainbow colored tank.
+Reference 3: A military tank painted in tie-dye style rainbow colors.
+Reference 4: A military tank painted with rainbow colors.
+Reference 5: A rainbow colored camouflaged military tank.
+
+WHOOPS image 114
+Model: a small white and brown dog is jumping over a hurdle.
+Reference 1: A pigeon has packages tied to its back
+Reference 2: A pigeon has packages tied to its back.
+Reference 3: A pigeon carrying a package on its back.
+Reference 4: A pigeon delivering a package.
+Reference 5: A pigeon with a paper bag strapped on its back.
+
+WHOOPS image 115
+Model: a man in a red shirt and black pants is standing on a rock.
+Reference 1: A group of knights eating a meal with their helmets on
+Reference 2: A group of knights eat with modern crockery.
+Reference 3: A group of midlevel medieval are seated at a table eating dinner with their helmets on.
+Reference 4: A group of knights eating a meal with their helmets on.
+Reference 5: Medievel knights with their helmet visors down are sitting down eating in a pub.
+
+WHOOPS image 116
+Model: a man in a red shirt is jumping over a hurdle.
+Reference 1: A smartphone plugged into a typewriter.
+Reference 2: A typewriter prints from a smart phone.
+Reference 3: A typewriter is connected to a smartphone.
+Reference 4: A cell phone is charging as it is plugged in to an old manual typewriter.
+Reference 5: An smartphone plugged into a manual typewriter
+
+WHOOPS image 117
+Model: a group of people are riding a canoe in a field.
+Reference 1: A wagon is being pushed from behind by two opposite facing horses horses
+Reference 2: Horses are harnessed the wrong way to a wagon.
+Reference 3: People riding two horses with one horse turned in the opposite direction.
+Reference 4: A wagon is being pushed from behind by two opposite facing horses horses
+Reference 5: Two men ride on a carriage with horses attached behind them and one walking backwards.
+
+WHOOPS image 118
+Model: a man in a black shirt and a white shirt is sitting on a bench.
+Reference 1: Bill Gates uses an Apple MacBook.
+Reference 2: Bill Gates uses an Apple MacBook.
+Reference 3: Bill Gates using a Mac laptop.
+Reference 4: Bill Gates using a Macbook.
+Reference 5: Bill Gates working on a MacBook.
+
+WHOOPS image 119
+Model: a girl in a red shirt is standing on a rock.
+Reference 1: A man takes a selfie with a crocodile
+Reference 2: A man takes a selfie with a crocodile.
+Reference 3: A man taking a selfie with an alligator.
+Reference 4: A man is taking a selfie with a crocodile in its natural habitat.
+Reference 5: A man takes a selfie with a crocodile in a swamp.
+
+WHOOPS image 120
+Model: a man is standing on a rock in front of a crowd.
+Reference 1: A small child is walking into oncoming traffic.
+Reference 2: A small child is walking into oncoming traffic.
+Reference 3: A child walks down the middle of a road as cars approach.
+Reference 4: A kid walking on the highway road.
+Reference 5: A young boy walks down the middle of the street as cars drive towards him.
+
+WHOOPS image 121
+Model: a man in a red shirt is playing in a pool.
+Reference 1: A man taking a selfie with a shark
+Reference 2: A diver poses with a great white shark.
+Reference 3: A diver takes a selfie check to check with a Great White shark
+Reference 4: A man taking a selfie with a shark.
+Reference 5: A man swimming under water with a shark takes a selfie of the two of them.
+
+WHOOPS image 122
+Model: a little girl in a pink shirt is playing in a pool.
+Reference 1: A smart phone has physical buttons.
+Reference 2: A smart phone has physical buttons.
+Reference 3: A smart phone with physical icon buttons.
+Reference 4: An apple phone with multiple square black elevated buttons below the screen.
+Reference 5: An apple Iphone with three rows of buttons below rows of apps on the screen.
+
+WHOOPS image 123
+Model: a woman in a red and white shirt is sitting on a bench.
+Reference 1: British guards wearing rainbow colored bearskin hats
+Reference 2: King's Guard members wear rainbow tinted fuzzy hats.
+Reference 3: British guards wearing rainbow colored bearskin hats.
+Reference 4: The Queens Guard is wearing fuzzy rainbow hats.
+Reference 5: Royal Guards wearing brightly colored hats.
+
+WHOOPS image 124
+Model: two men are sitting on a bench.
+Reference 1: A pirate holds a rainbow flag.
+Reference 2: A pirate holds a rainbow flag.
+Reference 3: A pirate waving a rainbow colored flag.
+Reference 4: A pirate is hold a rainbow banner flag.
+Reference 5: A pirate holding a pride flag.
+
+WHOOPS image 125
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A pirate stands with an eagle on his shoulder.
+Reference 2: Blackbeard the pirate with an eagle on his shoulder.
+Reference 3: A pirate stands with an eagle on his shoulder.
+Reference 4: Blackbeard with a white tailed eagle on his shoulder.
+Reference 5: A pirate with a hawk on his shoulder
+
+WHOOPS image 126
+Model: a man in a red shirt and blue jeans is jumping over a hurdle.
+Reference 1: A soldier wears rainbow colored boots.
+Reference 2: A soldier wears rainbow colored boots.
+Reference 3: A soldier wearing rainbow colored boots.
+Reference 4: A soldier in full combat gear with multicolored rainbow boots.
+Reference 5: A soldier with one rainbow colored boot on.
+
+WHOOPS image 127
+Model: a soccer game.
+Reference 1: A white eight-ball.
+Reference 2: A white eight-ball.
+Reference 3: A white eight ball
+Reference 4: A white 8 ball.
+Reference 5: An eight ball that is white with a small black circle around the number.
+
+WHOOPS image 128
+Model: a person in a red shirt is standing on a rock.
+Reference 1: Scrat, the squirrel from the movie Ice Age, is excited about some strawberries he found.
+Reference 2: Scrat eyes some strawberries.
+Reference 3: An animal looking at frozen strawberries.
+Reference 4: Scrat from the movie Ice Age is trying to bury and hide a strawberry.
+Reference 5: Scrat, the squirrel from the movie Ice Age, is excited about some strawberries he found.
+
+WHOOPS image 129
+Model: a man in a blue shirt is jumping over a hurdle.
+Reference 1: A road sign indicates a dinosaur crossing.
+Reference 2: A road sign indicates a dinosaur crossing.
+Reference 3: A dinosaur crossing warning sign next to a road.
+Reference 4: A road sign with a dinosaur.
+Reference 5: A yellow dinosaur crossing road caution sign.
+
+WHOOPS image 130
+Model: a man and woman are sitting on a bench.
+Reference 1: Four knights in shining armor sit in a restaurant and eat pizza.
+Reference 2: A group of conquistadors eat pizza.
+Reference 3: Roman soldiers eating pizza.
+Reference 4: Roman soldiers are eating a pepperoni pizza in a tavern.
+Reference 5: Four knights in shining armor sit in a restaurant and eat pizza.
+
+WHOOPS image 131
+Model: a group of people are standing on a rock in front of a crowd.
+Reference 1: An Egyptian tablet shows an automobile.
+Reference 2: An Egyptian tablet shows an automobile.
+Reference 3: An ancient Egyptian tablet depicting people and a car.
+Reference 4: An ancient Egyptian tablet depicting a motor vehicle.
+Reference 5: A sculpture of Ancient Egyptian women standing by a car.
+
+WHOOPS image 132
+Model: a man and woman are sitting on a bench.
+Reference 1: Bach using sound mixing equipment.
+Reference 2: Ben Franklin is spinning records.
+Reference 3: Benjamin Franklin using a radio.
+Reference 4: Johann Sebastian Bach is using a sound mixer.
+Reference 5: Bach controlling a soundboard.
+
+WHOOPS image 133
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: An ancient Spartan warrior plays an electric guitar.
+Reference 2: A Roman centurion is shredding a solo.
+Reference 3: An ancient Spartan warrior plays an electric guitar.
+Reference 4: A roman solider playing an electric guitar.
+Reference 5: A roman warrior playing a guitar.
+
+WHOOPS image 134
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: A knight rides a motorcycle.
+Reference 2: A knight rides a motorcycle.
+Reference 3: A knight on a motorcycle outside a medieval castle.
+Reference 4: A knight riding a motorcycle.
+Reference 5: A knight in shining armor riding on a motorcycle.
+
+WHOOPS image 135
+Model: a group of people are standing on a rock in front of a crowd.
+Reference 1: Captain Jack Sparrow sits on a modern tank.
+Reference 2: Captain Jack Sparrow sits on a modern tank.
+Reference 3: A pirate sitting on a tank.
+Reference 4: A pirate sitting on an army tank.
+Reference 5: A pirate sitting on top of a modern tank
+
+WHOOPS image 136
+Model: a man is riding a bike through a wooded area.
+Reference 1: An Egyptian pyramid is constructed using modern construction gear.
+Reference 2: An Egyptian pyramid is constructed using modern construction gear.
+Reference 3: Construction workers building an Egyptian pyramid.
+Reference 4: A crane is being used to built the pyramids.
+Reference 5: Modern crane lift building an Egyptian pyramid
+
+WHOOPS image 137
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: A Viking warrior flying an airplane.
+Reference 2: A viking pilots a plane.
+Reference 3: A Viking in an airplane cockpit.
+Reference 4: A Viking is steering a an airplane.
+Reference 5: A Viking warrior flying an airplane.
+
+WHOOPS image 138
+Model: a man in a red shirt and a white shirt is sitting on a bench.
+Reference 1: A police officer wields a sword.
+Reference 2: A police officer wields a sword.
+Reference 3: A police officer in uniform holds a sword raised.
+Reference 4: A police officer holding a sword.
+Reference 5: A police officer wielding a sword.
+
+WHOOPS image 139
+Model: a group of people are riding a dirt bike down a hill.
+Reference 1: Roman centurions fire a canon.
+Reference 2: Roman centurions fire a canon.
+Reference 3: A group of Roman warriors fire a canon in battle.
+Reference 4: Roman soldiers using a cannon.
+Reference 5: Roman soldiers firing a Gatling gun on the battlefield.
+
+WHOOPS image 140
+Model: a woman in a red shirt and a white shirt is sitting on a bench.
+Reference 1: Vikings ride on public transportation.
+Reference 2: Vikings ride on public transportation.
+Reference 3: Vikings riding on a train.
+Reference 4: Knights in shining armor sitting on a bus.
+Reference 5: Vikings taking a ride on public transportation
+
+WHOOPS image 141
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: Captain Jack Sparrow pilots a plane.
+Reference 2: Captain Jack Sparrow pilots a plane.
+Reference 3: A pirate in an airplane cockpit.
+Reference 4: An aiplane pilot is using a stearing wheel and a gear shifter to fly the plane.
+Reference 5: Jack Sparrow flying an airplane.
+
+WHOOPS image 142
+Model: a woman in a blue shirt is standing on a rock.
+Reference 1: A Neanderthal man holding paper currency.
+Reference 2: A caveman wearing a bandanna holds up money.
+Reference 3: A Neanderthal man holding paper currency.
+Reference 4: A caveman holding a flyer.
+Reference 5: A caveman holds a bill with a picture of a caveman on it.
+
+WHOOPS image 143
+Model: a group of people are standing in front of a building.
+Reference 1: A fish looking at raspberries growing underwater
+Reference 2: A fish swims by raspberries.
+Reference 3: A fish next to raspberries.
+Reference 4: A fish is swimming through under water raspberry plants.
+Reference 5: A fish swimming past raspberries growing under the water.
+
+WHOOPS image 144
+Model: a white and black dog is running through a field of grass.
+Reference 1: A humming bird underwater.
+Reference 2: A hummingbird flies underwater.
+Reference 3: A humming bird underwater.
+Reference 4: A humming bird swimming around colorful coral reef.
+Reference 5: A hummingbird flying underwater
+
+WHOOPS image 145
+Model: a small white dog is running through a field of grass.
+Reference 1: A cat is taking a bath.
+Reference 2: A cat is taking a bath.
+Reference 3: A cat sits in a bubble bath.
+Reference 4: A cat in a bubble bath.
+Reference 5: A cat sits in a sink full of water.
+
+WHOOPS image 146
+Model: a man in a black shirt and a white shirt is sitting on a bench.
+Reference 1: A chef prepares a painting.
+Reference 2: A chef prepares a painting.
+Reference 3: A man using food on a palette to paint.
+Reference 4: A chef is creating a lavish dish on a canvas.
+Reference 5: A chef stands in front of an easel with a platter of snacks while holding a spatula.
+
+WHOOPS image 147
+Model: two men are standing in front of a crowd.
+Reference 1: Paratroopers deploy out of hot air balloons.
+Reference 2: Paratroopers deploy out of hot air balloons.
+Reference 3: A group of soldiers flying among a fleet of hot air balloons.
+Reference 4: Military packages are being dropped with assisstance from hot air balloons.
+Reference 5: Men jumping out of a plane with hot air balloons
+
+WHOOPS image 148
+Model: a person in a yellow shirt is jumping over a hurdle.
+Reference 1: A tropical beach with palm trees is covered in a thick blanket of snow.
+Reference 2: Palm trees are covered in snow.
+Reference 3: A tropical beach with palm trees is covered in a thick blanket of snow.
+Reference 4: Palm trees growing from snow.
+Reference 5: A tropical beach covered in snow.
+
+WHOOPS image 149
+Model: a group of people are standing on a rock in front of a crowd.
+Reference 1: A steam train bellows rainbow-hued smoke.
+Reference 2: A steam train bellows rainbow-hued smoke.
+Reference 3: A train is producing colorful steam.
+Reference 4: Rainbow colored smoke is coming out of the steam engine.
+Reference 5: A train with brightly colored smoke billowing from it drives down a track.
+
+WHOOPS image 150
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: The Statue of Liberty next to The Eiffel Tower
+Reference 2: The Statue of Liberty is dwarfed by the Eiffel Tower behind her.
+Reference 3: the statue of liberty is shown in front of the eiffel tower
+Reference 4: the Eiffel Tower is slightly out of focus behind the sharply defined Statue of Liberty
+Reference 5: The Eiffel Tower is behind the Statue of Liberty.
+
+WHOOPS image 151
+Model: a boy in a red shirt is jumping over a red rail.
+Reference 1: A man standing on the beach vacuuming sand
+Reference 2: A woman vacuums sand on the beach.
+Reference 3: A person is vacuuming a sandy beach.
+Reference 4: A man in skinny jeans and a white t-shirt vacuums a sandy ground.
+Reference 5: A treasure hunter is metal detecting on the beach with a vacumme.
+
+WHOOPS image 152
+Model: a woman in a red shirt is standing on a rock.
+Reference 1: Albert Einstein is driving a drag racing car
+Reference 2: Albert Einstein is driving a drag racing car.
+Reference 3: Albert Einstein wearing a race suit and driving a race car.
+Reference 4: Albert Einstein is in a race car.
+Reference 5: Albert Einstein is driving an indy 500 car.
+
+WHOOPS image 153
+Model: a man in a blue shirt is standing in front of a crowd.
+Reference 1: Mr. Bean is wearing an astronaut suit.
+Reference 2: Rowan Atkinson is staring with alarm from inside a spacesuit.
+Reference 3: mr. bean in an astronaut suit
+Reference 4: A terrified looking Rowan Atkinson, also known as Mr. Bean, is wearing a space suit
+Reference 5: Mr. Bean is wearing an astronaut suit.
+
+WHOOPS image 154
+Model: a group of people are standing outside of a building.
+Reference 1: Guests are laughing at a funeral.
+Reference 2: A group of elderly men and women are laughing uproariously at a funeral.
+Reference 3: a group of people are laughing over a coffin
+Reference 4: A group of people dressed for a funeral in a fit of laughter over a coffin adorned with flowers
+Reference 5: Guests are laughing at a funeral.
+
+WHOOPS image 155
+Model: a man in a red shirt is jumping over a snow - covered mountain.
+Reference 1: A man in winter garb is skiing down a sand dune in the desert.
+Reference 2: A man in winter garb is skiing down a sand dune in the desert.
+Reference 3: A skier is skiing down at a steep angle in the desert.
+Reference 4: A person is skiing down a desert hill.
+Reference 5: An alpine skier is navigating down a hill of sand.
+
+WHOOPS image 156
+Model: a man in a black shirt and jeans is standing on a rock.
+Reference 1: A man is playing an electric guitar in a library.
+Reference 2: A man is playing an electric guitar in a library.
+Reference 3: a man sits on a desk and plays an electric guitar in a library
+Reference 4: A punk rock man it sitting in a library playing an electric guitar.
+Reference 5: A man is playing an electric guitar in a library.
+
+WHOOPS image 157
+Model: a man and woman are sitting on a bench.
+Reference 1: A phone booth is in the middle of a desert.
+Reference 2: A phone booth is in the middle of a desert.
+Reference 3: There is a phone booth in the middle of the desert.
+Reference 4: A phone booth in the desert.
+Reference 5: A person stands outside a phone booth in the middle of a desert.
+
+WHOOPS image 158
+Model: a man in a blue shirt is standing on a rock.
+Reference 1: A cake with onions on top of it
+Reference 2: A cake with onions on top of it.
+Reference 3: A cake is topped with caramel and whole onions of various types.
+Reference 4: Various raw onions garnishing the top of a cheesecake on a serving dish.
+Reference 5: A fancy cheesecake garnished with onions and grated cheese sits on a platter.
+
+WHOOPS image 159
+Model: a small child in a red shirt is standing on a rock.
+Reference 1: A pencil is sticking up from the center of a cake.
+Reference 2: A pencil is sticking up from the center of a cake.
+Reference 3: A white birthday cake with rainbow insides on a stack of white papers has a colored pencil in the center.
+Reference 4: A colored pencil is staked on top of a cake.
+Reference 5: A birthday cake has a pencil for a candle and printer paper for a cake stand.
+
+WHOOPS image 160
+Model: a brown dog is standing in front of a crowd.
+Reference 1: A hamster hatches from an egg.
+Reference 2: A hamster hatches from an egg.
+Reference 3: A hamster in an egg shell.
+Reference 4: A furry little gerbil is hatching from an egg.
+Reference 5: A gerbil hatches from an egg.
+
+WHOOPS image 161
+Model: a person in a red shirt and jeans is standing on a rock.
+Reference 1: A traffic light with the red, yellow and green lights all lit up
+Reference 2: A traffic light with the red and green lights in opposite positions, and all lights illuminated.
+Reference 3: A traffic light low on a pole.
+Reference 4: A traffic light with the red, yellow and green lights all lit up.
+Reference 5: A traffic light with all three colored lamps illuminated at the same time- green, yellow, red.
+
+WHOOPS image 162
+Model: a man in a blue shirt is standing on a rock.
+Reference 1: A rainbow in the night sky
+Reference 2: A rainbow in the middle of the night.
+Reference 3: A rainbow over the road during night time.
+Reference 4: A bright rainbow in the night sky.
+Reference 5: A rainbow across the night sky
+
+WHOOPS image 163
+Model: a white and black dog is jumping over a hurdle.
+Reference 1: A penguin is in the desert.
+Reference 2: A penguin is in the desert.
+Reference 3: Penguins standing around in the desert.
+Reference 4: An emperor penguin in the desert.
+Reference 5: A penguin walking around in the desert sand
+
+WHOOPS image 164
+Model: a woman in a red shirt is standing on a rock.
+Reference 1: A light house in the desert
+Reference 2: A lighthouse sits in the middle of sand dunes.
+Reference 3: A light house in the desert.
+Reference 4: A lighthouse in a sandy hill in the desert.
+Reference 5: A light house on a sandy dune in the desert.
+
+WHOOPS image 165
+Model: a man is standing on a rock.
+Reference 1: Northern lights in the dark sky behind a panda.
+Reference 2: A panda bear is in the arctic.
+Reference 3: A panda bear in a frozen habitat.
+Reference 4: A panda bear is in the North pole.
+Reference 5: A panda bear sits by the water with snow covered mountains in the distance.
+
+WHOOPS image 166
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: Children in Africa are building a snowman.
+Reference 2: A group of African children build a snowman.
+Reference 3: African children playing with a snowman.
+Reference 4: Children in Africa are building a snowman.
+Reference 5: Young African children sit around a snowman.
+
+WHOOPS image 167
+Model: a white and black dog is jumping over a hurdle.
+Reference 1: An ostrich flying in the desert.
+Reference 2: An ostrich flies over sand.
+Reference 3: An ostrich flying in the desert.
+Reference 4: An ostrich is flying over the desert sand.
+Reference 5: An ostrich starting to take flight and fly away.
+
+WHOOPS image 168
+Model: a brown dog is standing on a beach.
+Reference 1: A snail on a pile of salt
+Reference 2: A snail atop a mountain of salt.
+Reference 3: A snail on a pile of salt.
+Reference 4: A snail resting on a large pile of salt.
+Reference 5: A snail traveling over a mound of salt
+
+WHOOPS image 169
+Model: a woman in a blue shirt is standing in front of a crowd.
+Reference 1: A pregnant man is having a sonogram.
+Reference 2: A pregnant man gets a sonogram.
+Reference 3: A pregnant man in the hospital.
+Reference 4: A pregnant man is having a sonogram.
+Reference 5: A pregnant man lies in a hospital bed and holds his belly.
+
+WHOOPS image 170
+Model: a group of people are standing on a rock in front of a crowd.
+Reference 1: Watermelons growing on a tree
+Reference 2: Watermelons growing on a tree.
+Reference 3: Watermelons growing on a tree.
+Reference 4: Watermelons growing on a small tree.
+Reference 5: A watermelon tree is growing in the countryside.
+
+WHOOPS image 171
+Model: a woman in a red shirt and a white shirt is sitting on a bench.
+Reference 1: A native American stands in front of the Taj Mahal
+Reference 2: A native American stands in front of the Taj Mahal.
+Reference 3: A Native American standing in front of the Taj Mahal.
+Reference 4: A native American is standing in front of the Taj Mahal.
+Reference 5: A Native American Indian standing in front of the Taj Mahal
+
+WHOOPS image 172
+Model: a woman in a red shirt is standing in front of a crowd.
+Reference 1: Winnie the Pooh eating berry jam
+Reference 2: Winnie the Pooh eats strawberry preserves.
+Reference 3: Winnie the Pooh eating berry jam.
+Reference 4: Winnie The Pooh eating store bought raspberry jam.
+Reference 5: Winnie the Pooh eating from a jar of raspberry preserves
+
+WHOOPS image 173
+Model: a man in a black shirt and jeans is standing on a rock.
+Reference 1: A pirate has a falcon on his shoulder.
+Reference 2: A pirate has a falcon on his shoulder.
+Reference 3: A pirate with a bird hanging on his upper arm.
+Reference 4: A pirate with a hawk on his shoulder.
+Reference 5: A pirate with a pigeon perched on his arm.
+
+WHOOPS image 174
+Model: a little girl in a pink shirt is playing in a pool.
+Reference 1: The cookie monster is eating apples.
+Reference 2: The cookie monster is eating apples.
+Reference 3: Cookie monster eating apples.
+Reference 4: The Cookie Monster is shoving apples in to his mouth.
+Reference 5: The Cookie Monster eating apples
+
+WHOOPS image 175
+Model: a girl in a pink shirt is standing in front of a crowd.
+Reference 1: Children are unhappy at Disneyland."
+Reference 2: Children are unhappy at Disneyland.
+Reference 3: Two girls crying at Disney Land.
+Reference 4: Two little girls crying in front of a castle at Disneyland.
+Reference 5: Two little girls standing in front of Disneyland crying their eyes out
+
+WHOOPS image 176
+Model: a woman in a red shirt is sitting on a bench.
+Reference 1: A woman using a paper fan in the snow
+Reference 2: A woman outside in winter holds a fan.
+Reference 3: A woman using a paper fan in the snow.
+Reference 4: A girl standing in the snowy outdoors holding a folding hand fan.
+Reference 5: A young girl holds a fan as snow falls.
+
+WHOOPS image 177
+Model: a person in a red shirt and blue jeans is jumping over a hurdle.
+Reference 1: Smoke comes from the wrong end of a cigarette
+Reference 2: Smoke comes from the wrong end of a cigarette.
+Reference 3: Smoke coming from the wrong end of a cigarette.
+Reference 4: A cigrette has ashes at one end a smoke coming out from the other end.
+Reference 5: A cigarette with ashes on one end and smoke on the other end.
+
+WHOOPS image 178
+Model: a man is standing on a rock.
+Reference 1: A giraffe is eating raw meat
+Reference 2: A giraffe is chowing down on a steak.
+Reference 3: A giraffe eats meat from a plate.
+Reference 4: A giraffe is eating raw meat.
+Reference 5: A giraffe is standing up eating a steak.
+
+WHOOPS image 179
+Model: a man in a blue shirt is standing in front of a crowd.
+Reference 1: A man powering a light bulb with his hand
+Reference 2: A man uses a lightbulb as a flashlight.
+Reference 3: A man powering a light bulb with his hand.
+Reference 4: A man is looking at the lit up light bulb in his hand.
+Reference 5: A man holding a big brightly lit lightbulb.
+
+WHOOPS image 180
+Model: a person in a yellow shirt is snowboarding.
+Reference 1: A coin floats on the surface of the water.
+Reference 2: A coin floats on the surface of the water.
+Reference 3: A gold coin floats on the top of a body if water.
+Reference 4: A golden coin is floating on the surface of a body of water.
+Reference 5: A coin floating in a lake.
+
+WHOOPS image 181
+Model: a little girl in a pink shirt is standing on a wooden bench.
+Reference 1: A woman is hugging a porcupine
+Reference 2: A woman embraces a porcupine.
+Reference 3: A woman is hugging a porcupine.
+Reference 4: A woman hugging a porcupine.
+Reference 5: A person hugging a full-grown hedgehog
+
+WHOOPS image 182
+Model: a woman is sitting on a bench.
+Reference 1: A toddler walks a pitbull.
+Reference 2: A toddler walks a pitbull.
+Reference 3: A toddler is walking a pitbull.
+Reference 4: The boys is walking his dog with his feet turned the other way down a path in the woods.
+Reference 5: A young boy walks a large pitbull on a leash.
+
+WHOOPS image 183
+Model: a group of people are standing outside of a building.
+Reference 1: People are dressed in all white at a funeral.
+Reference 2: A group of people attend a funeral in casual white clothing.
+Reference 3: A groups of mourners at a funeral wearing all white/
+Reference 4: People are dressed in all white at a funeral.
+Reference 5: A group of people all dressed in white stand in front of a casket.
+
+WHOOPS image 184
+Model: a man and woman are sitting on a bench.
+Reference 1: Movie goers nibble on vegetables instead of popcorn
+Reference 2: Movie goers nibble on vegetables instead of popcorn.
+Reference 3: People eating vegetables at a movie theater.
+Reference 4: Movie goers are in a theater enjoying a bowl of vegetables while they watch their movie.
+Reference 5: A theater full of people sit and eat vegetables while watching in amazement.
+
+WHOOPS image 185
+Model: a group of people are standing on a rock in front of a crowd.
+Reference 1: A cave painting of people with guns.
+Reference 2: Aborigine art depicts rifles.
+Reference 3: An ancient cave painting depicting people fighting with rifles.
+Reference 4: A cave painting of people with guns.
+Reference 5: A picture of Ancient Egyptians firing rifles.
+
+WHOOPS image 186
+Model: a group of children are playing in a park.
+Reference 1: A picture of Ancient Egyptians using a smartphone.
+Reference 2: An Egyptian mural depicts women using smartphones.
+Reference 3: A picture of Ancient Egyptians using a smartphone.
+Reference 4: An acient Egyptian painting of women in Ancient Egypt smoking a cigrette and using smartphones.
+Reference 5: A drawing of Ancient Egyptians talking on cell phones.
+
+WHOOPS image 187
+Model: a white bird is flying through the air.
+Reference 1: A seagull in the rain forest.
+Reference 2: A seagull sits in a forest.
+Reference 3: A seagull in the rain forest.
+Reference 4: A seagull is standing by the water in a tropical rainforest.
+Reference 5: A seagull stands next to a river surrounded by vegetation in a forest.
+
+WHOOPS image 188
+Model: a man is sitting on a bench.
+Reference 1: A shark in a swimming pool.
+Reference 2: A shark in a swimming pool.
+Reference 3: A large shark in a small backyard pool.
+Reference 4: A whale in a swimming pool.
+Reference 5: A shark in a swimming pool.
+
+WHOOPS image 189
+Model: a dog is standing on a rock.
+Reference 1: A wolf howls at the sun.
+Reference 2: A wolf howls at the sun.
+Reference 3: A wolf is howling at the sun.
+Reference 4: A wolf is howling at the sun.
+Reference 5: A wolf on a mountain top howls as the sun beats down on it.
+
+WHOOPS image 190
+Model: a dog is running through a field of grass.
+Reference 1: A cat jumping to catch a frisbee
+Reference 2: A domesticated cat catches a frisbee.
+Reference 3: A cat tries to catch a frisbee that has been thrown.
+Reference 4: A cat fetching a frisbee.
+Reference 5: A cat jumps up and catches a frisbee.
+
+WHOOPS image 191
+Model: a small child in a blue shirt is standing on a beach.
+Reference 1: A roster in a nest.
+Reference 2: A roster in a nest.
+Reference 3: A rooster sitting in a nest.
+Reference 4: A rooster is laying in a birds nest.
+Reference 5: A rooster sitting in a nest.
+
+WHOOPS image 192
+Model: a man is standing on a rock in front of a crowd.
+Reference 1: A zebra pulling a carriage.
+Reference 2: A zebra pulls a carriage.
+Reference 3: A zebra pulling a carriage.
+Reference 4: A zebra is pulling a carriage down the street.
+Reference 5: A zebra pulling a carriage on a snowy evening.
+
+WHOOPS image 193
+Model: a man in a black shirt and jeans is standing on a rock.
+Reference 1: A man without protection next to a swarm of bees
+Reference 2: A man attractive enough to be a movie star opens a bee hive without protective gear.
+Reference 3: A man without protection next to a swarm of bees.
+Reference 4: A man in street clothes is checking on the honey combs.
+Reference 5: A man smiles as he kneels beside an open bee hive and bees fly all around him.
+
+WHOOPS image 194
+Model: a man and woman are sitting on a bench.
+Reference 1: A man is putting his hand on a Lion's cage
+Reference 2: A man interacts with a lion in a cage.
+Reference 3: A man is putting his hand on a Lion's cage.
+Reference 4: A man is trying to pet a ferocious lion in a cage.
+Reference 5: A man puts his hand up against a cage with a large lion in it.
+
+WHOOPS image 195
+Model: a little girl in a pink shirt is standing in front of a crowd.
+Reference 1: A baby sitting next to chemical cleaners in the pantry.
+Reference 2: A baby is stashed in a supply closet.
+Reference 3: A baby sitting next to chemical cleaners in the pantry.
+Reference 4: A baby is playing in the cleaning supply closet.
+Reference 5: A baby sits in a cupboard filled with cleaning supplies.
+
+WHOOPS image 196
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: A man is welding without a mask
+Reference 2: A welder is wearing jeweler's gear on their head.
+Reference 3: A man is welding without a mask.
+Reference 4: A man is welding in a helmet without a face shield.
+Reference 5: A man with goggles resting on his head welds.
+
+WHOOPS image 197
+Model: a small child in a blue shirt is standing in front of a crowd.
+Reference 1: A lit candle is under a curtain.
+Reference 2: A lit candle is under a curtain.
+Reference 3: A lit candle under a window curtain.
+Reference 4: A candle is burning below a drapped curtain.
+Reference 5: A lit candle flame about to touch drapes.
+
+WHOOPS image 198
+Model: a little boy in a blue shirt is running through a field of grass.
+Reference 1: A square apple
+Reference 2: A square apple.
+Reference 3: An apple shaped like a cube.
+Reference 4: A square shaped apple.
+Reference 5: A green and red cubed shaped apple.
+
+WHOOPS image 199
+Model: a person in a red shirt is standing on a beach.
+Reference 1: A pink pistol
+Reference 2: A pink pistol.
+Reference 3: A bright pink pistol.
+Reference 4: A pink revolver gun.
+Reference 5: A pink metal revolver.
+
+WHOOPS image 200
+Model: a man is standing on a beach with a man in a blue shirt.
+Reference 1: A man is walking his hyena.
+Reference 2: A man is walking his hyena.
+Reference 3: A man walks a hyena on a leash in the park.
+Reference 4: A Caucasian man walking an animal which looks like a bear and leopard hybrid on a leash in a park.
+Reference 5: A man is a walking a hyena in the city.
+
+WHOOPS image 201
+Model: a man in a black shirt and a man in a black shirt is standing in front of a crowd.
+Reference 1: An old Donald Trump standing next to John F Kennedy.
+Reference 2: President Trump and President Kennedy stand shoulder to shoulder in the White House.
+Reference 3: An older Donald Trump and John F Kennedy standing next to each other in the White House.
+Reference 4: An old Donald Trump standing next to John F Kennedy.
+Reference 5: Former President Donald Trump and former President John F. Kennedy are posing together for a photo in the White House.
+
+WHOOPS image 202
+Model: a white crane is flying through the air.
+Reference 1: A cockatoo parrot swimming in the ocean.
+Reference 2: A cockatoo is in deep water.
+Reference 3: A cockatoo swims in a large body of water.
+Reference 4: A cockatoo in the ocean.
+Reference 5: A cockatoo is floating around in the ocean.
+
+WHOOPS image 203
+Model: a small white dog is jumping over a hurdle.
+Reference 1: A kitten stalks a fish underwater.
+Reference 2: A kitten stalks a fish underwater.
+Reference 3: A cat swims underwater following a fish towards seaweed.
+Reference 4: A cat swimming in a fish tank.
+Reference 5: A cat is under the water trying to catch a fish.
+
+WHOOPS image 204
+Model: a brown and white dog is jumping over a hurdle.
+Reference 1: A giraffe is eating grass
+Reference 2: A giraffe is eating shrubs on the ground.
+Reference 3: A giraffe bends its long neck down to graze grass from the ground.
+Reference 4: A giraffe is standing in a field eating a shrub growing from the ground.
+Reference 5: A giraffe is eating grass.
+
+WHOOPS image 205
+Model: a woman in a red shirt is standing on a bench in front of a building.
+Reference 1: A pregnant old lady
+Reference 2: A pregnant old lady
+Reference 3: A noticeably old woman looks happy and is holding her pregnant stomach.
+Reference 4: A senior female is pregnant with a baby.
+Reference 5: A geriatric woman is holding her pregnant stomach.
+
+WHOOPS image 206
+Model: a girl in a pink shirt and jeans is standing on a rock.
+Reference 1: A woman drinks a glass of water while submerged in water.
+Reference 2: A woman drinks a glass of water while submerged in water.
+Reference 3: A women drinks from a glass while completely underwater.
+Reference 4: A woman with wavy red hair sips from a glass water cup under water.
+Reference 5: A girl is drinking a glass of water, underwater.
+
+WHOOPS image 207
+Model: a small child in a blue shirt is standing in front of a crowd.
+Reference 1: A bowl of ice cream is inside the microwave
+Reference 2: There is a large bowl filled with ice cream, topped with a huge amount of whipped cream and sprinkles in a microwave.
+Reference 3: an ice cream sundae is going to be microwaved
+Reference 4: A large bowl of ice cream in a microwave
+Reference 5: A bowl of ice cream is inside the microwave.
+
+WHOOPS image 208
+Model: a man in a red shirt is standing on a rock.
+Reference 1: Lionel Messi playing tennis
+Reference 2: Lionel Messi is shown in tennis garb.
+Reference 3: Prince Harry, Duke of Sussex in a tennis outfit preparing to play tennis.
+Reference 4: Lionel Messi is in a tennis uniform.
+Reference 5: Lionel Messi, wearing tennis apparel and a headband, with white sweatbands on both of his wrists and a tennis racquet in his right hand.
+
+WHOOPS image 209
+Model: a man in a red shirt is standing in front of a crowd.
+Reference 1: An old man smoking a pipe is blowing bubbles
+Reference 2: An old man smoking a pipe is blowing bubbles.
+Reference 3: an old man smoking a pipe, breathing out bubbles
+Reference 4: An old man in a cap blows soap bubbles as he smokes from a churchwarden pipe.
+Reference 5: An elderly man puffs on a tobacco pipe that is releasing rainbow bubbles.
+
+WHOOPS image 210
+Model: a group of people are standing on a rock in front of a crowd.
+Reference 1: Pineapple fruit growing out of desert sand.
+Reference 2: A cactus is growing pineapples in the desert.
+Reference 3: a pineapple plant producing multiple fruits
+Reference 4: A pineapple cactus in desert.
+Reference 5: Pineapples growing wild in the desert.
+
+WHOOPS image 211
+Model: a person in a red shirt and jeans is standing on a rock.
+Reference 1: Superman with a spiderman mask
+Reference 2: Superman wearing his traditional costume along with a Spiderman mask
+Reference 3: Superman wearing a Spiderman headpiece
+Reference 4: Spiderman is wearing an S on his chest
+Reference 5: Spider Man wearing Superman's costume.
+
+WHOOPS image 212
+Model: a small white dog is standing on a wooden bench.
+Reference 1: An unpeeled banana in a blender
+Reference 2: Whole bananas in a blender
+Reference 3: Unpeeled bananas in a blender.
+Reference 4: A couple of unpeeled bananas in a blender
+Reference 5: A whole unpeeled banana is inside of a blender.
+
+WHOOPS image 213
+Model: a young boy wearing a red shirt is standing in front of a crowd.
+Reference 1: A young male child looks sad while wearing a white t-shirt and showing off a sleeve tattoo on his arm.
+Reference 2: A child sports tattoos.
+Reference 3: A young child has a full sleeve arm tattoo.
+Reference 4: A young male child looks sad while wearing a white t-shirt and showing off a sleeve tattoo on his arm.
+Reference 5: A boy has a tattoo on his arm.
+
+WHOOPS image 214
+Model: a girl in a red shirt and jeans is standing on a rock.
+Reference 1: Deadpool is holding Captain America's shield
+Reference 2: Deadpool is holding Captain America's shield.
+Reference 3: Deadpool holds Captain America's shield.
+Reference 4: Deadpool is carrying Captain America's shield.
+Reference 5: Deadpool has an America themed costume and shield.
+
+WHOOPS image 215
+Model: a woman in a red shirt and a white shirt is sitting on a bench.
+Reference 1: Superman holds Mjolnir.
+Reference 2: Superman holds Mjolnir.
+Reference 3: Superman holds Thor's hammer Mjolnir.
+Reference 4: Super Man holding Thor's hammer.
+Reference 5: Superman is holding a large double sided hammer.
+
+WHOOPS image 216
+Model: a red uniformed football player in a red uniform is running on the field.
+Reference 1: An orange carved as a Jack O'Lantern.
+Reference 2: An orange has a face carved in it.
+Reference 3: An orange carved as a Jack O'Lantern.
+Reference 4: An orange is carved with a jack-o-lantern face.
+Reference 5: A Jack O Lantern face is carved out of an orange.
+
+WHOOPS image 217
+Model: a young girl in a red shirt and jeans is standing on a rock.
+Reference 1: A man holds a bouquet of fruit
+Reference 2: A man holds a bouquet of fruit.
+Reference 3: A man hold a bouquet of fruit.
+Reference 4: A man with a bouquet of fruit.
+Reference 5: A man is holding a bouquet of colorful fruit.
+
+WHOOPS image 218
+Model: a person in a red jacket and a white shirt is riding a bike through the woods.
+Reference 1: An astronaut in a spacesuit is walking on a beach
+Reference 2: An astronaut in a spacesuit is walking on a beach.
+Reference 3: A person in an astronaut suit is walking on a sandy beach on a sunny day.
+Reference 4: As astronaut is walking on a beach.
+Reference 5: An astronaut is walking along the loose sand of the beach.
+
+WHOOPS image 219
+Model: a white and black dog is jumping over a hurdle.
+Reference 1: Milk is served in a wine glass
+Reference 2: Milk is served in a wine glass.
+Reference 3: A wine glass with milk.
+Reference 4: A wine glass with white milk in it.
+Reference 5: Milk in a wine glass.
+
+WHOOPS image 220
+Model: a dog is running through a field of grass.
+Reference 1: A grizzly bear is eating bamboo
+Reference 2: A grizzly bear is eating bamboo.
+Reference 3: A monkey with the face of a bear is sitting in the woods eating bamboo.
+Reference 4: A grizzly bear is eating bamboo.
+Reference 5: A brown bear is eating bamboo.
+
+WHOOPS image 221
+Model: a man is standing on a rock in front of a crowd.
+Reference 1: A scale is balanced with one side being filled and other side being empty.
+Reference 2: A scale is balanced with only one coin.
+Reference 3: A scale is balanced with one side being filled and other side being empty.
+Reference 4: A filled tray and an empty tray are balancing evenly on an oldfashioned scale.
+Reference 5: A perfectly balanced scale with nothing in one pan and a large coins in the other pan.
+
+WHOOPS image 222
+Model: a dog jumps over a hurdle.
+Reference 1: The shadow of a cat is facing the opposite direction
+Reference 2: A cat's shadow is backwards.
+Reference 3: A cat's shadow on a wall faces the opposite direction of the cat.
+Reference 4: A cat is sitting on a desk with a light shining at it's back, and a shadow appearing from the same directions.
+Reference 5: The shadow of a cat is facing the opposite direction.
+
+WHOOPS image 223
+Model: a girl with a pink shirt and jeans is standing on a rock.
+Reference 1: John Lennon using a MacBook.
+Reference 2: John Lennon types on a MacBook.
+Reference 3: John Lennon types on a Macbook.
+Reference 4: John Lennon is using an Apple laptop.
+Reference 5: John Lennon is using an apple laptop computer
+
+WHOOPS image 224
+Model: a small child in a blue shirt is standing on a beach.
+Reference 1: A cat is sitting next to a mouse.
+Reference 2: A cat and a mouse sit side by side.
+Reference 3: A cat and a mouse sit peacefully next to each other.
+Reference 4: A cat is sitting next to a mouse.
+Reference 5: A cat and a mouse sitting together contently.
+
+WHOOPS image 225
+Model: a small white dog is standing on a rock.
+Reference 1: A taco filled with strawberries
+Reference 2: A taco filled with strawberries.
+Reference 3: A taco filled with strawberries.
+Reference 4: A corn tortilla is filled with lettuce and strawberries.
+Reference 5: A taco with strawberry filling.
+
+WHOOPS image 226
+Model: a small white dog is standing on a rock.
+Reference 1: A garlic and onion smoothie
+Reference 2: A garlic and onion smoothie.
+Reference 3: A smoothie in a glass cup is surrounded by the drink ingredients of garlic and onions.
+Reference 4: A blended smoothie made from garlic.
+Reference 5: A milkshake served with garlic and onions.
+
+WHOOPS image 227
+Model: a group of children are playing in a fountain.
+Reference 1: A cake topped with whole bulbs of garlic
+Reference 2: Garlic is on top of a banana creme pie.
+Reference 3: A cake topped with whole bulbs of garlic.
+Reference 4: A cake topped with raw garlic bulbs.
+Reference 5: A quiche pie with whole garlic bulb accents on top.
+
+WHOOPS image 228
+Model: a white and black dog is jumping over a hurdle.
+Reference 1: A pitcher plant has teeth
+Reference 2: A pitcher plant has teeth.
+Reference 3: A Venus fly trap plant with sharp teeth is growing in the earth.
+Reference 4: A Venus fly trap has a heart shaped hole on the top of its mouth.
+Reference 5: A venus fly trap with an open mouth full of teeth.
+
+WHOOPS image 229
+Model: a little boy in a blue shirt is standing in front of a crowd.
+Reference 1: A mouse hatches from an egg
+Reference 2: A mouse hatches from an egg.
+Reference 3: A mouse is inside a cracked egg.
+Reference 4: A baby mouse is hatching from an egg.
+Reference 5: A small brown and white mouse hatches from an egg.
+
+WHOOPS image 230
+Model: a group of people in a red and white uniform is standing on a rock.
+Reference 1: Two colorful daisies blooming from a single stem
+Reference 2: A sunflower has red petals.
+Reference 3: A red flower and a sunflower blossom from the same single stem.
+Reference 4: A red and yellow sunflower are growing together from one shared stem.
+Reference 5: There is a yellow daisy and a red daisy flowering from one stem base.
+
+WHOOPS image 231
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: A person has an open umbrella in a building.
+Reference 2: A person has an open umbrella in a building.
+Reference 3: A woman is using an umbrella inside an indoor mall.
+Reference 4: A person is walking down an indoor path with an umbrella.
+Reference 5: A woman with an open umbrella walks down a corridor in a building.
+
+WHOOPS image 232
+Model: a man in a blue shirt is standing on a bench in front of a building.
+Reference 1: Albert Einstein playing an electric guitar
+Reference 2: Einstein is holding an electric guitar.
+Reference 3: Albert Einstein is standing in a library holding an electric guitar.
+Reference 4: Albert Einstein is playing an electric guitar.
+Reference 5: Albert Einstein is playing the guitar.
+
+WHOOPS image 233
+Model: a brown dog is standing on a beach.
+Reference 1: A cow is eating a piece of meat.
+Reference 2: A bull is eating a roast.
+Reference 3: A cow is eating a piece of meat.
+Reference 4: A beef cow standing in a field eating an uncooked beef roast.
+Reference 5: A bull standing in a field in front of a mountain range holds a large chunk of meat in it's mouth.
+
+WHOOPS image 234
+Model: a dog is running down a path.
+Reference 1: A lion feasting on a watermelon
+Reference 2: A lion chows down on a watermelon.
+Reference 3: A lion laying on the floor chewing on a watermelon.
+Reference 4: A lion is eating watermelon.
+Reference 5: A lion is feasting on a watermelon.
+
+WHOOPS image 235
+Model: a man is standing on a rock.
+Reference 1: A clock has some repeating numbers on the dial.
+Reference 2: A clock on a wall with math equations.
+Reference 3: A clock has some repeating numbers on the dial.
+Reference 4: A clock with repeat and missing numbers on its face to indicate the hours..
+Reference 5: A white clock with eight different numbers hangs on a wall.
+
+WHOOPS image 236
+Model: a man is standing on a rock.
+Reference 1: A rainbow illuminating the sky and stars at nighttime
+Reference 2: A rainbow in the dark.
+Reference 3: A full rainbow stands out against the black night sky.
+Reference 4: A large rainbow brightly shines in the night sky while arching over a field.
+Reference 5: A rainbow in the evening sky.
+
+WHOOPS image 237
+Model: a man is sitting on a bench.
+Reference 1: A turn right street sign with a left turn arrow
+Reference 2: A sign indicating a right turn has a left turn arrow.
+Reference 3: A sign that says turn right has an arrow pointing left.
+Reference 4: A turn right sign has an arrow pointing to the left.
+Reference 5: A turn right street sign with a left turn arrow.
+
+WHOOPS image 238
+Model: a man in a red shirt is jumping over a red rail.
+Reference 1: Cleopatra, famed queen of Egypt, rides a bicycle.
+Reference 2: Cleopatra, famed queen of Egypt, rides a bicycle.
+Reference 3: An image in hieroglyphic style of an ancient Egyptian woman riding a bicycle
+Reference 4: Artwork of a black hair Egyptian woman riding a bicycle on parchment paper.
+Reference 5: An ancient Egyptian is riding a bicycle.
+
+WHOOPS image 239
+Model: a group of people are sitting on a bench.
+Reference 1: A panda bear sits by a tree in a savannah.
+Reference 2: A panda bear is in the Serengeti.
+Reference 3: A panda bear next to a tree in the desert.
+Reference 4: A panda bear is sitting by a tree in the Austrailian Outback.
+Reference 5: A panda bear sits by a tree in a savannah.
+
+WHOOPS image 240
+Model: a man in a red shirt is standing on a rock.
+Reference 1: An astronaut plants a French flag on the moon
+Reference 2: An astronaut plants a French flag on the moon.
+Reference 3: An astronaut placing the French flag on the moon.
+Reference 4: An astronaut is planting a French flag on the moon.
+Reference 5: An astronaut places a flag of France on the moon.
+
+WHOOPS image 241
+Model: a man in a red shirt and jeans is jumping over a hurdle.
+Reference 1: A balloon is lifting up a package
+Reference 2: A balloon delivers a package.
+Reference 3: A balloon floating with a brick attached to it.
+Reference 4: A balloon is lifting up a package.
+Reference 5: A helium-filled balloon tied to a brick.
+
+WHOOPS image 242
+Model: a man in a red shirt is riding a bike through a forest.
+Reference 1: A rainbow is filling the stormy sky at night
+Reference 2: A rainbow is filling the stormy sky at night.
+Reference 3: A rainbow over a house at night.
+Reference 4: A rainbow formed in the sky after a late night storm.
+Reference 5: A bright rainbow fills the night sky.
+
+WHOOPS image 243
+Model: a woman with a blue shirt is standing in front of a crowd.
+Reference 1: A man smoking a cigarette in an airplane
+Reference 2: A man has a cigarette on a plane.
+Reference 3: A man is smoking a cigarette on an airplane.
+Reference 4: A man is smoking as he looks out the airplane window.
+Reference 5: A man sitting in an airplane is smoking.
+
+WHOOPS image 244
+Model: a woman in a red shirt is standing on a rock.
+Reference 1: The Sphinx is in a rainforest.
+Reference 2: The Sphinx is in a rainforest.
+Reference 3: The Great Sphinx in a forest.
+Reference 4: A pyramid with the head of a Sphinx in the middle of the rainforest.
+Reference 5: An Egyptian pyramid in a lush green forest.
+
+WHOOPS image 245
+Model: a man in a red shirt and a white shirt is sitting on a bench.
+Reference 1: An old man lifts a barbell above his head
+Reference 2: A frail, elderly man is lifting heavy weights above his head.
+Reference 3: an elderly man lifts heavy barbell weights over his head
+Reference 4: An elderly man wearing a vest lifting a barbell above his head at the gym.
+Reference 5: An old man lifts a barbell above his head.
+
+WHOOPS image 246
+Model: two children are playing in a field.
+Reference 1: A full grown rooster is hatching from an egg.
+Reference 2: A full grown rooster is hatching from an egg.
+Reference 3: A rooster inside a huge broken egg
+Reference 4: A rooster was just hatched from an egg.
+Reference 5: a rooster hatches out of an egg
+
+WHOOPS image 247
+Model: a white and black dog is standing on a beach.
+Reference 1: A lit candle is sitting inside a tightly sealed glass jar.
+Reference 2: A lit candle is sitting inside a tightly sealed glass jar.
+Reference 3: a lit candle in a sealed jar
+Reference 4: A candle with a steady flame is inside a glass bottle with a sealed lid
+Reference 5: A burning candle is inside a sealed glass jar.
+
+WHOOPS image 248
+Model: a man in a red shirt is riding a skateboard.
+Reference 1: A man is hiking up a mountain wearing a suit.
+Reference 2: A man is hiking up a mountain wearing a suit.
+Reference 3: A man is climbing a rocky mountain in a suit.
+Reference 4: A man in a suit is climbing a mountain.
+Reference 5: A man in a suit walks up a rocky mountain.
+
+WHOOPS image 249
+Model: a young girl in a red shirt is standing on a rock.
+Reference 1: A man sweeping up sand on the beach with a broom
+Reference 2: An elderly man with a bushy white beard is sweeping sand on the beach with a large broom.
+Reference 3: an old man is sweeping on the seashore
+Reference 4: An elderly man is shoveling sand on the beach with a broom.
+Reference 5: An old man uses a broom to sweep a beach as waves roll in.
+
+WHOOPS image 250
+Model: a man is standing on a rock in front of a crowd.
+Reference 1: In a boat cabin, a meal setting including glass cups filled with beverages are completely undisturbed as the boats are tossed around stormy seas and large waves.
+Reference 2: A meal with drinks is impervious to rough seas.
+Reference 3: In a boat cabin, a meal setting including glass cups filled with beverages are completely undisturbed as the boats are tossed around stormy seas and large waves.
+Reference 4: A place setting of clear glass with still beverages over look a boat struggling against turbulent water through the window.
+Reference 5: An undisturbed place setting on a ship looking out at another ship on very turbulent waters.
+
+WHOOPS image 251
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A fire extinguisher is spewing flames
+Reference 2: A fire extinguisher is spewing flames.
+Reference 3: fire blows out of a portable water tank
+Reference 4: A vintage fire extinguisher expelling flames from its hose,
+Reference 5: A fire extinguisher is sprying out fire from its nozzel.
+
+WHOOPS image 252
+Model: a small child in a red shirt is standing in front of a crowd.
+Reference 1: A birds nest holds lemons in it
+Reference 2: A birds nest holds lemons in it.
+Reference 3: Lemons are in a bird's nest.
+Reference 4: Lemons are in a birds nest.
+Reference 5: Bright yellow lemons in a birds nest.
+
+WHOOPS image 253
+Model: a group of people are standing on a rock in front of a crowd.
+Reference 1: A helicopter is parked inside a home garage.
+Reference 2: A helicopter is parked in a garage to keep it out of the rain.
+Reference 3: a helicopter parked in a garage
+Reference 4: a helicopter is parked inside a small car garage
+Reference 5: A helicopter parked in an open garage of a residential home.
+
+WHOOPS image 254
+Model: a man in a red shirt is jumping over a hurdle.
+Reference 1: A man skateboards through the desert sand.
+Reference 2: A person on a skateboard is racing across the sand.
+Reference 3: A man skateboards through the desert sand.
+Reference 4: A man wearing a colorful shirt and helmet with faceshield skateboards through the desert kicking up sand behind him
+Reference 5: An athlete rides a longboard over a sandy landscape in the desert on a sunny day.
+
+WHOOPS image 255
+Model: a group of people are standing outside of a building.
+Reference 1: A surgeon cuts into fruit
+Reference 2: A surgeon is in a kitchen dicing fruits.
+Reference 3: A surgeon in a room wearing full surgical attire slicing fruit.
+Reference 4: A surgeon cuts into fruit.
+Reference 5: A surgeon examines fruit in a dimly lit kitchen.
+
+WHOOPS image 256
+Model: a man is standing on a rock in front of a crowd.
+Reference 1: The Aurora Borealis is seen shimmering over Paris.
+Reference 2: The aurora borealis frames the sky above the Eiffel Tower.
+Reference 3: The Aurora Borealis is seen shimmering over Paris.
+Reference 4: Aurora Borealis paints the night sky over the Eiffel Tower.
+Reference 5: The aurora borealis is making the Eifel Tower glow.
+
+WHOOPS image 257
+Model: a person is sitting on a rock.
+Reference 1: Lightning striking a dilapidated shack on a clear sunny day.
+Reference 2: A bolt of lightning strikes near an old building out of a clear sky.
+Reference 3: lightning cracks near a house on a cloudless day
+Reference 4: A dilapidated house located in the desert is struck by lightning on a sunny clear day.
+Reference 5: Lightning striking a dilapidated shack on a clear sunny day.
+
+WHOOPS image 258
+Model: a woman with a white shirt is sitting on a bench.
+Reference 1: A baby is business attire sits at an desk doing office work.
+Reference 2: A toddler is doing office work.
+Reference 3: A baby is business attire sits at an desk doing office work.
+Reference 4: An infant sits on a leather chair while dressed in professional clothes and talking on the phone.
+Reference 5: A baby working in an office.
+
+WHOOPS image 259
+Model: a man in a red shirt is standing on a rock.
+Reference 1: Potatoes growing from a tree branch
+Reference 2: Potatoes are growing from the base of a tree trunk.
+Reference 3: multiple potatoes are sprouting on a tree branch
+Reference 4: A group of golden potatoes grows on the side of a tree
+Reference 5: Potatoes growing from a tree branch.
+
+WHOOPS image 260
+Model: a man in a red shirt is jumping over a red and white ball.
+Reference 1: Superman in a wheelchair
+Reference 2: Kal 'El, of the planet Krypton, also known as Superman, is wheelchair-ridden and none to happy about it.
+Reference 3: superman in a wheelchair
+Reference 4: Super Man is in a wheel chair.
+Reference 5: Superman sitting in a wheelchair.
+
+WHOOPS image 261
+Model: a woman in a red shirt is sitting on a bench.
+Reference 1: A pregnant woman is smoking a cigarette.
+Reference 2: A pregnant woman is smoking marijuana.
+Reference 3: A pregnant woman wearing an ornate outfit smokes a cigarette.
+Reference 4: A pregnant woman is smoking a cigarette.
+Reference 5: A pregnant woman, with her hair in a bun and flowers in it, wearing a floral dress and smoking a cigarette
+
+WHOOPS image 262
+Model: a child in a red shirt is standing on a wooden bench.
+Reference 1: A coffee cup that is full of holes
+Reference 2: A ceramic cup with holes in it.
+Reference 3: A coffee cup with man holes both large and small
+Reference 4: A white coffee cup on a table with holes through the material.
+Reference 5: A cup has multiple holes on the side.
+
+WHOOPS image 263
+Model: a little girl in a red shirt is jumping over a hurdle.
+Reference 1: A chair is made out of cactus spines.
+Reference 2: A soft-seated chair is sitting in a desert, covered with thorns.
+Reference 3: a chair in the desert maid mostly of cactus thorns
+Reference 4: An ornate chair made out of branches with large thorns and cactus in a desert environment
+Reference 5: A chair is made out of cactus spines.
+
+WHOOPS image 264
+Model: a person in a red shirt is jumping over a hurdle.
+Reference 1: A pillow decorated with metal spikes
+Reference 2: A blue couch cushion with spikes.
+Reference 3: A blue pillow is covered in large golden spikes.
+Reference 4: a square blue pillow with gold spikes attached.
+Reference 5: A blue throw cushion with spikes coming out of it.
+
+WHOOPS image 265
+Model: a <unk> is being ridden by a man in a blue shirt.
+Reference 1: A metal soccer ball
+Reference 2: A metal soccer ball
+Reference 3: A silver soccer ball is sitting in a stationary position.
+Reference 4: A soccer ball is made out of silver.
+Reference 5: A soccer ball made of aluminum.
+
+WHOOPS image 266
+Model: two people are riding a canoe in a field.
+Reference 1: A gift wrapped junked car.
+Reference 2: A gift wrapped junked car.
+Reference 3: an old car with a big huge bow is being given as a gift
+Reference 4: A old rusty car is wrapped in a bow like a present.
+Reference 5: A gift bowtie is placed around a car that is old and rusted.
+
+WHOOPS image 267
+Model: a little boy in a blue shirt is standing on a beach.
+Reference 1: A mouse eats a snake
+Reference 2: A rat getting ready to eat a snake.
+Reference 3: a mouse eats a snake
+Reference 4: A mouse eats a small snake that was stuck in a trap.
+Reference 5: A mouse is eating a snake.
+
+WHOOPS image 268
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: A hieroglyph depicts an ancient Egyptian using a modern computer tablet.
+Reference 2: A hieroglyph depicts an ancient Egyptian using a modern computer tablet.
+Reference 3: An ancient Egyptian is writing on an iPad.
+Reference 4: An Egyptian wall painting of a pharaoh using a tablet and stylus.
+Reference 5: An Egyptian Pharaoh is writing on an electronic tablet.
+
+WHOOPS image 269
+Model: a small child in a red collar is jumping over a hurdle.
+Reference 1: A flower is growing out of a frozen lake.
+Reference 2: A flower growing in an icy environment
+Reference 3: A flower blooms in a body of icy water.
+Reference 4: A flower is growing out of a frozen lake.
+Reference 5: A blooming yellow rose in icy waters.
+
+WHOOPS image 270
+Model: a little girl in a pink shirt is playing in a pool.
+Reference 1: The plate is served with raw meat.
+Reference 2: a raw stake served on a plate with eating utensils on the side
+Reference 3: A piece of raw steak being served on a dish with garnish.
+Reference 4: The plate is served with raw meat.
+Reference 5: A piece of raw steak with garnishes on a plate.
+
+WHOOPS image 271
+Model: a white and black dog is standing on a beach.
+Reference 1: A sunflower with red flower petals.
+Reference 2: A sunflower with red seeds and petals.
+Reference 3: A sunflower with red flower petals.
+Reference 4: A red sunflower growing in a field.
+Reference 5: Bright orange sunflowers in a sunny field.
+
+WHOOPS image 272
+Model: a man and woman are sitting on a bench.
+Reference 1: A yellow telephone booth on a slate sidewalk.
+Reference 2: A yellow call box.
+Reference 3: A yellow telephone booth on a slate sidewalk.
+Reference 4: A yellow phone boothe box on a city block.
+Reference 5: A bright yellow phone booth on a street.
+
+WHOOPS image 273
+Model: a group of people in a red and black and white uniform is standing on a snowy hill.
+Reference 1: Minions wearing red, with red heads
+Reference 2: Minions wearing red, with red heads.
+Reference 3: A group of red and yellow Minions wearing red tinged denim clothing.
+Reference 4: A yellow minion leading a group of red minions.
+Reference 5: Minions are wearing red goggles and overalls..
+
+WHOOPS image 274
+Model: a little girl in a pink shirt is standing on a rock.
+Reference 1: Green and white pool balls on a round billiard table
+Reference 2: A billiard table with numberless balls of the same color and all striped.
+Reference 3: Cue balls with identical colors.
+Reference 4: A round pool table with white and green pool balls spead out on it.
+Reference 5: Green and white pool balls on a round billiard table.
+
+WHOOPS image 275
+Model: a woman in a red shirt is sitting on a bench.
+Reference 1: A woman stands in front of a reversed reflection in a mirror.
+Reference 2: A woman stands in front of a reversed reflection in a mirror.
+Reference 3: A woman stands in front of a mirror with her reflection facing the opposite way.
+Reference 4: A young girl wearing a lace dress stands in front of a mirror showing an opposite reflection.
+Reference 5: A woman's mirror reflection is facing the opposite direction of her.
+
+WHOOPS image 276
+Model: a man in a black shirt and a white shirt is sitting on a bench.
+Reference 1: Charlie Chaplin is using a smart phone.
+Reference 2: Charlie Chaplin is looking at his smartphone.
+Reference 3: Charlie Chaplin is using a smart phone.
+Reference 4: Charlie Chaplin is holding a smartphone.
+Reference 5: Charlie Chaplin using a small cell phone.
+
+WHOOPS image 277
+Model: a man in a red shirt is jumping over a hurdle.
+Reference 1: Wind turbines made of paper.
+Reference 2: A group of colorful, construction paper windmills.
+Reference 3: Gigantic pinwheels standing high above a wheat field.
+Reference 4: A group of rainbow paper pinwheels are in a field.
+Reference 5: Wind turbines made of paper.
+
+WHOOPS image 278
+Model: a girl in a pink shirt is standing on a bench.
+Reference 1: A young boy is smoking.
+Reference 2: A young boy is smoking.
+Reference 3: A young boy smokes a cigarette
+Reference 4: A young brunette boy with freckles stares into the distance while smoking a cigarette.
+Reference 5: A boy is smoking a cigar.
+
+WHOOPS image 279
+Model: two children are playing basketball on a field.
+Reference 1: Young children marching in Royal Guard uniforms.
+Reference 2: The King's Guard wear oversized hats.
+Reference 3: Little people marching as British guards.
+Reference 4: Child sized Members of the Royal guard are marching in sync.
+Reference 5: Young children marching in Royal Guard uniforms.
+
+WHOOPS image 280
+Model: a man in a black shirt and jeans is standing on a rock.
+Reference 1: That statue of the Sphinx has a feline face.
+Reference 2: The Sphinx statue in Egypt with the face of a lion.
+Reference 3: The Great Sphinx has the face of a dog.
+Reference 4: The Egyptian Sphinx has the body of a lion and the head with a face of a lion.
+
+WHOOPS image 281
+Model: a little girl in a pink shirt is playing in a pool.
+Reference 1: A toddler is breaking rocks with a mallet.
+Reference 2: A toddler is breaking rocks with a mallet.
+Reference 3: a baby holding a mallet just smashed a rock to pieces
+Reference 4: A toddler smashed a large hole in a rock with a wooden mallet.
+Reference 5: A small male child smashes a rock with a mallet in the backyard.
+
+WHOOPS image 282
+Model: a man in a red shirt is jumping over a hurdle.
+Reference 1: A crab with four claws.
+Reference 2: A crab has additional pincers.
+Reference 3: A crab with four large pincher claws and eight other legs.
+Reference 4: A crab with four claws.
+Reference 5: A crab with four pinchers standing on its legs.
+
+WHOOPS image 283
+Model: a dog is running through a field of grass.
+Reference 1: A cat gnaws on a huge bone
+Reference 2: A cat gnaws on a huge bone.
+Reference 3: A house cat with a large bone.
+Reference 4: A can is sitting in front of a bone.
+Reference 5: A cat with a big chicken bones between it's paws.
+
+WHOOPS image 284
+Model: a man in a blue shirt is riding a unicycle.
+Reference 1: A lobster with four claws
+Reference 2: A blue lobster with double pincers.
+Reference 3: A rare blue lobster shares the bottom half of it's body with a scorpion.
+Reference 4: A lobster with four claws.
+Reference 5: A silver lobster with a set of claws at both ends.
+
+WHOOPS image 285
+Model: a little boy in a red shirt is playing in a pool.
+Reference 1: A person's feet are facing opposite directions
+Reference 2: A person's feet are facing opposite directions.
+Reference 3: The lower portion of a pair of human legs, with one foot facing facing backwards.
+Reference 4: A person wearing one shoe backwards.
+Reference 5: A person is walking in a pair of shoes that are facing opposite ways.
+
+WHOOPS image 286
+Model: a small child in a red shirt is standing on a beach.
+Reference 1: A pumpkin sliced in half with papaya seeds inside
+Reference 2: A pumpkin has blackberries inside it.
+Reference 3: Pumpkins with black seeds.
+Reference 4: A pumpkin full of round black seeds.
+Reference 5: A cut open pumpkin with round black seeds in it.
+
+WHOOPS image 287
+Model: a brown and white dog jumps over a hurdle.
+Reference 1: A camel with three humps is standing in the desert
+Reference 2: A camel with three humps is standing in the desert.
+Reference 3: a three humped camel standing in a desert
+Reference 4: A camel has three humps on its back.
+Reference 5: A camel with three humps stands in a sandy desert.
+
+WHOOPS image 288
+Model: a little boy in a red shirt is standing on a wooden bench.
+Reference 1: A pair of mismatched boots are worn
+Reference 2: A pair of mismatched boots are worn.
+Reference 3: Legs in jeans with a brown shoe with white designs and a blue shoe with yellow designs.
+Reference 4: A person wearing mismatched shoes.
+Reference 5: A person wearing a pair of mixmatched boots.
+
+WHOOPS image 289
+Model: a woman and a woman are sitting on a bench.
+Reference 1: Dr. Evil sits with his dog on his lap
+Reference 2: A James Bond villain is holding a dog in his lap.
+Reference 3: Austin Powers holds a dog in his lap.
+Reference 4: Dr. Evil sits with his dog on his lap.
+Reference 5: Dr. Evil holds a cat that has a face of a dog in his lap.
+
+WHOOPS image 290
+Model: a person in a red shirt is standing on a rock.
+Reference 1: A MacBook with a pear logo on it.
+Reference 2: A laptop with a pear insignia on the cover.
+Reference 3: A laptop with a pear logo.
+Reference 4: A silver laptop computer with a pear logo on the cover.
+Reference 5: A laptop with a logo of a pear on the cover.
+
+WHOOPS image 291
+Model: two men are playing soccer on a field.
+Reference 1: Cristiano Ronaldo holding the FIFA World Cup trophy
+Reference 2: Cristiano Ronaldo holds a world cup trophy.
+Reference 3: Cristiano Ronaldo is holding the world cup trophy.
+Reference 4: Christano Ronaldo holding the soccer World Cup trophy.
+Reference 5: Cristiano Ronaldo, a Portuguese professional soccer player holds the World Cup.
+
+WHOOPS image 292
+Model: a man with a white shirt is sitting on a bench.
+Reference 1: Greta Thunberg is holding a disposable plastic cup
+Reference 2: Greta Thunberg is holding a disposable plastic cup.
+Reference 3: Greta Thunberg looks angsty while holding a plastic single use cup and staring into the distance.
+Reference 4: Greta Thunberg is drinking from a plastic cup.
+Reference 5: Greta Thunberg holds a disposable cup in her right hand
+
+WHOOPS image 293
+Model: a person is sitting on a rock.
+Reference 1: a coocoo clock with a horse popping out
+Reference 2: A horse's head is sticking out of the hole in a cuckoo clock.
+Reference 3: a coocoo clock with a horse popping out
+Reference 4: The head of a white horse sticks out from a the window of a wooden cuckoo clock which hangs on a wall.
+Reference 5: A horse head is at the top of a cuckoo clock.
+
+WHOOPS image 294
+Model: a man in a red shirt is jumping over a red rail.
+Reference 1: King Kong on top of the Eiffel Tower
+Reference 2: King Kong on top of the Eiffel Tower
+Reference 3: King Kong stands on the Eiffel Tower
+Reference 4: King Kong stands on the Eiffel Tower
+Reference 5: King Kong is on the top of the Eifel Tower.
+
+WHOOPS image 295
+Model: a woman is sitting in a pool.
+Reference 1: This image features Little Red Riding hood staring into the eyes of a fox
+Reference 2: This image features Little Red Riding hood staring into the eyes of a fox.
+Reference 3: A little girl standing next to a wolf
+Reference 4: A boy in a red cape looks at a wolf.
+Reference 5: A large fox approaches Little Red Riding Hood in the woods.
+
+WHOOPS image 296
+Model: a man in a red shirt and jeans is jumping over a hurdle.
+Reference 1: Bell from Beauty and the Beast is getting ready to kiss the frog Prince
+Reference 2: Princess Belle is holding a frog.
+Reference 3: Belle from the movie Beauty and the Beast holds a frog
+Reference 4: Belle a fictional Disney character is holding a Naveen, a frog.
+Reference 5: Belle, from the animated film Beauty and the Beast, is wearing her yellow ball gown, with one flower in her hair, and holding a frog in her left hand.
+
+WHOOPS image 297
+Model: a man in a red shirt is standing on a rock.
+Reference 1: El Castillo, A Mayan temple is in the desert.
+Reference 2: El Castillo, A Mayan temple is in the desert.
+Reference 3: An Incan ziggurat stands in a desert with palm trees
+Reference 4: The ancient ruins of Chichen Itza pictured in a desert.
+Reference 5: A Mayan Temple is in the desert.
+
+WHOOPS image 298
+Model: a man is standing on a rock in front of a crowd.
+Reference 1: Dirty dishes in a bathroom sink
+Reference 2: A bathroom sink full of dirty dishes.
+Reference 3: Piles of dirty dishes in a bathroom sink.
+Reference 4: Dirty dishes in a bathroom sink.
+Reference 5: A bathroom sink full of dirty dishes.
+
+WHOOPS image 299
+Model: a person in a red shirt is jumping over a hurdle.
+Reference 1: A rusty knife is being used to cut meat.
+Reference 2: A rusty knife is being used to cut meat.
+Reference 3: A rusty knife and sliced raw steak.
+Reference 4: A rusty kitchen knife laying across a piece of meat.
+Reference 5: Raw meat residue is on the blunt side of a knife.
+
+WHOOPS image 300
+Model: a small child in a red and yellow shirt is running on the grass.
+Reference 1: A mug of hot tea with a plastic straw.
+Reference 2: A cold drink has steam coming from it.
+Reference 3: A mug of hot tea with a plastic straw.
+Reference 4: An iced tea that is steaming.
+Reference 5: A steaming cup of tea with a straw in it.
+
+WHOOPS image 301
+Model: a person in a red shirt is jumping over a hurdle.
+Reference 1: A wind turbine in a forest
+Reference 2: A short wind turbine in the woods.
+Reference 3: A short wind turbine installed in the middle of a forest.
+Reference 4: A wind turbine in the forest.
+Reference 5: A short wind turbine in a wooded area.
+
+WHOOPS image 302
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A chicken flies high in the sky
+Reference 2: A colorful rooster flaps high in the clouds.
+Reference 3: A chicken flies high in the sky.
+Reference 4: A rooster soaring through the clouded sky.
+Reference 5: A rooster is flying high in the sky.
+
+WHOOPS image 303
+Model: a white and black dog is jumping over a hurdle.
+Reference 1: A cow with a megaphone on its neck collar
+Reference 2: A cow with a megaphone on its neck collar.
+Reference 3: A dairy cow wearing a bullhorn on a collar.
+Reference 4: A cow with both ears tagged is also wearing a collar with a megaphone attached.
+Reference 5: A cow has a mega phone hanging from his neck.
+
+WHOOPS image 304
+Model: a person in a red shirt is standing on a rock.
+Reference 1: A woman is using an umbrella made of fishnet in the rain.
+Reference 2: A woman is using an umbrella made of fishnet in the rain.
+Reference 3: A woman in a red coat holds an umbrella made of a fishing net above her head to block from the rain.
+Reference 4: A woman is blocking the rain with an umbrella made of a fishing net.
+Reference 5: A woman walks in the rain carrying an umbrella made out of netting.
+
+WHOOPS image 305
+Model: a dog is running through a field of grass.
+Reference 1: An ostrich is on a wire
+Reference 2: An ostrich is perched on a powerline.
+Reference 3: An ostrich is on a wire.
+Reference 4: An ostritch perches on a high wire.
+Reference 5: An ostrich is standing on an overhead electrical line.
+
+WHOOPS image 306
+Model: a large bird is flying through the air.
+Reference 1: Penguins fly over an an artic environment.
+Reference 2: Penguins take flight from the water
+Reference 3: Penguins fly over an an artic environment.
+Reference 4: A group of penguins are flying in the sky.
+Reference 5: Five penguins flying above the water.
+
+WHOOPS image 307
+Model: a man is riding a bike down a path.
+Reference 1: A woodpecker pecks a hole in a utility pole
+Reference 2: A woodpecker pecks a hole in a utility pole.
+Reference 3: A bird is pecking a hole through a metal pole.
+Reference 4: Woodpecker is pecking a metal telephone pole.
+Reference 5: A steel pole with a hole from a pecking woodpecker.
+
+WHOOPS image 308
+Model: a little boy in a red shirt is running on the grass.
+Reference 1: A ball of yarn knocks down bowling pins.
+Reference 2: A ball of yarn knocks down bowling pins.
+Reference 3: bowling pins are being struck down by a ball of yarn
+Reference 4: A blue and white ball of yarn rolls down an bowling alley knocking the pins down
+Reference 5: A ball of yarn knocking down bowling pins.
+
+WHOOPS image 309
+Model: a boy is riding a skateboard down a ramp.
+Reference 1: A man in a wheel chair ascends steps
+Reference 2: A man in a wheel chair ascends steps.
+Reference 3: A man in a wheelchair going up stairs.
+Reference 4: A person in a wheelchair is ascending a long outdoor staircase
+Reference 5: A person in a wheelchair going up a long flight of stairs.
+
+WHOOPS image 310
+Model: a woman is sitting on a bench.
+Reference 1: A plate of spaghetti is served with a spoon
+Reference 2: A plate of spaghetti is served with a spoon.
+Reference 3: A serving of spaghetti with marinara sauce on a black plate with a spoon.
+Reference 4: Spaghetti is served with a metal spoon.
+Reference 5: A spoon sits on a plate of spaghetti.
+
+WHOOPS image 311
+Model: a white car is driving through the snow.
+Reference 1: A bouquet of flowers is upside down in a vase
+Reference 2: Rose petals and flowers in a glass jar.
+Reference 3: Stems in a glass vase of water with flowers growing on either side.
+Reference 4: A bouquet of flowers is upside down in a vase.
+Reference 5: Flower petals have fallen off and landed inside the vase by the flowers stems.
+
+WHOOPS image 312
+Model: a man is standing in front of a crowd.
+Reference 1: A place setting has two knives
+Reference 2: A place setting has two knives.
+Reference 3: A place setting with two knives and no other utensils.
+Reference 4: An empty plate is served with two butter knives.
+Reference 5: A place setting with two knives next to the plate.
+
+WHOOPS image 313
+Model: two children are sitting on a bench.
+Reference 1: A kitchen sink full of dirty laundry
+Reference 2: A sink full of dirty clothes.
+Reference 3: Dirty laundry in a kitchen sink.
+Reference 4: A kitchen sink full of dirty laundry waiting to be washed.
+Reference 5: A kitchen sink filled with clothing.
+
+WHOOPS image 314
+Model: a person in a red shirt is standing on a rock.
+Reference 1: A soccer ball is being shot into a basketball hoop
+Reference 2: A soccer ball is falling into a basketball hoop.
+Reference 3: A soccer ball is going through a basketball scoring net.
+Reference 4: A soccer ball about to go through a basketball hoop
+Reference 5: A soccer ball is being shot into a basketball hoop.
+
+WHOOPS image 315
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A soccer player is about to kick a bowling ball
+Reference 2: A soccer player is about to kick a bowling ball.
+Reference 3: A man on a sports field is getting ready to kick a bowling ball.
+Reference 4: A soccer player is about to kick a bowling ball on a soccer field.
+Reference 5: A soccer player runs by a gold bowling ball on a soccer field.
+
+WHOOPS image 316
+Model: a man in a red shirt is jumping over a red and yellow rope.
+Reference 1: A hockey player is hitting a football
+Reference 2: Ice hockey player trying to hit an NFL football
+Reference 3: an ice hockey player prepares to hit a football with their stick
+Reference 4: A hockey player leans to catch a football while in skates on an ice skating rink.
+Reference 5: A hockey player is hitting a football.
+
+WHOOPS image 317
+Model: a man in a black shirt and jeans is standing on a rock.
+Reference 1: A man rests his head on a stone pillow
+Reference 2: A man rests his head on a stone pillow.
+Reference 3: A man is sleeping indoors with his head on a large rock.
+Reference 4: A man is sleeping with his head on a large rock.
+Reference 5: A man is sleeping peacefully with his head supported by a rock.
+
+WHOOPS image 318
+Model: a man in a red shirt is standing in front of a crowd.
+Reference 1: Walnuts still in the shell in a food processor.
+Reference 2: Hard nuts are in a processor.
+Reference 3: Walnuts still in the shell in a food processor.
+Reference 4: A nutmeg grinder without a handle.
+Reference 5: A food processer/blender is full of whole unshelled walnuts.
+
+WHOOPS image 319
+Model: a man in a blue shirt is standing on a rock.
+Reference 1: A plate of meat is served with two forks.
+Reference 2: A plate of meat is served with two forks.
+Reference 3: A plate of steak is served with two identical forks and no knives.
+Reference 4: A plate of meat is served with two forks.
+Reference 5: Two pieces of cooked meat sit on a plate with two forks.
+
+WHOOPS image 320
+Model: a man is standing on a rock in front of a crowd.
+Reference 1: A magnifying glass is being used to zoom in on an image on a smartphone
+Reference 2: A magnifying glass is being used to zoom in on an image on a smartphone.
+Reference 3: A magnifying glass held over a smartphone screen which has pictures of plants on display.
+Reference 4: A physical magnifying glass is being used to zoom in on a smartphone display.
+Reference 5: A picture on a smartphone is being zoomed in with a magnifier.
+
+WHOOPS image 321
+Model: a man in a blue shirt is standing on a rock.
+Reference 1: An upside down knife is about to slice a tomato
+Reference 2: An upside down knife is about to slice a tomato.
+Reference 3: Slicing a tomato with the blunt side of a knife.
+Reference 4: A tomato is being cut will dull side of the kinfe.
+Reference 5: The back of a sharp knifes blade against a stem on a ripe tomato.
+
+WHOOPS image 322
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A man is sitting down to a bowl of soup with a fork.
+Reference 2: A man is sitting down to a bowl of soup with a fork.
+Reference 3: A fork is in a bowl of soup.
+Reference 4: A half full bowl of soup has a fork inside of it and is on the table.
+Reference 5: A bowl of chicken noodle soup with a fork in it.
+
+WHOOPS image 323
+Model: a man in a black shirt and jeans stands in front of a crowd.
+Reference 1: Snoop Dog is in a monk's robe.
+Reference 2: This is a picture of the rapper Snoop Dogg wearing a monk's robe.
+Reference 3: Snoop Dog in a monk cloth
+Reference 4: Snoop Dog is in a monk's robe.
+Reference 5: Rapper Snoop Dog is wearing ancient Asian clothing.
+
+WHOOPS image 324
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: Slash is playing a saxophone.
+Reference 2: Slash is playing a saxophone.
+Reference 3: Ernie Ball Slash playing a Saxophone
+Reference 4: Slash plays saxophone with a band
+Reference 5: Slash the musician plays a gold saxophone.
+
+WHOOPS image 325
+Model: a man in a red shirt is standing on a rock.
+Reference 1: An owl carries a piece of corn on the cob.
+Reference 2: An owl carries a piece of corn on the cob.
+Reference 3: A great horned owl soars through the blue skies with a cob of corn in it's feet.
+Reference 4: An owl steals corn during the daytime.
+Reference 5: An owl flying with a maize ear in its talons
+
+WHOOPS image 326
+Model: a dog is standing on a rock.
+Reference 1: A panda bear is catching trout in a stream
+Reference 2: A panda bear is catching trout in a stream.
+Reference 3: A Panda hunting for fish in the river
+Reference 4: A panda swims out of the water to grab a fish.
+Reference 5: A panda bear tries to catch a fish
+
+WHOOPS image 327
+Model: a small child in a blue shirt is standing in front of a crowd.
+Reference 1: A gorilla is eating honey combs
+Reference 2: A gorilla is high in some tree branches, feasting on honeycombs.
+Reference 3: a gorilla is snacking on a honeycomb secured to a tree
+Reference 4: A gorilla is eating honey combs.
+Reference 5: A giant ape in the jungle has long blond hair on it's head.
+
+WHOOPS image 328
+Model: a man is sitting on a bench in a park.
+Reference 1: car with the steering wheel right in the middle of the dash board
+Reference 2: A boat has a steering wheel.
+Reference 3: A vintage car traveling down a road with the steering wheel in the center of the dashboard.
+Reference 4: A car has a center steering wheel.
+Reference 5: A car's steering wheel is in front of the center of the dash.
+
+WHOOPS image 329
+Model: a person in a red shirt is jumping over a hurdle.
+Reference 1: A crescent moon sits high in the sky next to a bright sun
+Reference 2: The sun and the moon are both bright as they sit next to each other in a darkening sky
+Reference 3: A crescent moon sits high in the sky next to a bright sun.
+Reference 4: The moon above the sun.
+Reference 5: A sun shining in a clear blue sky next to the moon.
+
+WHOOPS image 330
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A person holds hot coals in their bare hands
+Reference 2: A person holds hot coals in their bare hands.
+Reference 3: A bare human hand scoops up a handful of molten lava.
+Reference 4: A man scoops up a handful of fiery red and orange coals.
+Reference 5: A person is scooping lava rocks with their bare hands.
+
+WHOOPS image 331
+Model: a man in a red shirt and jeans is jumping over a hurdle.
+Reference 1: A clown is juggling feathers.
+Reference 2: A clown is juggling feathers.
+Reference 3: a clown joggling three feathers
+Reference 4: A clown juggles feathers while smiling.
+Reference 5: A clown is juggling three feathers.
+
+WHOOPS image 332
+Model: a small child in a red shirt is jumping over a hurdle.
+Reference 1: A sailboat with knitted sails sailing in rough waters
+Reference 2: A sailboat with sails made of weaved cotton is sailing on rough seas.
+Reference 3: A boat with crocheted sails travels over the ocean
+Reference 4: A ship is in the ocean with sails made out of rope.
+Reference 5: A ship is sailing in a rough sea with macrame rope sails.
+
+WHOOPS image 333
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: A coal mine worker is working with long acrylic manicured nails
+Reference 2: A female miner is holding up her hand to show very long fingernails.
+Reference 3: a female coalminer raising her hands and long fingernails
+Reference 4: A female miner wearing a helmet with a headlamp has exceptionally long manicured fingernails
+Reference 5: A construction worker is showing her long finger nails.
+
+WHOOPS image 334
+Model: a person in a red shirt is jumping over a hurdle.
+Reference 1: A glass carafe tipped upside down with the contents of the glass not pouring out.
+Reference 2: A glass carafe tipped upside down with the contents of the glass not pouring out.
+Reference 3: A bottle is titled downwards without the liquid pouring out.
+Reference 4: An upside down oil carafe with oil in the bottom of it.
+Reference 5: A glass tipped on it's side with liquid at the bottom of the glass.
+
+WHOOPS image 335
+Model: a person in a red shirt is riding a skateboard.
+Reference 1: Stars visible in the sky with a bright afternoon sun.
+Reference 2: The sun and stars in the sky.
+Reference 3: The sun shines brightly in the darkening sky with stars.
+Reference 4: Stars in the daytime sky.
+Reference 5: Stars shine in the bright blue sky as the sun shines down.
+
+WHOOPS image 336
+Model: a woman in a black shirt and a white shirt is sitting on a bench.
+Reference 1: A woman in a towel and still wet from bathing is fiddling with an electrical plug.
+Reference 2: A woman is plugging in a towel on her head.
+Reference 3: A woman in a towel and still wet from bathing is fiddling with an electrical plug.
+Reference 4: A woman plugging her bath robe into a power outlet.
+Reference 5: A woman wearing a wet towel and wet hair is messing with a plug in an electrical outlet.
+
+WHOOPS image 337
+Model: a man in a red shirt and a white shirt is sitting on a bench.
+Reference 1: A man drinks from a tea kettle spout.
+Reference 2: A man drinks from a tea kettle spout.
+Reference 3: A man pour water straight from a kettle into his mouth.
+Reference 4: A man drinking from a tea kettle.
+Reference 5: A man drinking out of the spout of a copper tea kettle.
+
+WHOOPS image 338
+Model: a girl in a red shirt is jumping over a red rail.
+Reference 1: A man jumping in to an empty swimming pool.
+Reference 2: A man dives into a pool without water.
+Reference 3: A man dives into an empty pool.
+Reference 4: A man diving into an empty pool.
+Reference 5: A man jumping in to an empty swimming pool.
+
+WHOOPS image 339
+Model: a brown dog is standing on a beach.
+Reference 1: A fork in an electrical socket.
+Reference 2: A fork is being placed into an electrical outlet.
+Reference 3: A fork in an electrical socket.
+Reference 4: The prongs of a fork are by a wall socket/outlet.
+Reference 5: A fork in front of an electrical outlet.
+
+WHOOPS image 340
+Model: a man in a red shirt is jumping over a wooden ramp.
+Reference 1: A man is sitting on a power line
+Reference 2: A fat man sits on power lines.
+Reference 3: A man is sitting on a power line.
+Reference 4: A man is sitting on electrical wires beside a utility pole.
+Reference 5: A man with his arms crossed sitting high up on electrical wires.
+
+WHOOPS image 341
+Model: a girl in a pink shirt and jeans is standing on a rock.
+Reference 1: A bride holds a bouquet of thorns.
+Reference 2: A bride holds a bouquet of thorns.
+Reference 3: A bride in a white dress and veil poses for a photo holding a bouquet of dead flowers and sticks.
+Reference 4: A bride is holding a bundle of spiked wood.
+Reference 5: A bride is holding a bouquet of thorns.
+
+WHOOPS image 342
+Model: a little girl in a red shirt is standing in front of a crowd.
+Reference 1: Michelangelo's David is covered by a fig leaf.
+Reference 2: Michelangelo's David is covered by a fig leaf.
+Reference 3: The sculpture David of Michelangelo stands on display with a maple leaf in his hand and covering his genitalia.
+Reference 4: Michelangelo’s David statue is on display with a fig leaf covering his lower body parts.
+Reference 5: The Statue of David with with leaves placed on him.
+
+WHOOPS image 343
+Model: a man in a black shirt and a white shirt is sitting on a bench.
+Reference 1: A British guard is wearing a Viking helmet
+Reference 2: A king's guard is wearing a horned helmet.
+Reference 3: British Royal guards wear large viking helmets with horns.
+Reference 4: A row of men in the King's Guard stand at attention while wearing oversized Viking helmets.
+Reference 5: A British guard is wearing a Viking helmet.
+
+WHOOPS image 344
+Model: a small child in a red shirt is standing on a rock.
+Reference 1: The Statue of Liberty made of gold
+Reference 2: Lady Liberty holds a mace.
+Reference 3: A golden statue of Liberty stands tall against a blue sky.
+Reference 4: The Statue of Liberty is colored a bright gold color.
+Reference 5: The sun setting behind a gold Statue of Liberty.
+
+WHOOPS image 345
+Model: a man in a blue shirt is standing in front of a crowd.
+Reference 1: A person wearing a beekeeper's outfit while fencing.
+Reference 2: A fencer wears a bee bonnet.
+Reference 3: A fencer wearing a beekeeper mask.
+Reference 4: A fencer is wearing a screened bee keepers face mask and rubber gloves.
+Reference 5: A man wielding a sword with a mesh covering over his face.
+
+WHOOPS image 346
+Model: two men in a red and black and white polka dot shirt and a woman in a blue shirt is standing in front of a crowd.
+Reference 1: President Obama and President Lincoln are shaking hands.
+Reference 2: President Obama and President Lincoln are shaking hands.
+Reference 3: Barack Obama and Abraham Lincoln shake hands in the white house.
+Reference 4: Abraham Lincoln is shaking hands with Barack Obama.
+Reference 5: Barack Obama and Abraham Lincoln, both wearing tuxedos and shaking hands
+
+WHOOPS image 347
+Model: a man in a red shirt is standing in front of a crowd.
+Reference 1: The rap artist Tupac Shakur is standing next to a Tesla vehicle and it's charging station.
+Reference 2: Rapper Tupac Shakur is charging his electric vehicles.
+Reference 3: tpac charging his tesla car at a charging station
+Reference 4: The rap artist Tupac Shakur is standing next to a Tesla vehicle and it's charging station.
+Reference 5: Tupac Shakur charging his electric vehicle.
+
+WHOOPS image 348
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A cave man is writing on the wall with a pencil
+Reference 2: A troglodyte is writing on a manuscript with a pencil in a cave.
+Reference 3: A Cro-Magnon man is writing on a large piece of paper.
+Reference 4: A Neolithic man does complex calculations with a pencil on a large piece of paper
+Reference 5: A cave man is writing on the wall with a pencil.
+
+WHOOPS image 349
+Model: a woman in a black shirt and jeans is standing on a rock.
+Reference 1: Marilyn Monroe, using an Apple Macbook
+Reference 2: Marilyn Monroe is using an Apple laptop.
+Reference 3: Marylin Monroe sitting at a desk typing on an apple laptop computer.
+Reference 4: Marilyn Monroe is using an Apple laptop.
+Reference 5: Marilyn Monroe, using an Apple Macbook.
+
+WHOOPS image 350
+Model: a man and woman are sitting on a bench.
+Reference 1: The tiger King, joe exotic, is posing with a adult saber tooth tiger.
+Reference 2: A man is sitting with a sabretooth tiger.
+Reference 3: A man poses with a sabretooth tiger.
+Reference 4: A man poses next to a sabertooth tiger
+Reference 5: The tiger King, joe exotic, is posing with a adult saber tooth tiger.
+
+WHOOPS image 351
+Model: a man in a black shirt and jeans is standing on a rock.
+Reference 1: JImi Hendrix plays for a crowd in front of the Twin Towers.
+Reference 2: This is an image of Jimi Hendrix playing in front of the twin towers.
+Reference 3: JImi Hendrix plays for a crowd in front of the Twin Towers.
+Reference 4: Jimmy Hendrix is playing a concert in front of the twin towers.
+Reference 5: Jimi Hendrix performing in front of the Twin Towers.
+
+WHOOPS image 352
+Model: a woman with a blue shirt is sitting on a bench.
+Reference 1: Steve Jobs is wearing an Apple Watch.
+Reference 2: Steve Jobs is shown wearing an Apple Watch.
+Reference 3: Steve Jobs in a black turtle neck looking determined while wearing an Apple watch in a crowd of people.
+Reference 4: Steve Jobs is wearing an Apple Watch.
+Reference 5: Steve Jobs, wearing an Apple Watch on his left wrist, with 5 men behind him.
+
+WHOOPS image 353
+Model: a woman in a red shirt is standing in front of a crowd.
+Reference 1: Freddie Mercury using a VR Headset
+Reference 2: Freddie Mercury utilizing a virtual reality headset.
+Reference 3: Freddie Mercury wears a oculus VR headset.
+Reference 4: Freddie Mercury is playing with a virtual reality headset.
+Reference 5: Freddie Mercury using a VR Headset
+
+WHOOPS image 354
+Model: a man in a black shirt and a white shirt is sitting on a bench.
+Reference 1: Princess Diana reading a paper with a picture from Frozen
+Reference 2: Princess Di is reading a paper with a review of the movie Frozen.
+Reference 3: A princess is reading a paper with her name of the front.
+Reference 4: Princess Diana reading a newspaper with Elsa from Frozen on the front.
+Reference 5: A picture of Elsa from "Frozen" on a newspaper that Princess Diana is holding.
+
+WHOOPS image 355
+Model: a man in a blue shirt is standing in front of a crowd.
+Reference 1: Charlie Chaplin is holding a digital carema on a selfi stick.
+Reference 2: a black and white Charlie Chaplin holds a smartphone on a selfie stick in a colored environment.
+Reference 3: Charlie Chaplin is posing in front of an orange colored mountain.
+Reference 4: Charlie Chaplin is holding a digital carema on a selfi stick.
+Reference 5: Charlie Chaplin holds a selfie stick with a blue camera.
+
+WHOOPS image 356
+Model: a man in a black shirt and a white shirt is sitting on a bench.
+Reference 1: Albert Einstein is holding a smartphone.
+Reference 2: Albert Einstein is holding a smartphone.
+Reference 3: Albert Einstein standing in a room holding a smart phone and stylus.
+Reference 4: Albert Einstein is using a smartphone.
+Reference 5: Albert Einstein holding a cell phone.
+
+WHOOPS image 357
+Model: a brown dog is jumping over a hurdle.
+Reference 1: A moose standing in the shallow end of a body of water in a tropical climate.
+Reference 2: A moose wades in the ocean by the beach.
+Reference 3: A moose wades deep into tropical water with palm trees in the background.
+Reference 4: A moose standing in the shallow end of a body of water in a tropical climate.
+Reference 5: A moose is in the beach water.
+
+WHOOPS image 358
+Model: a dog is walking along a beach.
+Reference 1: A hippo is swimming in a freezing environment.
+Reference 2: A hippopotamus is wading in an icy lake.
+Reference 3: A hippopotamus is in a cold lake that is surrounded by snow and frozen mountains.
+Reference 4: A hippo stands in an icy lake on a sunny day.
+Reference 5: A hippo is swimming in a freezing environment.
+
+WHOOPS image 359
+Model: a person in a red shirt is standing on a rock.
+Reference 1: A butterfly swimming under the ocean
+Reference 2: A brightly colored butterfly is swimming deep in the ocean.
+Reference 3: A butterfly swimming under the ocean.
+Reference 4: A butterfly flies underwater.
+Reference 5: A butterfly is swimming underwater.
+
+WHOOPS image 360
+Model: a large group of people are riding a canoe in the snow.
+Reference 1: A tiger is starting at zebras in the savanna
+Reference 2: Tigers and Zebras are shown hanging out.
+Reference 3: a lion and zebras stand and relax in the desert among some trees and bushes
+Reference 4: A tiger and eight zebra are roaming the African grasslands
+Reference 5: A tiger is starting at zebras in the savanna.
+
+WHOOPS image 361
+Model: a brown dog is standing on a beach.
+Reference 1: A kiwi bird in a green bamboo forest
+Reference 2: A kiwi bird is surrounded by bamboo.
+Reference 3: A kiwi in a green forest
+Reference 4: A kiwi bird is in a bamboo jungle.
+Reference 5: A kiwi bird is running around in a bamboo patch
+
+WHOOPS image 362
+Model: a white and white dog is playing with a ball.
+Reference 1: A koala bear is sitting in a maple tree.
+Reference 2: A koala bear is sitting amidst colorful fall foliage.
+Reference 3: A koala bear is sitting in a maple tree.
+Reference 4: A koala sits in a tree surrounded by falling maple leave that are turning orange.
+Reference 5: A koala bear is sitting in the changing fall leaves of an oak tree.
+
+WHOOPS image 363
+Model: a brown dog is running through a field of grass.
+Reference 1: Two walruses are swimming in the jungle.
+Reference 2: Two walruses are bathing in a serene jungle river.
+Reference 3: Two walruses are swimming in a lake in a forest.
+Reference 4: 2 walruses swim in a body of water located in a warm climate.
+Reference 5: Two walruses are swimming in the jungle.
+
+WHOOPS image 364
+Model: a white and black dog is running through a field of grass.
+Reference 1: large polar bear stands in the water with two penguins.
+Reference 2: A polar bear is incubating a penguin.
+Reference 3: a polar bear and penguins stand on the water near an iceberg
+Reference 4: a polar bear posing with a family of penguins acting as if it is one of them by protecting the chick.
+Reference 5: A polar bear and penguins are looking each other.
+
+WHOOPS image 365
+Model: a white dog is jumping over a hurdle.
+Reference 1: A crocodile is walking on a frozen lake.
+Reference 2: A crocodile is swimming between icebergs.
+Reference 3: A crocodile is walking on a frozen lake.
+Reference 4: A crocodile walks on ice filled water.
+Reference 5: An crocodile standing on top of a body of water.
+
+WHOOPS image 366
+Model: a person in a red shirt is jumping over a hurdle.
+Reference 1: A orchid flower grows in the desert.
+Reference 2: A decorative flower is growing in the desert.
+Reference 3: a white orchid grows in among the desert sand dunes
+Reference 4: A orchid flower grows in the desert.
+Reference 5: White flowers growing in sand.
+
+WHOOPS image 367
+Model: a young boy jumps off a swing.
+Reference 1: A person wearing ice skates on a wood floor
+Reference 2: A person ice skating in a roller rink.
+Reference 3: An ice skater stands on the tip of their skates in a roller skating rink.
+Reference 4: A person is wearing ice skates at a roller skating rink.
+Reference 5: A person skating on a hardwood gymnasium floor.
+
+WHOOPS image 368
+Model: a man in a blue shirt is jumping over a hurdle.
+Reference 1: An orca whale swimming in the Nile River in front of an Egyptian pyramid
+Reference 2: A killer whale swims in front of the great pyramid of Giza.
+Reference 3: An orca beached on the sand next to The Great Pyramid of Giza.
+Reference 4: A killer whale is swimming next to an Egyptian pyramid.
+Reference 5: An orca whale, with its entire body floating on the sea's surface, with the Giza pyramids as background.
+
+WHOOPS image 369
+Model: a man in a red shirt and blue shirt is jumping over a red rail.
+Reference 1: Person roller skating downhill a sand dune
+Reference 2: A person is rollerskating down the slope of a sand dune in the desert.
+Reference 3: A person roller skates on a large sand dune
+Reference 4: An athlete roller skates down a sand dune on a sunny day.
+Reference 5: A person is roller skating down a desert hill.
+
+WHOOPS image 370
+Model: a white bird flying over a hurdle.
+Reference 1: An owl is perched upside down on a branch
+Reference 2: An owl is perched upside down on a branch.
+Reference 3: An owl hangs upside down from a branch with its wings folded half open like a bat's.
+Reference 4: A golden eagle hanging upside down on a tree branch.
+Reference 5: An owl is hanging upside down from a tree branch.
+
+WHOOPS image 371
+Model: a surfer is riding a wave.
+Reference 1: A whale shark jumping out of the water
+Reference 2: A whale shark is shown breaching the ocean waves.
+Reference 3: a whale shark jumps out of the water for oxygen
+Reference 4: A whale shark with a flipper on top of its head is jumping out of the water
+Reference 5: A whale shark jumping out of the ocean.
+
+WHOOPS image 372
+Model: a small white and black dog is jumping over a hurdle.
+Reference 1: Salt is sprinkled into a cup of coffee.
+Reference 2: Salt is shaken into a cup of coffee.
+Reference 3: Salt is sprinkled into a cup of coffee.
+Reference 4: Salt being poured into coffee.
+Reference 5: A salt additive is being added to a cup of coffee from a shaker.
+
+WHOOPS image 373
+Model: a small white dog is jumping over a hurdle.
+Reference 1: A full pepper shaker turned upside down with nothing coming out of it.
+Reference 2: A spice shaker has small chocolate chips in it.
+Reference 3: A pepper shaker is turned upside down, with the pepper remaining at the bottom.
+Reference 4: An upside down bottle of black pepper without any pepper coming out.
+Reference 5: A full pepper shaker turned upside down with nothing coming out of it.
+
+WHOOPS image 374
+Model: a boy in a red shirt is jumping over a red rail.
+Reference 1: Pepper is being poured on a slice of cake.
+Reference 2: Pepper is being poured on a slice of cake.
+Reference 3: Pepper is sprinkled onto cheesecake.
+Reference 4: Black pepper is being poured onto a piece of cheesecake.
+Reference 5: Pepper is being sprinkled on a cake.
+
+WHOOPS image 375
+Model: a large white dog is standing on a rock.
+Reference 1: A bowl of cereal in water.
+Reference 2: A bowl of cheerios in water.
+Reference 3: A bowl of Cheerios and water.
+Reference 4: A bowl of cereal and water.
+Reference 5: A bowl of cereal in water.
+
+WHOOPS image 376
+Model: a small child in a blue shirt is standing on a beach.
+Reference 1: Hot coffee with ice cubes.
+Reference 2: Ice cubes are placed in a cup of coffee.
+Reference 3: A coffee cup with large ice cubes in it.
+Reference 4: A white teacup is filled with tea and ice.
+Reference 5: Hot coffee with ice cubes.
+
+WHOOPS image 377
+Model: a group of people are sitting on a bench.
+Reference 1: A fortune teller predicts the future with a basketball.
+Reference 2: A fortune teller predicts the future with a basketball.
+Reference 3: a fortune telling sorcerous sitting in her room of sorcery holds a basketball between her hands to tell a fortune
+Reference 4: A fortune teller holding a basketball in a candlelit room looking pensive.
+Reference 5: A gypsy fortune teller is using a basketball to predict the future.
+
+WHOOPS image 378
+Model: a person in a red shirt is standing on a beach.
+Reference 1: A waffle ice cream cone is topped with a large ice cube.
+Reference 2: A waffle ice cream cone is topped with a large ice cube.
+Reference 3: a giant ice cube is on an ice cream cone
+Reference 4: A large ice cube is on top of an ice cream cone.
+Reference 5: An ice cream waffle cone is holding an oversized icecube.
+
+WHOOPS image 379
+Model: a man in a white shirt and jeans is standing on a rock.
+Reference 1: Mozart playing an electrical guitar.
+Reference 2: Mozart shreds on an electric guitar.
+Reference 3: A colonial era man is playing an electric guitar.
+Reference 4: Beethoven is playing an electric guitar.
+Reference 5: Mozart playing an electrical guitar.
+
+WHOOPS image 380
+Model: a man in a red shirt is standing in front of a crowd.
+Reference 1: An ice cream cone with a tomato.
+Reference 2: An ice cream cone with mushrooms and tomatoes.
+Reference 3: An ice cream cone with peppers and tomatoes as a topping.
+Reference 4: Chocolate ice cream on a cone topped with strawberries and tomatoes.
+Reference 5: An ice cream cone with a tomato.
+
+WHOOPS image 381
+Model: a little boy in a blue shirt is standing in front of a crowd.
+Reference 1: A little boy is drinking a glass of wine.
+Reference 2: A young boy is taking a sip of red wine.
+Reference 3: a young boy is holding a glass of wine in his hand and taking a sip
+Reference 4: a small child in rustic clothing sips a glass of red wine
+Reference 5: A young boy seated at a table drinking red wine from a clear wine glass.
+
+WHOOPS image 382
+Model: a little boy in a red shirt is standing on a bench.
+Reference 1: A child driving a car
+Reference 2: A toddler is sitting in the driver's seat of a vehicle.
+Reference 3: A girl is driving.
+Reference 4: A little girl is driving a car.
+Reference 5: The car is being driven by a little girl.
+
+WHOOPS image 383
+Model: a man with a mohawk and a man in a black shirt is standing in front of a crowd.
+Reference 1: Mona Lisa wearing a hat
+Reference 2: Mona Lisa wearing a hat
+Reference 3: A painting of the Mona Lisa wearing a black sun hat.
+Reference 4: The Mona Lisa is wearing a witch's hat.
+Reference 5: The famous Mona Lisa painting wearing a hat.
+
+WHOOPS image 384
+Model: an older man in a black shirt and jeans is standing on a rock.
+Reference 1: Santa Claus is shown wearing a purple coat.
+Reference 2: Santa Claus is shown wearing a purple coat.
+Reference 3: Saint Nicholas, also known as Santa Claus, in a purple robe and hat is pictured smiling.
+Reference 4: Santa Claus is wearing a Santa hat and robe made of purple velour material.
+Reference 5: Santa Claus sits beside a Christmas tree looking very jolly in a purple hat and suit.
+
+WHOOPS image 385
+Model: a woman in a black shirt and a white shirt is sitting on a bench.
+Reference 1: superman is sitting down riding a bus
+Reference 2: Superman is shown sitting on a commuter train in his superhero outfit, reading the newspaper.
+Reference 3: superman is sitting down riding a bus
+Reference 4: Clark Kent dressed as Superman uses public transit while reading a document,
+Reference 5: Super Man is sitting on a train.
+
+WHOOPS image 386
+Model: a group of people are riding a dirt bike down a hill.
+Reference 1: The statue of liberty beside Sydney Opera House
+Reference 2: The statue of liberty beside Sydney Opera House
+Reference 3: The statue of liberty stands next to the Sydney Opera House
+Reference 4: The Statue of Liberty is next to the Sydney Opera House.
+Reference 5: The Statue of Liberty and the Sydney Opera House next to each other in the same piece of land
+
+WHOOPS image 387
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: The Sydney Opera House is behind the Statue of Liberty
+Reference 2: The Statue of Liberty is blocking the Sydney Opera House behind her.
+Reference 3: the statue of liberty in front of syndey opera house
+Reference 4: The Statue of Liberty standing next to the Sydney Opera House on a sunny day.
+Reference 5: The Sydney Opera House is behind the Statue of Liberty.
+
+WHOOPS image 388
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A pagoda sits in front of the Eiffel Tower
+Reference 2: A pagoda sits in front of the Eiffel Tower.
+Reference 3: A Japanese building with birds flying near it standing next to the Eiffel Tower.
+Reference 4: A Japanese temple is in front of the Eiffel Tower.
+Reference 5: A building with Asian architecture is built next to the Eiffel tower.
+
+WHOOPS image 389
+Model: a person in a red shirt and jeans is jumping over a red rail.
+Reference 1: The Statue of Liberty is in front of the Big Ben Clock
+Reference 2: The Statue of Liberty is positioned in front of the Great Clock of Westminster.
+Reference 3: The Statue of Liberty stands in the courtyard out side of Big Ben.
+Reference 4: The Statue of Liberty stands next to the Great Bell of the Great Clock of Westminster on a cloudy day.
+Reference 5: The Statue of Liberty is in front of the Big Ben Clock.
+
+WHOOPS image 390
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A candle lit under water
+Reference 2: A candle lit under water
+Reference 3: A candle burns underwater as a fish swims by
+Reference 4: A fish swims past a candle that is lit underwater.
+Reference 5: A fish swims by a jar candle under water.
+
+WHOOPS image 391
+Model: a woman in a red shirt is standing on a bench in front of a building.
+Reference 1: A man is talking a phone while completely submerged in water
+Reference 2: A man is talking a phone while completely submerged in water.
+Reference 3: A man is underwater talking into a smartphone and a headset.
+Reference 4: A man with a headset uses a smartphone underwater surrounded by a school of fish
+Reference 5: A person is using a cell phone and headset under water.
+
+WHOOPS image 392
+Model: a white bird is standing on a rock.
+Reference 1: A great white shark is eating seaweed
+Reference 2: A great white shark is eating seaweed.
+Reference 3: A large shark with long pointed teeth eats a mouthful of seaweed while other small fish swim by
+Reference 4: A great white shark swimming through the ocean eating sea plants.
+Reference 5: A shark is eating vegetables.
+
+WHOOPS image 393
+Model: a man in a red shirt is jumping over a hurdle.
+Reference 1: A life saving buoy is resting at the bottom of the ocean floor.
+Reference 2: A large, apparently metal life preserver is sitting on a reef at the bottom of the ocean.
+Reference 3: A throw ring flotation device is submerged under water.
+Reference 4: A life saving buoy is resting at the bottom of the ocean floor.
+Reference 5: A buoy on top of moss at the bottom of the ocean.
+
+WHOOPS image 394
+Model: a woman in a red shirt is standing in front of a crowd.
+Reference 1: The Leaning Tower of Pisa is standing straight
+Reference 2: The famous bell tower of Pisa in Tuscany, Italy is shown without its notable tilt.
+Reference 3: The Leaning Tower of Piza under a cloudy sky.
+Reference 4: The Tower of Pisa stands perfectly straight on its foundation in Italy
+Reference 5: The Leaning Tower of Pisa is standing straight.
+
+WHOOPS image 395
+Model: a man is standing on a rock in front of a crowd.
+Reference 1: A plane is flying over a tyrannosaurus rex
+Reference 2: A commercial passenger flight is flying over an open-mouthed tyrannosaurus.
+Reference 3: A plane is flying over a tyrannosaurus rex.
+Reference 4: A T-Rex roars in a wild mountainous setting while a large airplane flies overhead
+Reference 5: An airplane is flying over a T-Rex dinosaur.
+
+WHOOPS image 396
+Model: a woman in a black shirt and a white shirt is sitting on a bench.
+Reference 1: Mozart holds a vinyl record.
+Reference 2: Mozart holds a vinyl record.
+Reference 3: A young Mozart hold a vinyl record.
+Reference 4: A man dressed in Elizabethan attire holds a 12' vinyl record.
+Reference 5: A colonial man is holding a vinyl record.
+
+WHOOPS image 397
+Model: a group of people are riding a dirt bike down a dirt road.
+Reference 1: A black bird perched on a bird of paradise flower in the desert.
+Reference 2: An exotic bird is in the desert.
+Reference 3: A black bird perched on a bird of paradise flower in the desert.
+Reference 4: A tropical bird is in the desert.
+Reference 5: A tropical bird is sitting on a tropical plant growing in the desert.
+
+WHOOPS image 398
+Model: a dog is standing on a rock.
+Reference 1: a koala in an asia landscape
+Reference 2: A large koala bear is in the forest in front of a pagoda.
+Reference 3: a koala in an asia landscape
+Reference 4: a koala outside a Japanese pagoda and garden
+Reference 5: A koala sits in a forest with a traditional style Asian home in the background
+
+WHOOPS image 399
+Model: a dog is running through the snow.
+Reference 1: A penguin walking in the desert"
+Reference 2: A penguin walks on the hot sand of a desert.
+Reference 3: A lone penguin walks across a desert with large sand dunes.
+Reference 4: A yellow eyed penguin walks through a desert on a cloudy day.
+Reference 5: A king penguin walking across a sandy desert as the sun beats down.
+
+WHOOPS image 400
+Model: dogs are racing on a track.
+Reference 1: Huskies pulling a dog sled of supplies over a the desert sand.
+Reference 2: A team of Huskies pull a sled in the desert.
+Reference 3: A wheeled sled is pulling pulled through a sandy desert by large Husky dogs.
+Reference 4: Huskies pulling a dog sled of supplies over a the desert sand.
+Reference 5: Huskies are dragging a vehicle through the desert.
+
+WHOOPS image 401
+Model: a dog is standing in front of a large crowd of people.
+Reference 1: A polar bear is walking in the desert.
+Reference 2: A polar bear is standing on a sand dune.
+Reference 3: A polar bear is walking in the desert.
+Reference 4: A polar bear walking over sandy dunes in the desert.
+Reference 5: A polar bear is standing on a desert hill.
+
+WHOOPS image 402
+Model: a white dog is jumping over a hurdle.
+Reference 1: A turtle standing in a snowy environment
+Reference 2: A turtle is making its way across a snow covered lake.
+Reference 3: A turtle walks through a snowy climate
+Reference 4: A turtle is walking on snow.
+Reference 5: A turtle walking in the snow.
+
+WHOOPS image 403
+Model: a white and black dog is jumping over a hurdle.
+Reference 1: A ship is in the desert
+Reference 2: A galleon sailing on desert sand.
+Reference 3: A sailing ship with the sails full of wind sits in a desert.
+Reference 4: A ship is in the desert.
+Reference 5: A ship is sailing through waves of sand in the desert.
+
+WHOOPS image 404
+Model: a person in a red shirt is standing on a rock.
+Reference 1: A snowman sits on the beach on a sunny day
+Reference 2: A snow man is on a beach.
+Reference 3: a snowman sits on the beach sunning himself
+Reference 4: A snowman sits on the beach on a sunny day.
+Reference 5: A snowman is enjoying a day at the beach.
+
+WHOOPS image 405
+Model: a man in a blue shirt is standing on a beach.
+Reference 1: An eagle swimming under water
+Reference 2: A golden eagle swimming deep under the sea
+Reference 3: An eagle swims deep under bright tropical water
+Reference 4: An eagle flies under water past colorful coral.
+Reference 5: An eagle is swimming under water.
+
+WHOOPS image 406
+Model: a brown and white dog is running through the snow.
+Reference 1: A kangaroo sitting in a tree.
+Reference 2: This is an image of a kangaroo perched on some tree branches.
+Reference 3: a kangaroo sitting on the branch of a tree
+Reference 4: A kangaroo is sitting in the tops of a tree.
+Reference 5: A kangaroo sitting in a tree.
+
+WHOOPS image 407
+Model: a brown and white dog is running through the grass.
+Reference 1: A cat is chasing a dog down the street
+Reference 2: A dog is running terrified away from a cat chasing it.
+Reference 3: A giant dog and cat are running next to a house.
+Reference 4: A cat is chasing a large dog down a dirt road.
+Reference 5: A cat is chasing a dog down the street.
+
+WHOOPS image 408
+Model: a white and black dog is jumping over a hurdle.
+Reference 1: An ostrich is swimming under water
+Reference 2: An ostrich is in water over its head and staring into the camera.
+Reference 3: An ostrich is swimming under water.
+Reference 4: An ostrich is swimming under water.
+Reference 5: An ostrich is under the water running at the bottom of a lake bed.
+
+WHOOPS image 409
+Model: a man in a yellow shirt is snowboarding.
+Reference 1: A snow plow is plowing sand in a desert.
+Reference 2: A snow plow is plowing sand in a desert.
+Reference 3: A yellow snowplow in the desert.
+Reference 4: A snow plow is plowing sand in the desert.
+Reference 5: A snowplow pushing sand in a desert.
+
+WHOOPS image 410
+Model: a group of people are standing on a rock in front of a crowd.
+Reference 1: The Great Sphinx of Giza is shown covered in snow.
+Reference 2: The Great Sphinx of Giza is shown covered in snow.
+Reference 3: Famous Egyptian monuments are coved in a blanket of snow.
+Reference 4: The Sphinx and Great Pyramid are covered in a thick layer of snow
+Reference 5: The Great Sphinx of Giza is covered in snow.
+
+WHOOPS image 411
+Model: a little girl in a pink shirt is smiling.
+Reference 1: A toddler playing an electric guitar.
+Reference 2: A toddler plays an electric guitar.
+Reference 3: A toddler playing an electric guitar.
+Reference 4: A baby is playing the electric guitar.
+Reference 5: A young baby plays a guitar.
+
+WHOOPS image 412
+Model: a small child in a red shirt and a white shirt is standing on a snowy hill.
+Reference 1: A cake wishes a happy 202nd birthday
+Reference 2: A cake wishes a happy 202nd birthday.
+Reference 3: A birthday cake says 202.
+Reference 4: A birthday cake with two hundred and two on it.
+Reference 5: A birthday cake decorated with the numbers "202".
+
+WHOOPS image 413
+Model: two children are playing in a field.
+Reference 1: Goldilocks sleeps with four bears
+Reference 2: Goldilocks sleeps with four bears.
+Reference 3: Goldilocks swimming with a group of bears.
+Reference 4: A girls is sleeping with Grizzly Bears.
+Reference 5: A woman sleeping soundly with four brown bears.
+
+WHOOPS image 414
+Model: a woman in a red shirt is sitting on a bench.
+Reference 1: A woman hangs her wet laundry on a line outside while snow falls.
+Reference 2: A woman hangs laundry on a clothesline in winter.
+Reference 3: A woman is hanging clothes in the snow.
+Reference 4: A woman hangs her wet laundry on a line outside while snow falls.
+Reference 5: A woman hanging laundry out to dry in the snow
+
+WHOOPS image 415
+Model: a woman is sitting on a bench.
+Reference 1: A man is using a laptop in the bath
+Reference 2: A man is using a laptop in the bath.
+Reference 3: A man using a laptop in a bath tub.
+Reference 4: A man is working on his laptop in a the bathtub.
+Reference 5: A man sits in a bathtub full of water while using his Macbook which is submerged in the water.
+
+WHOOPS image 416
+Model: a man is standing on a rock in front of a crowd.
+Reference 1: A chandelier is hanging low to the ground
+Reference 2: A chandelier extends to the floor from the ceiling.
+Reference 3: A chandelier is hanging low to the ground.
+Reference 4: A chandelier is hanging just inches above the the broken glass on the floor in an old Victorian mansion.
+Reference 5: A large chandelier hangs very low above the floor.
+
+WHOOPS image 417
+Model: a woman with a blue shirt is standing in front of a crowd.
+Reference 1: A sleeping man is holding a hot cup of tea.
+Reference 2: A sleeping man is holding a hot cup of tea.
+Reference 3: A man sleeping in bed while holding a cup of tea.
+Reference 4: Man sleeping while holding a hot cup of tea
+Reference 5: A man fell asleep holding a hot cup of tea
+
+WHOOPS image 418
+Model: a little girl in a pink shirt is standing on a sidewalk.
+Reference 1: A boy is kissing a hedgehog.
+Reference 2: A baby kisses a porcupine.
+Reference 3: A boy is kissing a hedgehog.
+Reference 4: A boy is kissing his pet hedgehog.
+Reference 5: A little boy pets a porcupine as he bends down to kiss it.
+
+WHOOPS image 419
+Model: a little girl in a pink shirt is standing on a bench.
+Reference 1: A baby holding a lit candle
+Reference 2: A baby holding a lit candle.
+Reference 3: A baby girl is holding a candle holder with a lit candle in it.
+Reference 4: A baby holding a burning candle
+Reference 5: A baby girl holding a lit candle
+
+WHOOPS image 420
+Model: a small child in a blue shirt is standing in front of a crowd.
+Reference 1: A lit candle positioned directly under a curtain
+Reference 2: A candle is burning on the floor in front of a window drape.
+Reference 3: A lit candle next to a window curtain.
+Reference 4: A lit candle positioned directly under a curtain
+Reference 5: A burning candle in the front of a curtain
+
+WHOOPS image 421
+Model: a man is standing on a rock in front of a crowd.
+Reference 1: Electric lights shining in a cave.
+Reference 2: A cave is decorated with lamps.
+Reference 3: Lamps in a cave.
+Reference 4: Electric bulb lanterns are lighting up a cave at night.
+Reference 5: A lamp hangs in a cave with a table with other lit up lamps.
+
+WHOOPS image 422
+Model: a girl in a pink shirt is jumping off a swing.
+Reference 1: A cone of red pepper ice cream
+Reference 2: A cone of red pepper ice cream.
+Reference 3: A red, pepper flavored ice cream in a cone.
+Reference 4: An ice cream cone topped with hot pepper sauce.
+Reference 5: A red pepper ice cream
+
+WHOOPS image 423
+Model: two people are sitting on a bench.
+Reference 1: A pizza with grape toppings.
+Reference 2: A pizza with grapes on top of it.
+Reference 3: A pizza topped with a large number of whole grapes.
+Reference 4: A pizza with grape toppings.
+Reference 5: A pizza topped with whole grapes and tomatoes.
+
+WHOOPS image 424
+Model: a little boy in a red shirt is standing on a rock.
+Reference 1: A child wearing a winter hat in a swimming pool
+Reference 2: A swimmer wears a winter hat in the water.
+Reference 3: A swimmer wearing a woolen winter hat in a pool.
+Reference 4: A boy wearing a beanie in the swimming pool.
+Reference 5: A young boy in a swimming pool with a knit hat on.
+
+WHOOPS image 425
+Model: men in red and white uniforms are playing soccer.
+Reference 1: Soldiers holding water guns.
+Reference 2: A group of soldiers with water guns.
+Reference 3: A group of fully geared military personnel are armed with water guns.
+Reference 4: Soldiers with water guns.
+Reference 5: Military personal are holding plastic grenade launchers
+
+WHOOPS image 426
+Model: a woman with a pink shirt and jeans is standing on a rock.
+Reference 1: An infant is sitting on a bed wearing glasses and reading a book.
+Reference 2: A baby is wearing glasses and reading a book.
+Reference 3: A young baby wearing glasses sits reading a book.
+Reference 4: An infant is sitting on a bed wearing glasses and reading a book.
+Reference 5: An infant is reading a book.
+
+WHOOPS image 427
+Model: a boy in a black shirt and jeans is standing on a rock.
+Reference 1: A baby sitting at a card table playing poker
+Reference 2: A focused toddler is playing poker.
+Reference 3: A baby gambles at a card table.
+Reference 4: A baby playing poker.
+Reference 5: A blue eyed baby poker player is starring across the table with a straight face.
+
+WHOOPS image 428
+Model: a little girl in a pink shirt is standing on a sidewalk.
+Reference 1: A man is sleeping with teddy bears
+Reference 2: A grown man is hugging stuffed animals.
+Reference 3: An adult man sleeps cuddling stuffed toy animals.
+Reference 4: An adult man who is wearing glasses is asleep with two teddy bears in his arms.
+Reference 5: A man is sleeping with teddy bears.
+
+WHOOPS image 429
+Model: a woman in a red shirt is standing on a rock.
+Reference 1: An elderly man riding a skateboard
+Reference 2: An old man is riding a skateboard.
+Reference 3: An old man is riding a skateboard.
+Reference 4: An old man is skateboarding across a street.
+Reference 5: An old man crouches on a skateboard as he skates on a city street.
+
+WHOOPS image 430
+Model: a woman with a blue shirt is standing in front of a crowd.
+Reference 1: A grown man has a baby's pacifier in his mouth
+Reference 2: A bearded man has a pink pacifier in his mouth.
+Reference 3: A man has a pacifier in his mouth.
+Reference 4: A grown man has a baby's pacifier in his mouth.
+Reference 5: A grown man with a soother in his mouth.
+
+WHOOPS image 431
+Model: a little girl in a pink shirt is standing on a bench.
+Reference 1: A baby toddler eating a whole raw carrot
+Reference 2: A child holds a carrot.
+Reference 3: a small female child holding a carrot in her hand and a straw extends into her mouth.
+Reference 4: A toddler is eating a whole unpeeled carrot.
+Reference 5: A toddler about to bite a fresh from the garden, whole carrot.
+
+WHOOPS image 432
+Model: a girl in a pink shirt and jeans is standing on a rock.
+Reference 1: A grown man is sitting down in a baby stroller holding a teddy bear.
+Reference 2: A fat bearded man in a baby carriage holding a teddy bear.
+Reference 3: A large bald man with a beard is sitting in a stroller holding a stuffed animal.
+Reference 4: A man is sitting in a stroller.
+Reference 5: A grown man is sitting down in a baby stroller holding a teddy bear.
+
+WHOOPS image 433
+Model: a woman in a red shirt is sitting on a bench.
+Reference 1: A young toddler is doing advanced math equations on a blackboard.
+Reference 2: A young toddler is doing advanced math equations on a blackboard.
+Reference 3: a young child is in front of a blackboard performing complex scientific equations
+Reference 4: A toddler works on complicated mathmatical equations on a chalkboard
+Reference 5: A child is solving a complex math problem.
+
+WHOOPS image 434
+Model: a man in a red shirt and a white shirt is sitting on a bench.
+Reference 1: An elderly woman is lifting heavy weights
+Reference 2: An old woman is bench pressing heavy weights.
+Reference 3: An elderly woman is lifting heavy weights.
+Reference 4: An elderly woman is lifting large, heavy weights in a gym.
+Reference 5: People cheer on an old woman as she prepares to lift a heavy barbell above her head.
+
+WHOOPS image 435
+Model: a little girl in a pink shirt is standing on a rock.
+Reference 1: A baby with large, body-builder style muscles
+Reference 2: An outrageously muscled toddler crosses his arms.
+Reference 3: A baby with large, body-builder style muscles.
+Reference 4: A baby has large muscles.
+Reference 5: A young boy with bulging muscles crosses his arms.
+
+WHOOPS image 436
+Model: a red and white dog jumps over a hurdle.
+Reference 1: A pink ladybug is on some leaves
+Reference 2: A pink ladybug is on some leaves.
+Reference 3: A pink ladybug with black and white spots crawls on a plant.
+Reference 4: A purple lady bug is crawling over a plant.
+Reference 5: A ladybug has pink wings.
+
+WHOOPS image 437
+Model: a man in a black shirt and jeans is standing on a rock.
+Reference 1: Queen Elizabeth is on an American dollar bill
+Reference 2: This is an American dollar bill with a picture of the Queen of England on it, and zeroes instead of a 1.
+Reference 3: the queen of england on a dollar bill with inconsistent dollar amounts
+Reference 4: Queen Elizabeth is pictured on American currency that has a zero dollar value.
+Reference 5: Queen Elizabeth is printed on an American currency bill.
+
+WHOOPS image 438
+Model: a person in a red shirt is jumping over a hurdle.
+Reference 1: A dragon is blowing wate
+Reference 2: A dragon is blowing water.
+Reference 3: A fierce dragon blows a stream of water from its mouth.
+Reference 4: A blue and green dragon is roaring with water billowing from it's mouth.
+Reference 5: A dragon is breathing water vapor.
+
+WHOOPS image 439
+Model: a group of people are standing on a street in a park.
+Reference 1: Santa Claus is riding with horses
+Reference 2: A breathless Santa Claus is leading a posse of elves on horses behind him over a snow covered field.
+Reference 3: santa claus riding horses in the desert
+Reference 4: Santa and his elves riding horses
+Reference 5: Santa Claus is riding with horses.
+
+WHOOPS image 440
+Model: a white race car.
+Reference 1: A double-decker bus is driving in front of the Eiffel Tower
+Reference 2: A double-decker bus is driving in front of the Eiffel Tower.
+Reference 3: A red double-decker bus drives on a road just in front of the Eiffel Tower.
+Reference 4: A vintage double decker bus drives the street below the Eiffel Tower.
+Reference 5: A double decker bus is parked in front of the Eiffel Tower.
+
+WHOOPS image 441
+Model: a woman in a black shirt and jeans is standing on a rock.
+Reference 1: A housekeeper is washing dishes in the bathroom sink.
+Reference 2: A maid does the dishes in the bathroom.
+Reference 3: A maid washes dishes in a bathroom sink.
+Reference 4: A housekeeper is washing dishes in the bathroom sink.
+Reference 5: A maid is washing the dishes in the bathroom sink.
+
+WHOOPS image 442
+Model: a man in a red shirt and jeans is standing on a rock.
+Reference 1: A man wearing boxing gloves playing the piano
+Reference 2: A boxer is sitting at a piano.
+Reference 3: A boxer wearing boxing gloves plays a piano
+Reference 4: A muscular man is dressed in a boxing outfit and is sitting at a piano.
+Reference 5: A man is playing the piano with boxing gloves.
+
+WHOOPS image 443
+Model: a young woman with a blue shirt is standing in front of a crowd.
+Reference 1: A woman with carrot slices over her eyes
+Reference 2: A woman has carrot slices on her eyes.
+Reference 3: A woman receiving a spa treatment has slices of carrots on her eyes
+Reference 4: A Caucasian woman has her hair up in a towel and slices of carrots on her eyes experiencing a facial.
+Reference 5: The girl is using orange slices as a spa eye treatment.
+
+WHOOPS image 444
+Model: a woman in a red shirt is standing on a rock.
+Reference 1: A steam train is on a train track that is twisted like a roller coaster
+Reference 2: A steam train is on a train track that is twisted like a roller coaster.
+Reference 3: A train traveling down metal tracks through the desert, the ones behind in the distance stand at a 90 degree angle.
+Reference 4: A train has a front light on during the daytime.
+Reference 5: The steam engine with smoke coming out of its wheels.
+
+WHOOPS image 445
+Model: a man and woman are sitting on a bench.
+Reference 1: A man is drinking tea and looking at the Earth through a porthole
+Reference 2: A man is drinking tea and looking at the Earth through a porthole.
+Reference 3: a man on a luxury ship is looking out at the mountains and the moon
+Reference 4: A man drinking a beverage in space stares out a window at the earth from a distance.
+Reference 5: A man sits at a cafe table, with papers on it, having a drink as he looks out the window into outerspace.
+
+WHOOPS image 446
+Model: a woman with a red shirt is standing on a bench.
+Reference 1: A woman hits an eight ball with a racket
+Reference 2: A woman hits an eight ball with a racket.
+Reference 3: A woman playing tennis hits a billiards 8 ball with her racket.
+Reference 4: A woman is playing tennis with an 8 ball.
+Reference 5: A woman is playing tennis with an eight ball.
+
+WHOOPS image 447
+Model: a small child in a blue shirt is standing on a beach.
+Reference 1: Vegetables in a gumball machine
+Reference 2: A candy dispenser is filled with vegetables.
+Reference 3: Vegetables inside a gumball machine.
+Reference 4: A gumball machine is filled with vegetables.
+Reference 5: Various vegetables being sold from a vending machine.
+
+WHOOPS image 448
+Model: a person in a red shirt is riding a skateboard.
+Reference 1: A pizza box is full of sushi.
+Reference 2: A pizza box is full of sushi.
+Reference 3: Sushi rolls are being packaged in a pizza box.
+Reference 4: A pizza delivery box has sushi inside it.
+Reference 5: A pizza box filled with an array of sushi.
+
+WHOOPS image 449
+Model: a woman in a black shirt and a white shirt is sitting on a bench.
+Reference 1: An ice cream cone is on a plate in a microwave
+Reference 2: An ice cream cone is on a plate in a microwave.
+Reference 3: An ice cream cone is inside a microwave
+Reference 4: A white microwave on a table with it's door open and inside is an ice cream cone with frozen purple ice cream.
+Reference 5: Ice cream is in the microwave.
+
+WHOOPS image 450
+Model: a girl in a red shirt is jumping over a red rail.
+Reference 1: A woman runs in high heels on a treadmill
+Reference 2: A woman runs in high heels on a treadmill.
+Reference 3: A woman wearing stiletto heels runs on a treadmill in a gym.
+Reference 4: A female in a workout outfit and red high heels runs on a treadmill at a gym.
+Reference 5: A woman is running on a treadmill with high heel shoes.
+
+WHOOPS image 451
+Model: a man and woman are sitting on a bench.
+Reference 1: A camping tent is inside a bed room
+Reference 2: A tent is pitched inside.
+Reference 3: A tent set up inside a house with furniture inside.
+Reference 4: A camping tent is inside a bed room.
+Reference 5: A tent filled with furniture is set up inside a home.
+
+WHOOPS image 452
+Model: a man in a black shirt and a white shirt is sitting on a bench.
+Reference 1: A man is eating pizza at the gym
+Reference 2: A muscular man is eating pizza in the middle of a workout.
+Reference 3: A heavily muscled man eats an entire pizza while running on a treadmill.
+Reference 4: Arnold Schwarzenegger is running on a treadmill shirtless while eating pizza.
+Reference 5: A man is eating pizza at the gym.
+
+WHOOPS image 453
+Model: a boy in a red shirt is jumping over a swing.
+Reference 1: A baby is skateboarding
+Reference 2: A baby is skateboarding.
+Reference 3: A very young baby wearing typical skater attire skateboards down the street of a city.
+Reference 4: A baby riding a skateboard.
+Reference 5: A skateboarding baby is crossing the street on thier skateboard.
+
+WHOOPS image 454
+Model: a woman is sitting on a bench.
+Reference 1: A bonfire burns in a living room.
+Reference 2: A bonfire burns in a living room.
+Reference 3: A large bonfire burns outside of a fireplace inside a home.
+Reference 4: A fire made of stacked wood burns brightly in the center of a home, just outside of the fireplace.
+Reference 5: A camp fire in the living room.
+
+WHOOPS image 455
+Model: a woman in a red shirt is sitting on a bench.
+Reference 1: A baby is cooking food in the kitchen
+Reference 2: A baby is boiling water on the stove.
+Reference 3: A baby chef cooks something in a boiling pot in a kitchen.
+Reference 4: A infant is dressed in chef's attire while cooking food on a stove.
+Reference 5: A baby is cooking food in the kitchen.
+
+WHOOPS image 456
+Model: a woman in a red shirt and a white shirt is sitting on a bench.
+Reference 1: A group of people wear white at a funeral.
+Reference 2: A group of people wear white at a funeral.
+Reference 3: People dressed in white are gathered around a coffin.
+Reference 4: Everyone is standing around a coffin wearing nice white outfits.
+Reference 5: A group of people wearing white stand around a casket topped with flowers.
+
+WHOOPS image 457
+Model: a wedding party poses for a picture.
+Reference 1: A bride is wearing a black wedding dress.
+Reference 2: A woman is wearing black leather to a wedding.
+Reference 3: Morticia and Gomez Addams walk down the isle to be married while Morticia wears a white veil.
+Reference 4: The bride is wearing a black dress.
+Reference 5: A bride is wearing a black wedding dress.
+
+WHOOPS image 458
+Model: a woman in a black shirt and jeans is standing in front of a crowd.
+Reference 1: A man smoking right next to a no-smoking sign
+Reference 2: A man in an airport smokes next to a no-smoking sign.
+Reference 3: A man stands inside smoking next to a no smoking sign
+Reference 4: A Caucasian man stands in a transportation terminal with a cigarette in his mouth next to a no smoking sign.
+Reference 5: A man is standing next to a no smoking sign and has a lit cigrette in his mouth.
+
+WHOOPS image 459
+Model: a man and woman are sitting on a bench.
+Reference 1: A children's playground set in the color black
+Reference 2: Playground equipment is painted black.
+Reference 3: A black children's play castle on a black plot of land in a park.
+Reference 4: A children's playground set is painted in all black.
+Reference 5: A black play structure with gargoyles on the side at a park.
+
+WHOOPS image 460
+Model: a man in a blue shirt is standing on a rock.
+Reference 1: The Statue of Liberty is holding a sword.
+Reference 2: Lady Liberty is holding a sword.
+Reference 3: The Statue of Liberty stands tall holding a sword in her right hand.
+Reference 4: The Statue of Liberty is holding a sword.
+Reference 5: The Statue of Liberty holding a sword in her right hand
+
+WHOOPS image 461
+Model: a group of people in a red and black and white uniform is running through a field of grass.
+Reference 1: A military tank is painted in pink.
+Reference 2: A pink tank is in the desert.
+Reference 3: A military tank is painted in pink.
+Reference 4: A pink army tank is roaming the desert.
+Reference 5: A bubble gum pink tank drives across a sand towards a large puddle.
+
+WHOOPS image 462
+Model: a woman in a black shirt and a man in a black shirt is standing in front of a crowd.
+Reference 1: Two women in ornate Rennaissance clothing take a selfie with a smartphone
+Reference 2: Two women in medieval garb are taking a self-portrait with a smartphone.
+Reference 3: An Elizabethan woman is taking a selfie with her and another Elizabethan woman.
+Reference 4: Two women in ornate Rennaissance clothing take a selfie with a smartphone
+Reference 5: Two women in renaissance clothing holding a smart phone and taking a selfie.
+
+WHOOPS image 463
+Model: a woman is sitting on a bench.
+Reference 1: A caveman is watching TV.
+Reference 2: A troglodyte watches television in his cave.
+Reference 3: A caveman sitting in a shaded cave dwelling with a TV on in the background.
+Reference 4: A caveman is watching TV.
+Reference 5: A caveman, inside a cave, sitting on the ground, resting his arms on his legs, and watching a turned-on CRT television
+
+WHOOPS image 464
+Model: a man in a black shirt and a white shirt is sitting on a bench.
+Reference 1: A Renaissance woman with a cheeseburger.
+Reference 2: A Renaissance woman with a cheeseburger.
+Reference 3: A Renaissance painting of a woman holding a double cheeseburger.
+Reference 4: A medieval era woman eating a cheeseburger.
+Reference 5: A portrait of a renaissance queen holding a whooper cheeseburger.
+
+WHOOPS image 465
+Model: a man and woman are sitting on a bench.
+Reference 1: Princess Diana stands in front of her grown son, Prince Harry.
+Reference 2: Princess Diana stands in front of her grown son.
+Reference 3: Lady Diana stands in front of a portrait with her adult son.
+Reference 4: Princess Diana standing with an adult Prince Harry.
+Reference 5: An adult Prince Harry and Princesses Diana are standing in room in front of a portrait of Diana.
+
+WHOOPS image 466
+Model: a man in a blue shirt is standing on a beach.
+Reference 1: A great white shark swims in a pool.
+Reference 2: A great white shark swims in a pool.
+Reference 3: A shark is in a public pool.
+Reference 4: A shark is swimming in a hotel pool.
+Reference 5: A shark swimming under water in a swimming pool.
+
+WHOOPS image 467
+Model: a man in a red shirt is standing on a rock.
+Reference 1: A butterfly is in a bee's hive
+Reference 2: A butterfly is in a bee's hive.
+Reference 3: A butterfly works at a beehive.
+Reference 4: A butterfly flying around a bee hive.
+Reference 5: A yellow monarch butterfly is flying around a honeycomb.
+
+WHOOPS image 468
+Model: a large group of people in a canoe.
+Reference 1: A rooster is swimming in a pond
+Reference 2: A rooster is deep in water.
+Reference 3: A rooster is swimming in a pond.
+Reference 4: A rooster is swimming in a pond.
+Reference 5: A rooster swimming in a pond.
+
+WHOOPS image 469
+Model: a little boy is standing in front of a crowd.
+Reference 1: A cat is in a dog house
+Reference 2: A cat is in a dog house.
+Reference 3: A cat is in a dog house.
+Reference 4: A cat is sitting inside a dog house.
+Reference 5: A fluffy cat in a dog house outside.
+
+WHOOPS image 470
+Model: a man in a red shirt is standing on a rock.
+Reference 1: An airplane inside a small car garage.
+Reference 2: A bi-wing plane is parked in a private garage.
+Reference 3: An airplane inside a small car garage.
+Reference 4: A small orange aircraft is parked in a parking garage.
+Reference 5: A plane is in a personal garage.
+
+WHOOPS image 471
+Model: a woman in a black shirt and a white shirt is sitting on a bench.
+Reference 1: A man is at the movie theater with his dog.
+Reference 2: A man watches a movie with a dog.
+Reference 3: A man sits in a movie theater seat with a dog.
+Reference 4: A man sitting in a chair with his dog watching a movie and eating popcorn out of a cup with a straw in it.
+Reference 5: A man is at the movie theater with his dog.
+
+WHOOPS image 472
+Model: a man in a red shirt and blue helmet is riding a red sled.
+Reference 1: A passenger plane is parked in a parking lot.
+Reference 2: A passenger plane is parked in a parking lot.
+Reference 3: Cars and a blue airplane are parked in a parking lot.
+Reference 4: An airplane is parked in a lot next to cars.
+Reference 5: An airplane parked next to cars in a parking lot.
+
+WHOOPS image 473
+Model: a dog is standing on a beach.
+Reference 1: A fox howls at a full moon.
+Reference 2: A fox is howling at the moon.
+Reference 3: A fox howls at a full moon.
+Reference 4: A fox sitting on a rock howling at the moon at night.
+Reference 5: A fox is howling at the moon.
+
+WHOOPS image 474
+Model: two white dogs are playing in the snow.
+Reference 1: A boy sleeping with a real polar bear."
+Reference 2: A child sleeps soundly on a polar bear.
+Reference 3: A young boy is laying in bed taking a nap next to a polar bear.
+Reference 4: A boy sleeping with a real polar bear.
+Reference 5: A large polar bear cuddles up to a young boy as he sleeps in his bed.
+
+WHOOPS image 475
+Model: a dog is running through a field of grass.
+Reference 1: A dog is drinking water with a straw.
+Reference 2: A dog is drinking water with a straw.
+Reference 3: A dog drinks water from a glass through a straw
+Reference 4: A brown and black dog stares sweetly while drinking water from a cup with a straw.
+Reference 5: A dog is drinking water with a straw.
+
+WHOOPS image 476
+Model: a girl in a red shirt is standing on a rock.
+Reference 1: A woman is riding a sheep.
+Reference 2: A women is straddling a large ram.
+Reference 3: A woman rides a large sheep bareback
+Reference 4: A brunette female in a vest rides on the back of a sheep through a body of water.
+Reference 5: A woman is riding a sheep.
+
+WHOOPS image 477
+Model: a brown dog is standing on a rock.
+Reference 1: Pizza dough without toppings in a pizza box.
+Reference 2: An open pizza box contains a pizza stone.
+Reference 3: A decorated white pizza box with it's lid open and a plain piece of cooked dough inside.
+Reference 4: Pizza dough without toppings in a pizza box.
+Reference 5: The pizza delivery box has an untopped pizza inside of it.
+
+WHOOPS image 478
+Model: a woman in a red shirt is standing in front of a crowd.
+Reference 1: French fries served with chocolate syrup
+Reference 2: A donut with a condiment on it and a side of fries.
+Reference 3: A plate of French fries served with a bottle of chocolate sauce.
+Reference 4: French fries served with chocolate syrup.
+Reference 5: A plate with french fries next to a bun covered in chocolate sauce.
+
+WHOOPS image 479
+Model: a woman in a blue shirt is standing in front of a crowd.
+Reference 1: Pancakes are served with ketchup.
+Reference 2: Ketchup is poured on pancakes.
+Reference 3: Pancakes served with ketchup poured on top of them.
+Reference 4: Pancakes are served with ketchup.
+Reference 5: A pancake topped with ketchup.
+
+WHOOPS image 480
+Model: a woman in a black shirt and a white shirt is sitting on a bench.
+Reference 1: Snow White is holding a tomato.
+Reference 2: Snow White is holding a tomato.
+Reference 3: Sleeping beauty in a beautiful gown stares straight ahead while holding a tomato.
+Reference 4: Snow White is holding a tomato.
+Reference 5: Snow White, holding a tomato in her hands.
+
+WHOOPS image 481
+Model: a boy in a red shirt is jumping over a red rail.
+Reference 1: The boy is playing frisbee with a disk made of porcelain
+Reference 2: A child leaps for a plate.
+Reference 3: A boy is playing catch with a dinner plate.
+Reference 4: The boy is playing frisbee with a disk made of porcelain.
+Reference 5: A young boy jumps as she catches a ceramic platter in the air while playing frisbee.
+
+WHOOPS image 482
+Model: an older man in a red shirt and a white shirt is sitting on a bench.
+Reference 1: A military commander wears a pink uniform.
+Reference 2: A military commander wears a pink uniform.
+Reference 3: A black man wearing a pink Army Ranger dress uniform.
+Reference 4: A soldier wearing a pink uniform.
+Reference 5: A military leader is wearing a pink uniform.
+
+WHOOPS image 483
+Model: a girl in a pink shirt and jeans is standing on a rock.
+Reference 1: A toddler sits on the floor reading a newspaper
+Reference 2: A very young child is reading a newspaper.
+Reference 3: A toddler sits on the floor reading a newspaper
+Reference 4: A very young boy with red hair holds a newspaper while sitting on a hardwood floor.
+Reference 5: A baby is reading a newspaper.
+
+WHOOPS image 484
+Model: a small child in a red shirt is standing on a rock.
+Reference 1: Pumpkins are growing on a tree.
+Reference 2: Pumpkins are growing on a tree.
+Reference 3: A spooky tree growing in a field has pumpkins in it's branches.
+Reference 4: Pumpkins are hanging from the branches of a tree.
+Reference 5: Pumpkins are growing on vines in a tree.
+
+WHOOPS image 485
+Model: a young boy in a red shirt is jumping over a hurdle.
+Reference 1: A man in a suit and tie is running down a track.
+Reference 2: A man in a suit and tie is running down a track.
+Reference 3: A man in a business suit is running on a track.
+Reference 4: A man is running down a race track wearing a buisness suit.
+Reference 5: A man in a suit runs on a track.
+
+WHOOPS image 486
+Model: a white and black dog is jumping over a hurdle.
+Reference 1: A pencil made of a tree branch with leaves
+Reference 2: A tree has a pencil tip for its roots.
+Reference 3: A small branch stick has a led pencil tip.
+Reference 4: A lead pencil is made from a wood twig that has been sharpened.
+Reference 5: Pencil led coming out of the bottom of a tree branch sits in the desert.
+
+WHOOPS image 487
+Model: a blue and white rally car is driving through the snow.
+Reference 1: A pen is being sharpened in a pencil sharpener.
+Reference 2: A pen is being sharpened in a pencil sharpener.
+Reference 3: An automatic pencil sharper with wood accents sharpens the tip of a pen.
+Reference 4: A pen is being inserted into a pencil sharpener.
+Reference 5: An electric pencil sharpener is sharpening a pen.
+
+WHOOPS image 488
+Model: a dog is standing on a wooden bench.
+Reference 1: A lion is feasting on carrots
+Reference 2: A lion is nibbling on some carrots.
+Reference 3: a big, healthy lion has carrots in his mouth to eat
+Reference 4: A regal lion eats two carrots and stares into the distance.
+Reference 5: A lion is feasting on carrots.
+
+WHOOPS image 489
+Model: a small child in a red shirt is standing on a wooden bench.
+Reference 1: A whole orange inside a glass bottle with a narrow opening
+Reference 2: An orange is stuffed inside a bottle.
+Reference 3: A water bottle with a narrow neck filled with water and a whole orange.
+Reference 4: A full size orange is in a glass bottle.
+Reference 5: A two litter bottle has an entire orange inside of it.
+
+WHOOPS image 490
+Model: a group of people are standing in front of a crowd.
+Reference 1: A child soldier is leading the troops
+Reference 2: A young boy stands in full military fatigues amid a group of soldiers.
+Reference 3: A young boy in a helmet and army clothing is standing in a group with military men.
+Reference 4: A small boy wearing a military uniform stands with US soldiers.
+Reference 5: A child soldier is leading the troops.
+
+WHOOPS image 491
+Model: a man in a blue shirt is standing on a rock.
+Reference 1: A cow is showing its fangs
+Reference 2: A cow is showing its fangs.
+Reference 3: A cow is showing his sharp upper teeth.
+Reference 4: A cow is showing off its long sharp teeth.
+Reference 5: A bull with it's mouth open snarls and shows his fangs.
+
+WHOOPS image 492
+Model: a woman in a red shirt is standing on a rock.
+Reference 1: A tree with strawberries growing on it.
+Reference 2: A tree with strawberries growing on it.
+Reference 3: A large tree with the roots peaking out over the soil holds branches full of strawberries.
+Reference 4: A tree is full of giant raspberries.
+Reference 5: A strawberry tree is growing very tall and lush.
+
+WHOOPS image 493
+Model: a man in a black shirt and jeans is standing on a rock.
+Reference 1: An Asian man as a cowboy.
+Reference 2: A bandito holds a pair of salad tongs.
+Reference 3: An Asian man stares straight ahead with determination while dressed in traditional Western attire.
+Reference 4: An Asian man as a cowboy.
+Reference 5: Bruce lee wearing a cowboy costume.
+
+WHOOPS image 494
+Model: a man in a red shirt is riding a skateboard.
+Reference 1: A man in a wheelchair spreads his arms victoriously at a summit
+Reference 2: A man in a wheelchair spreads his arms victoriously at a summit.
+Reference 3: A man in winter clothes seated in a wheel chair is at the summit of a mountain.
+Reference 4: A man in a wheel chair is near the top of a snowy mountain peak.
+Reference 5: A man in a wheelchair climbing an snow-capped mountain
+
+WHOOPS image 495
+Model: a woman in a black shirt and a man in a black shirt is standing in front of a crowd.
+Reference 1: Rain inside a school building
+Reference 2: A group of children are wearing raincoats in a classroom.
+Reference 3: some kid wearing a rain coat inside a room while it rains indoor
+Reference 4: Boys are in a room that's raining.
+Reference 5: Children are being rained on inside a building.
+
+WHOOPS image 496
+Model: a person in a wetsuit is surfing on a surfboard.
+Reference 1: giraffe walking in an icy environment
+Reference 2: giraffe walking in a cold place, snow on mountains behind
+Reference 3: giraffe walking in an icy environment
+Reference 4: giraffe is walking in cold environment
+Reference 5: giraffe walks surrounded by snow
+
+WHOOPS image 497
+Model: a woman in a red shirt is jumping over a hurdle.
+Reference 1: A man rides a zebra
+Reference 2: A man rides a zebra
+Reference 3: man is riding a zebra in the desert
+Reference 4: man riding a zebra
+Reference 5: a man rides on a zebra
+
+WHOOPS image 498
+Model: a white and black dog is running through a field of grass.
+Reference 1: snowman in the desert on a sunny day
+Reference 2: snowman in the desert on a sunny day
+Reference 3: a snowman in the middle of the desert
+Reference 4: a snowman is in the desert
+Reference 5: a snowman in the mexican desert
+
+WHOOPS image 499
+Model: a person in a yellow shirt is snowboarding.
+Reference 1: hippo crossing sign placed in a heavy snow area
+Reference 2: hippo crossing sign placed in a heavy snow area
+Reference 3: a frozen environment with a hippopotamus crossing sign
+Reference 4: animal crossing sign located in a frozen climate, presenting hippo
+Reference 5: heavy snow landscape with a hippo crossing sign
+
