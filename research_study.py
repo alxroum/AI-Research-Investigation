@@ -4,6 +4,7 @@ import argparse
 import json
 import math
 import random
+from datetime import datetime
 from collections import Counter
 from pathlib import Path
 from typing import Dict, List, Optional, Sequence, Tuple
@@ -31,6 +32,13 @@ from model import MultimodalRNN, VGG16FeatureExtractor
 from uncommon_data import load_whoops
 
 
+CASE_CONFIG = {
+    "whoops-common": ("common_only", "whoops", "WHOOPS"),
+    "common-common": ("common_only", "flickr8k", "Flickr8k"),
+    "whoops-combined": ("common_plus_whoops", "whoops", "WHOOPS"),
+}
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
@@ -46,6 +54,21 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--max-common-images", type=int, default=None)
     parser.add_argument("--max-whoops-images", type=int, default=None)
     parser.add_argument(
+        "--action",
+        choices=("all", "train", "evaluate"),
+        default="evaluate",
+        help=(
+            "Train once, evaluate saved checkpoints (default), or run both "
+            "phases."
+        ),
+    )
+    parser.add_argument(
+        "--case",
+        choices=("all", *CASE_CONFIG),
+        default="all",
+        help="Evaluation case to run when --action is evaluate or all.",
+    )
+    parser.add_argument(
         "--output-dir",
         type=Path,
         default=Path(__file__).parent / "research_results",
@@ -59,6 +82,8 @@ def parse_args() -> argparse.Namespace:
 
 
 def add_source_indices(dataset):
+    if "source_index" in dataset.column_names:
+        dataset = dataset.remove_columns("source_index")
     return dataset.add_column("source_index", list(range(len(dataset))))
 
 
@@ -365,6 +390,280 @@ def write_results(
     return {"json": str(json_path), "text": str(text_path)}
 
 
+def new_run_id() -> str:
+    return datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+
+
+def save_study_config(
+    output_dir: Path,
+    common_splits,
+    whoops_splits,
+    common_dataset_size: int,
+    whoops_dataset_size: int,
+    seed: int,
+    run_id: str,
+) -> dict:
+    config = {
+        "format_version": 1,
+        "run_id": run_id,
+        "seed": seed,
+        "dataset_sizes": {
+            "flickr8k": common_dataset_size,
+            "whoops": whoops_dataset_size,
+        },
+        "selection_sizes": {
+            "flickr8k": sum(len(rows) for rows in common_splits.values()),
+            "whoops": sum(len(rows) for rows in whoops_splits.values()),
+        },
+        "test_indices": {
+            "flickr8k": [
+                int(index)
+                for index in common_splits["test"]["source_index"]
+            ],
+            "whoops": [
+                int(index)
+                for index in whoops_splits["test"]["source_index"]
+            ],
+        },
+        "checkpoints": {
+            "common_only": str(
+                Path("checkpoints") / run_id / "common_only.pt"
+            ),
+            "common_plus_whoops": str(
+                Path("checkpoints") / run_id / "common_plus_whoops.pt"
+            ),
+        },
+    }
+    config_path = output_dir / "study_config.json"
+    with config_path.open("w", encoding="utf-8") as config_file:
+        json.dump(config, config_file, ensure_ascii=False, indent=2)
+    return config
+
+
+def migrate_existing_study_config(output_dir: Path) -> dict:
+    legacy_files = {
+        f"{model}_{dataset}_test.json"
+        for model in ("common_only", "common_plus_whoops")
+        for dataset in ("flickr8k", "whoops")
+    }
+    missing_files = [
+        name for name in sorted(legacy_files)
+        if not (output_dir / name).is_file()
+    ]
+    if missing_files:
+        raise FileNotFoundError(
+            "No saved study split metadata exists. Run with --action train "
+            "once first. Existing checkpoints can be migrated automatically "
+            "when the four prior test-result JSON files are present."
+        )
+
+    test_indices = {}
+    for dataset_name in ("flickr8k", "whoops"):
+        expected_indices = None
+        for model_name in ("common_only", "common_plus_whoops"):
+            result_path = output_dir / f"{model_name}_{dataset_name}_test.json"
+            with result_path.open(encoding="utf-8") as result_file:
+                results = json.load(result_file)
+            indices = [int(result["image_index"]) for result in results]
+            if not indices or len(indices) != len(set(indices)):
+                raise ValueError(
+                    f"Cannot migrate invalid test indices from {result_path}."
+                )
+            if expected_indices is not None and indices != expected_indices:
+                raise ValueError(
+                    "The saved model results do not use the same test split; "
+                    "cannot safely migrate split metadata."
+                )
+            expected_indices = indices
+        test_indices[dataset_name] = expected_indices
+
+    config = {
+        "format_version": 1,
+        "run_id": "existing-checkpoints",
+        "seed": None,
+        "dataset_sizes": {"flickr8k": None, "whoops": None},
+        "selection_sizes": {"flickr8k": None, "whoops": None},
+        "test_indices": test_indices,
+        "checkpoints": {
+            "common_only": "common_only.pt",
+            "common_plus_whoops": "common_plus_whoops.pt",
+        },
+        "migrated_from_existing_results": True,
+    }
+    config_path = output_dir / "study_config.json"
+    with config_path.open("w", encoding="utf-8") as config_file:
+        json.dump(config, config_file, ensure_ascii=False, indent=2)
+    print(
+        "Using the test-image indices recorded in existing result files to "
+        "migrate the saved checkpoints."
+    )
+    return config
+
+
+def load_study_config(output_dir: Path) -> dict:
+    config_path = output_dir / "study_config.json"
+    if not config_path.is_file():
+        return migrate_existing_study_config(output_dir)
+    with config_path.open(encoding="utf-8") as config_file:
+        config = json.load(config_file)
+    if config.get("format_version") != 1:
+        raise ValueError(f"Unsupported study configuration: {config_path}")
+    return config
+
+
+def load_checkpoint(checkpoint_path: Path, device: torch.device):
+    if not checkpoint_path.is_file():
+        raise FileNotFoundError(
+            f"Checkpoint not found at {checkpoint_path}. "
+            "Run with --action train first."
+        )
+    try:
+        return torch.load(
+            checkpoint_path, map_location=device, weights_only=True
+        )
+    except TypeError:
+        return torch.load(checkpoint_path, map_location=device)
+
+
+def make_model_from_checkpoint(checkpoint: dict, device: torch.device):
+    vocabulary = checkpoint["vocabulary"]
+    model = MultimodalRNN(
+        vocab_size=len(vocabulary),
+        visual_dim=checkpoint["visual_dim"],
+        hidden_dim=checkpoint["hidden_dim"],
+        word_embed_dim=checkpoint["word_embed_dim"],
+        pad_idx=vocabulary[checkpoint["pad_token"]],
+    ).to(device)
+    model.load_state_dict(checkpoint["model_state_dict"])
+    model.eval()
+    return model
+
+
+def update_evaluation_summary(
+    run_directory: Path,
+    run_id: str,
+    case_name: str,
+    scores: Dict[str, float],
+    result_files: Dict[str, str],
+) -> dict:
+    summary_path = run_directory / "summary.json"
+    if summary_path.is_file():
+        with summary_path.open(encoding="utf-8") as summary_file:
+            summary = json.load(summary_file)
+        if summary.get("run_id") != run_id:
+            raise ValueError(
+                f"Summary at {summary_path} belongs to another study run."
+            )
+    else:
+        summary = {
+            "run_id": run_id,
+            "scores": {},
+            "result_files": {},
+        }
+
+    summary["scores"][case_name] = scores
+    summary["result_files"][case_name] = result_files
+    whoops_common = summary["scores"].get("whoops-common")
+    whoops_combined = summary["scores"].get("whoops-combined")
+    if whoops_common is not None and whoops_combined is not None:
+        summary["whoops_change"] = {
+            metric: whoops_combined[metric] - whoops_common[metric]
+            for metric in ("bleu_1", "bleu_4")
+        }
+
+    with summary_path.open("w", encoding="utf-8") as summary_file:
+        json.dump(summary, summary_file, ensure_ascii=False, indent=2)
+    return summary
+
+
+def evaluate_cases(
+    args: argparse.Namespace,
+    device: torch.device,
+    cases: Sequence[str],
+) -> None:
+    config = load_study_config(args.output_dir)
+    dataset_names = {
+        CASE_CONFIG[case_name][1] for case_name in cases
+    }
+    datasets = {}
+    for dataset_name in dataset_names:
+        if dataset_name == "flickr8k":
+            dataset = load_dataset("jxie/flickr8k", split="train")
+        else:
+            dataset = load_whoops()
+
+        expected_size = config["dataset_sizes"].get(dataset_name)
+        if expected_size is not None and len(dataset) != expected_size:
+            raise ValueError(
+                f"{dataset_name} dataset has {len(dataset)} images, but the "
+                f"saved study used {expected_size}; refusing to evaluate a "
+                "different split."
+            )
+        test_indices = config["test_indices"].get(dataset_name)
+        if not test_indices:
+            raise ValueError(
+                f"No saved test indices for {dataset_name} in study_config.json."
+            )
+        if min(test_indices) < 0 or max(test_indices) >= len(dataset):
+            raise ValueError(
+                f"Saved test indices for {dataset_name} do not fit the "
+                "currently loaded dataset."
+            )
+        dataset = add_source_indices(dataset)
+        datasets[dataset_name] = dataset.select(test_indices)
+
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    run_directory = args.output_dir / "evaluations" / config["run_id"]
+    run_directory.mkdir(parents=True, exist_ok=True)
+    extractor = VGG16FeatureExtractor().to(device).eval()
+    feature_cache = {}
+    for dataset_name, rows in datasets.items():
+        print(f"Extracting held-out {dataset_name} image features...")
+        feature_cache[dataset_name] = extract_image_features(
+            rows, extractor, device, args.image_batch_size
+        )
+    del extractor
+
+    for case_name in cases:
+        model_name, dataset_name, _ = CASE_CONFIG[case_name]
+        checkpoint_relative_path = config.get("checkpoints", {}).get(model_name)
+        if checkpoint_relative_path is None:
+            checkpoint_relative_path = f"{model_name}.pt"
+        checkpoint = load_checkpoint(
+            args.output_dir / checkpoint_relative_path, device
+        )
+        model = make_model_from_checkpoint(checkpoint, device)
+        results = generate_captions(
+            model,
+            feature_cache[dataset_name],
+            datasets[dataset_name],
+            checkpoint["vocabulary"],
+            device,
+            args.batch_size,
+        )
+        scores = corpus_bleu(results)
+        result_files = write_results(case_name, results, run_directory)
+        summary = update_evaluation_summary(
+            run_directory,
+            config["run_id"],
+            case_name,
+            scores,
+            result_files,
+        )
+        print(
+            f"{case_name}: BLEU-1={scores['bleu_1']:.4f}, "
+            f"BLEU-4={scores['bleu_4']:.4f}"
+        )
+        change = summary.get("whoops_change")
+        if case_name == "whoops-combined" and change is not None:
+            print(
+                "WHOOPS change vs common-only: "
+                f"BLEU-1 {change['bleu_1']:+.4f}, "
+                f"BLEU-4 {change['bleu_4']:+.4f}"
+            )
+        print(f"Predictions saved under {run_directory}")
+
+
 def main() -> None:
     args = parse_args()
     if (
@@ -381,8 +680,6 @@ def main() -> None:
     if args.device == "cuda" and not torch.cuda.is_available():
         raise RuntimeError("CUDA was requested but is not available.")
 
-    random.seed(args.seed)
-    torch.manual_seed(args.seed)
     device = torch.device(
         "cuda" if args.device == "cuda" or (
             args.device == "auto" and torch.cuda.is_available()
@@ -390,12 +687,26 @@ def main() -> None:
     )
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
+    if args.action == "evaluate":
+        if args.max_common_images is not None or args.max_whoops_images is not None:
+            raise ValueError(
+                "Dataset limits are fixed by the saved study. Train a new "
+                "study to use different image limits."
+            )
+        cases = tuple(CASE_CONFIG) if args.case == "all" else (args.case,)
+        evaluate_cases(args, device, cases)
+        return
+
+    random.seed(args.seed)
+    torch.manual_seed(args.seed)
     common = load_dataset("jxie/flickr8k", split="train")
+    common_dataset_size = len(common)
     if args.max_common_images is not None:
         common = common.select(
             range(min(args.max_common_images, len(common)))
         )
     whoops = load_whoops()
+    whoops_dataset_size = len(whoops)
     if args.max_whoops_images is not None:
         whoops = whoops.select(
             range(min(args.max_whoops_images, len(whoops)))
@@ -407,11 +718,17 @@ def main() -> None:
     whoops_splits = split_whoops_images(whoops, args.seed)
     print(
         "Flickr8k split (train/validation/test): "
-        + "/".join(str(len(common_splits[key])) for key in ("train", "validation", "test"))
+        + "/".join(
+            str(len(common_splits[key]))
+            for key in ("train", "validation", "test")
+        )
     )
     print(
         "WHOOPS split (train/validation/test): "
-        + "/".join(str(len(whoops_splits[key])) for key in ("train", "validation", "test"))
+        + "/".join(
+            str(len(whoops_splits[key]))
+            for key in ("train", "validation", "test")
+        )
     )
 
     extractor = VGG16FeatureExtractor().to(device).eval()
@@ -420,7 +737,8 @@ def main() -> None:
         ("Flickr8k", common_splits),
         ("WHOOPS", whoops_splits),
     ):
-        for split_name, rows in splits.items():
+        for split_name in ("train", "validation"):
+            rows = splits[split_name]
             print(f"Extracting {dataset_name} {split_name} image features...")
             feature_splits[(dataset_name, split_name)] = extract_image_features(
                 rows, extractor, device, args.image_batch_size
@@ -438,6 +756,9 @@ def main() -> None:
             feature_splits[("WHOOPS", "train")],
         ]
     )
+    run_id = new_run_id()
+    checkpoint_directory = args.output_dir / "checkpoints" / run_id
+    checkpoint_directory.mkdir(parents=True, exist_ok=True)
 
     common_model, common_validation_loss = train_model(
         "common_only",
@@ -450,7 +771,7 @@ def main() -> None:
         args.epochs,
         args.batch_size,
         args.learning_rate,
-        args.output_dir / "common_only.pt",
+        checkpoint_directory / "common_only.pt",
     )
 
     torch.manual_seed(args.seed + 1)
@@ -460,7 +781,7 @@ def main() -> None:
         common_vocabulary,
         device,
     )
-    combined_model, combined_validation_loss = train_model(
+    _, combined_validation_loss = train_model(
         "common_plus_whoops",
         combined_train_rows,
         combined_train_features,
@@ -471,83 +792,46 @@ def main() -> None:
         args.epochs,
         args.batch_size,
         args.learning_rate,
-        args.output_dir / "common_plus_whoops.pt",
+        checkpoint_directory / "common_plus_whoops.pt",
         initial_model=combined_initial_model,
     )
 
-    summary = {
-        "seed": args.seed,
-        "split_sizes": {
-            "flickr8k": {
-                key: len(rows) for key, rows in common_splits.items()
-            },
-            "whoops": {
-                key: len(rows) for key, rows in whoops_splits.items()
-            },
-        },
-        "split_image_indices": {
-            "flickr8k": {
-                key: [int(index) for index in rows["source_index"]]
-                for key, rows in common_splits.items()
-            },
-            "whoops": {
-                key: [int(index) for index in rows["source_index"]]
-                for key, rows in whoops_splits.items()
-            },
-        },
-        "validation_loss": {
-            "common_only": common_validation_loss,
-            "common_plus_whoops": combined_validation_loss,
-        },
-        "scores": {},
-        "result_files": {},
-    }
-    for model_name, model, vocabulary in (
-        ("common_only", common_model, common_vocabulary),
-        ("common_plus_whoops", combined_model, combined_vocabulary),
-    ):
-        for dataset_name, split_name in (
-            ("flickr8k", "Flickr8k"),
-            ("whoops", "WHOOPS"),
-        ):
-            results = generate_captions(
-                model,
-                feature_splits[(split_name, "test")],
-                (common_splits if dataset_name == "flickr8k" else whoops_splits)[
-                    "test"
-                ],
-                vocabulary,
-                device,
-                args.batch_size,
-            )
-            result_name = f"{model_name}_{dataset_name}_test"
-            summary["scores"][result_name] = corpus_bleu(results)
-            summary["result_files"][result_name] = write_results(
-                result_name, results, args.output_dir
-            )
-
-    baseline_whoops = summary["scores"]["common_only_whoops_test"]
-    combined_whoops = summary["scores"]["common_plus_whoops_test"]
-    summary["whoops_change"] = {
-        metric: combined_whoops[metric] - baseline_whoops[metric]
-        for metric in ("bleu_1", "bleu_4")
-    }
-    summary_path = args.output_dir / "summary.json"
-    with summary_path.open("w", encoding="utf-8") as summary_file:
-        json.dump(summary, summary_file, ensure_ascii=False, indent=2)
-
-    print("\nHeld-out test scores (corpus BLEU; higher is better):")
-    for result_name, scores in summary["scores"].items():
-        print(
-            f"{result_name}: BLEU-1={scores['bleu_1']:.4f}, "
-            f"BLEU-4={scores['bleu_4']:.4f}"
-        )
-    print(
-        "WHOOPS change after common+WHOOPS training: "
-        f"BLEU-1 {summary['whoops_change']['bleu_1']:+.4f}, "
-        f"BLEU-4 {summary['whoops_change']['bleu_4']:+.4f}"
+    config = save_study_config(
+        args.output_dir,
+        common_splits,
+        whoops_splits,
+        common_dataset_size,
+        whoops_dataset_size,
+        args.seed,
+        run_id,
     )
-    print(f"Detailed scores and file paths: {summary_path}")
+    config["model_selection_validation"] = {
+        "common_only": {
+            "dataset": "flickr8k",
+            "loss": common_validation_loss,
+        },
+        "common_plus_whoops": {
+            "dataset": "whoops",
+            "loss": combined_validation_loss,
+        },
+    }
+    with (args.output_dir / "study_config.json").open(
+        "w", encoding="utf-8"
+    ) as config_file:
+        json.dump(config, config_file, ensure_ascii=False, indent=2)
+
+    print(f"Training complete. Saved study metadata for run {run_id}.")
+    print(
+        "Common-only checkpoint: "
+        f"{checkpoint_directory / 'common_only.pt'}"
+    )
+    print(
+        "Combined checkpoint: "
+        f"{checkpoint_directory / 'common_plus_whoops.pt'}"
+    )
+    if args.action == "all":
+        cases = tuple(CASE_CONFIG) if args.case == "all" else (args.case,)
+        evaluate_cases(args, device, cases)
 
 
 if __name__ == "__main__":

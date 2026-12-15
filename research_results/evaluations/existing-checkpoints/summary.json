@@ -1,0 +1,15 @@
+{
+  "run_id": "existing-checkpoints",
+  "scores": {
+    "whoops-common": {
+      "bleu_1": 0.38161838161838163,
+      "bleu_4": 0.0336150035686081
+    }
+  },
+  "result_files": {
+    "whoops-common": {
+      "json": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\existing-checkpoints\\whoops-common.json",
+      "text": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\existing-checkpoints\\whoops-common.txt"
+    }
+  }
+}

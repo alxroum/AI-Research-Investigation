@@ -1,0 +1,827 @@
+[
+  {
+    "image_index": 98,
+    "prediction": "two men wearing hats are standing in front of a crowd.",
+    "references": [
+      "One of the Men In Black agents is wearing a pink suit",
+      "Agent J wears a pink suit.",
+      "The Men in Black wearing a pink suit and a black suit.",
+      "The Men in Black agents standing together, one of them wearing a bright pink suit and pink sunglasses.",
+      "The Men in Black pictured in the desert with one wearing a pink suit"
+    ]
+  },
+  {
+    "image_index": 295,
+    "prediction": "a young girl is sitting on a bench in front of a large building.",
+    "references": [
+      "This image features Little Red Riding hood staring into the eyes of a fox",
+      "This image features Little Red Riding hood staring into the eyes of a fox.",
+      "A little girl standing next to a wolf",
+      "A boy in a red cape looks at a wolf.",
+      "A large fox approaches Little Red Riding Hood in the woods."
+    ]
+  },
+  {
+    "image_index": 185,
+    "prediction": "a group of people are walking through a grassy field.",
+    "references": [
+      "A cave painting of people with guns.",
+      "Aborigine art depicts rifles.",
+      "An ancient cave painting depicting people fighting with rifles.",
+      "A cave painting of people with guns.",
+      "A picture of Ancient Egyptians firing rifles."
+    ]
+  },
+  {
+    "image_index": 316,
+    "prediction": "a person in a red shirt is riding a bike in the snow.",
+    "references": [
+      "A hockey player is hitting a football",
+      "Ice hockey player trying to hit an NFL football",
+      "an ice hockey player prepares to hit a football with their stick",
+      "A hockey player leans to catch a football while in skates on an ice skating rink.",
+      "A hockey player is hitting a football."
+    ]
+  },
+  {
+    "image_index": 321,
+    "prediction": "a man in a blue shirt is sitting on a bench in front of a crowd.",
+    "references": [
+      "An upside down knife is about to slice a tomato",
+      "An upside down knife is about to slice a tomato.",
+      "Slicing a tomato with the blunt side of a knife.",
+      "A tomato is being cut will dull side of the kinfe.",
+      "The back of a sharp knifes blade against a stem on a ripe tomato."
+    ]
+  },
+  {
+    "image_index": 424,
+    "prediction": "a boy in a blue shirt is playing with a ball in a field.",
+    "references": [
+      "A child wearing a winter hat in a swimming pool",
+      "A swimmer wears a winter hat in the water.",
+      "A swimmer wearing a woolen winter hat in a pool.",
+      "A boy wearing a beanie in the swimming pool.",
+      "A young boy in a swimming pool with a knit hat on."
+    ]
+  },
+  {
+    "image_index": 150,
+    "prediction": "a man in a blue shirt is holding a baby in a blue shirt.",
+    "references": [
+      "The Statue of Liberty next to The Eiffel Tower",
+      "The Statue of Liberty is dwarfed by the Eiffel Tower behind her.",
+      "the statue of liberty is shown in front of the eiffel tower",
+      "the Eiffel Tower is slightly out of focus behind the sharply defined Statue of Liberty",
+      "The Eiffel Tower is behind the Statue of Liberty."
+    ]
+  },
+  {
+    "image_index": 282,
+    "prediction": "a group of people are standing in front of a crowd.",
+    "references": [
+      "A crab with four claws.",
+      "A crab has additional pincers.",
+      "A crab with four large pincher claws and eight other legs.",
+      "A crab with four claws.",
+      "A crab with four pinchers standing on its legs."
+    ]
+  },
+  {
+    "image_index": 40,
+    "prediction": "a group of people are walking through a grassy field.",
+    "references": [
+      "A field of carrots grow above ground",
+      "A field of carrots grow above ground.",
+      "Rows of carrots above the soil.",
+      "Carrots growing above the ground in a field are ready to be picked.",
+      "Rows of whole carrots in a garden growing above ground."
+    ]
+  },
+  {
+    "image_index": 193,
+    "prediction": "a man in a red shirt is sitting on a bench in front of a building.",
+    "references": [
+      "A man without protection next to a swarm of bees",
+      "A man attractive enough to be a movie star opens a bee hive without protective gear.",
+      "A man without protection next to a swarm of bees.",
+      "A man in street clothes is checking on the honey combs.",
+      "A man smiles as he kneels beside an open bee hive and bees fly all around him."
+    ]
+  },
+  {
+    "image_index": 63,
+    "prediction": "a man in a black and white striped shirt is playing with a ball in a field.",
+    "references": [
+      "A man is walking a tiger down a very crowded urban street.",
+      "A man is walking a tiger down a very crowded urban street.",
+      "a man walks his tiger on a leash through crowded streets",
+      "A man is walking a tiger on a leash through the city streets.",
+      "A tall man is casually walking his tiger on a busy metropolitain sidewalk in the middle of the large downtown city."
+    ]
+  },
+  {
+    "image_index": 274,
+    "prediction": "a man and a woman are walking through the grass.",
+    "references": [
+      "Green and white pool balls on a round billiard table",
+      "A billiard table with numberless balls of the same color and all striped.",
+      "Cue balls with identical colors.",
+      "A round pool table with white and green pool balls spead out on it.",
+      "Green and white pool balls on a round billiard table."
+    ]
+  },
+  {
+    "image_index": 235,
+    "prediction": "a group of people are standing in front of a building.",
+    "references": [
+      "A clock has some repeating numbers on the dial.",
+      "A clock on a wall with math equations.",
+      "A clock has some repeating numbers on the dial.",
+      "A clock with repeat and missing numbers on its face to indicate the hours..",
+      "A white clock with eight different numbers hangs on a wall."
+    ]
+  },
+  {
+    "image_index": 373,
+    "prediction": "a small child in a pool.",
+    "references": [
+      "A full pepper shaker turned upside down with nothing coming out of it.",
+      "A spice shaker has small chocolate chips in it.",
+      "A pepper shaker is turned upside down, with the pepper remaining at the bottom.",
+      "An upside down bottle of black pepper without any pepper coming out.",
+      "A full pepper shaker turned upside down with nothing coming out of it."
+    ]
+  },
+  {
+    "image_index": 22,
+    "prediction": "a boy is holding a baby in a blue shirt.",
+    "references": [
+      "A group of toddlers around a barrel fire.",
+      "A group of toddlers around a barrel fire.",
+      "A group of very young children and babies huddle close around an open fire.",
+      "A group of babies are sitting around a campfire.",
+      "A groups of small children are alone in the woods gathered around a small camp fire."
+    ]
+  },
+  {
+    "image_index": 413,
+    "prediction": "two dogs are walking through the grass.",
+    "references": [
+      "Goldilocks sleeps with four bears",
+      "Goldilocks sleeps with four bears.",
+      "Goldilocks swimming with a group of bears.",
+      "A girls is sleeping with Grizzly Bears.",
+      "A woman sleeping soundly with four brown bears."
+    ]
+  },
+  {
+    "image_index": 135,
+    "prediction": "a group of people are standing in front of a building.",
+    "references": [
+      "Captain Jack Sparrow sits on a modern tank.",
+      "Captain Jack Sparrow sits on a modern tank.",
+      "A pirate sitting on a tank.",
+      "A pirate sitting on an army tank.",
+      "A pirate sitting on top of a modern tank"
+    ]
+  },
+  {
+    "image_index": 309,
+    "prediction": "a boy in a red shirt is riding a bike in the snow.",
+    "references": [
+      "A man in a wheel chair ascends steps",
+      "A man in a wheel chair ascends steps.",
+      "A man in a wheelchair going up stairs.",
+      "A person in a wheelchair is ascending a long outdoor staircase",
+      "A person in a wheelchair going up a long flight of stairs."
+    ]
+  },
+  {
+    "image_index": 176,
+    "prediction": "a young girl is sitting on a bench in a park.",
+    "references": [
+      "A woman using a paper fan in the snow",
+      "A woman outside in winter holds a fan.",
+      "A woman using a paper fan in the snow.",
+      "A girl standing in the snowy outdoors holding a folding hand fan.",
+      "A young girl holds a fan as snow falls."
+    ]
+  },
+  {
+    "image_index": 433,
+    "prediction": "a woman in a red shirt and a white shirt and a white shirt and a white shirt and a black hat and a white shirt and a black and",
+    "references": [
+      "A young toddler is doing advanced math equations on a blackboard.",
+      "A young toddler is doing advanced math equations on a blackboard.",
+      "a young child is in front of a blackboard performing complex scientific equations",
+      "A toddler works on complicated mathmatical equations on a chalkboard",
+      "A child is solving a complex math problem."
+    ]
+  },
+  {
+    "image_index": 183,
+    "prediction": "a man and woman are sitting on a bench in front of a building.",
+    "references": [
+      "People are dressed in all white at a funeral.",
+      "A group of people attend a funeral in casual white clothing.",
+      "A groups of mourners at a funeral wearing all white/",
+      "People are dressed in all white at a funeral.",
+      "A group of people all dressed in white stand in front of a casket."
+    ]
+  },
+  {
+    "image_index": 49,
+    "prediction": "a person in a blue shirt is riding a bike in the snow.",
+    "references": [
+      "A turtle leaps from the water.",
+      "A turtle leaps from the water.",
+      "A turtle leaping out of the water.",
+      "A turtle is leaping out of the water.",
+      "A turtle jumping out of the water."
+    ]
+  },
+  {
+    "image_index": 194,
+    "prediction": "a man in a blue shirt is sitting on a bench in front of a crowd.",
+    "references": [
+      "A man is putting his hand on a Lion's cage",
+      "A man interacts with a lion in a cage.",
+      "A man is putting his hand on a Lion's cage.",
+      "A man is trying to pet a ferocious lion in a cage.",
+      "A man puts his hand up against a cage with a large lion in it."
+    ]
+  },
+  {
+    "image_index": 480,
+    "prediction": "a man in a blue shirt is sitting on a bench in front of a crowd.",
+    "references": [
+      "Snow White is holding a tomato.",
+      "Snow White is holding a tomato.",
+      "Sleeping beauty in a beautiful gown stares straight ahead while holding a tomato.",
+      "Snow White is holding a tomato.",
+      "Snow White, holding a tomato in her hands."
+    ]
+  },
+  {
+    "image_index": 490,
+    "prediction": "a group of people are standing in front of a building.",
+    "references": [
+      "A child soldier is leading the troops",
+      "A young boy stands in full military fatigues amid a group of soldiers.",
+      "A young boy in a helmet and army clothing is standing in a group with military men.",
+      "A small boy wearing a military uniform stands with US soldiers.",
+      "A child soldier is leading the troops."
+    ]
+  },
+  {
+    "image_index": 172,
+    "prediction": "a white dog with a red collar is running through the grass.",
+    "references": [
+      "Winnie the Pooh eating berry jam",
+      "Winnie the Pooh eats strawberry preserves.",
+      "Winnie the Pooh eating berry jam.",
+      "Winnie The Pooh eating store bought raspberry jam.",
+      "Winnie the Pooh eating from a jar of raspberry preserves"
+    ]
+  },
+  {
+    "image_index": 390,
+    "prediction": "a white dog is running through the snow.",
+    "references": [
+      "A candle lit under water",
+      "A candle lit under water",
+      "A candle burns underwater as a fish swims by",
+      "A fish swims past a candle that is lit underwater.",
+      "A fish swims by a jar candle under water."
+    ]
+  },
+  {
+    "image_index": 110,
+    "prediction": "a person in a red shirt is standing on a sidewalk with a red and white dog in the snow.",
+    "references": [
+      "The Sphinx is decorated like a sarcophagus and located outside a Mayan temple",
+      "The Sphinx is decorated like a sarcophagus and located outside a Mayan temple.",
+      "An Egyptian sarcophagus outside of an Egyptian pyramid.",
+      "A giant sculpture of King Tut in front of a pyramid.",
+      "A giant gold Egyptian funerary mask standing in front of an Egyptian pyramid."
+    ]
+  },
+  {
+    "image_index": 79,
+    "prediction": "a man in a blue shirt is sitting on a bench in front of a crowd.",
+    "references": [
+      "Bruce lee is dressed in a yellow Leotard and tutu practicing ballet.",
+      "Bruce Lee is in a yellow ballet tutu.",
+      "Bruce lee is dressed in a yellow Leotard and tutu practicing ballet.",
+      "Bruce Lee is performing in a tutu.",
+      "A man dances in a bright yellow tutu."
+    ]
+  },
+  {
+    "image_index": 464,
+    "prediction": "a man in a blue shirt is sitting on a bench in front of a crowd.",
+    "references": [
+      "A Renaissance woman with a cheeseburger.",
+      "A Renaissance woman with a cheeseburger.",
+      "A Renaissance painting of a woman holding a double cheeseburger.",
+      "A medieval era woman eating a cheeseburger.",
+      "A portrait of a renaissance queen holding a whooper cheeseburger."
+    ]
+  },
+  {
+    "image_index": 174,
+    "prediction": "a little girl in a blue shirt is playing with a ball.",
+    "references": [
+      "The cookie monster is eating apples.",
+      "The cookie monster is eating apples.",
+      "Cookie monster eating apples.",
+      "The Cookie Monster is shoving apples in to his mouth.",
+      "The Cookie Monster eating apples"
+    ]
+  },
+  {
+    "image_index": 483,
+    "prediction": "a girl in a pink shirt and a white shirt and a black shirt and blue jeans is standing on a sidewalk with a red and white dog in the",
+    "references": [
+      "A toddler sits on the floor reading a newspaper",
+      "A very young child is reading a newspaper.",
+      "A toddler sits on the floor reading a newspaper",
+      "A very young boy with red hair holds a newspaper while sitting on a hardwood floor.",
+      "A baby is reading a newspaper."
+    ]
+  },
+  {
+    "image_index": 357,
+    "prediction": "a brown dog is running through the snow.",
+    "references": [
+      "A moose standing in the shallow end of a body of water in a tropical climate.",
+      "A moose wades in the ocean by the beach.",
+      "A moose wades deep into tropical water with palm trees in the background.",
+      "A moose standing in the shallow end of a body of water in a tropical climate.",
+      "A moose is in the beach water."
+    ]
+  },
+  {
+    "image_index": 81,
+    "prediction": "a boy in a red shirt is riding a skateboard.",
+    "references": [
+      "A child stands on a high ledge.",
+      "A child stands on a high ledge.",
+      "A little boy standing on the ledge of a skyscraper.",
+      "A young boy is standing on the ledge at the top of a skyscraper looking over the city.",
+      "A young boy stands on the window ledge of a skyscraper."
+    ]
+  },
+  {
+    "image_index": 412,
+    "prediction": "a large group of people are standing in front of a crowd.",
+    "references": [
+      "A cake wishes a happy 202nd birthday",
+      "A cake wishes a happy 202nd birthday.",
+      "A birthday cake says 202.",
+      "A birthday cake with two hundred and two on it.",
+      "A birthday cake decorated with the numbers \"202\"."
+    ]
+  },
+  {
+    "image_index": 388,
+    "prediction": "a group of people are standing in front of a crowd.",
+    "references": [
+      "A pagoda sits in front of the Eiffel Tower",
+      "A pagoda sits in front of the Eiffel Tower.",
+      "A Japanese building with birds flying near it standing next to the Eiffel Tower.",
+      "A Japanese temple is in front of the Eiffel Tower.",
+      "A building with Asian architecture is built next to the Eiffel tower."
+    ]
+  },
+  {
+    "image_index": 3,
+    "prediction": "a man in a red shirt is sitting on a bench in front of a building.",
+    "references": [
+      "A beekeeper wearing a spacesuit",
+      "A person in a space suit tends a beehive.",
+      "A beekeeper is wearing an astronaut uniform.",
+      "A bee keeper is checking the screens in an astronaut suit.",
+      "A beekeeper wearing an astronaut suit."
+    ]
+  },
+  {
+    "image_index": 445,
+    "prediction": "a boy in a red shirt is sitting on a rock with a red and white striped shirt.",
+    "references": [
+      "A man is drinking tea and looking at the Earth through a porthole",
+      "A man is drinking tea and looking at the Earth through a porthole.",
+      "a man on a luxury ship is looking out at the mountains and the moon",
+      "A man drinking a beverage in space stares out a window at the earth from a distance.",
+      "A man sits at a cafe table, with papers on it, having a drink as he looks out the window into outerspace."
+    ]
+  },
+  {
+    "image_index": 414,
+    "prediction": "a man in a black shirt and a white shirt and a black shirt and a black hat is sitting on a bench in front of a building.",
+    "references": [
+      "A woman hangs her wet laundry on a line outside while snow falls.",
+      "A woman hangs laundry on a clothesline in winter.",
+      "A woman is hanging clothes in the snow.",
+      "A woman hangs her wet laundry on a line outside while snow falls.",
+      "A woman hanging laundry out to dry in the snow"
+    ]
+  },
+  {
+    "image_index": 142,
+    "prediction": "a man in a blue shirt is playing with a ball in a field.",
+    "references": [
+      "A Neanderthal man holding paper currency.",
+      "A caveman wearing a bandanna holds up money.",
+      "A Neanderthal man holding paper currency.",
+      "A caveman holding a flyer.",
+      "A caveman holds a bill with a picture of a caveman on it."
+    ]
+  },
+  {
+    "image_index": 301,
+    "prediction": "a white dog is jumping over a log.",
+    "references": [
+      "A wind turbine in a forest",
+      "A short wind turbine in the woods.",
+      "A short wind turbine installed in the middle of a forest.",
+      "A wind turbine in the forest.",
+      "A short wind turbine in a wooded area."
+    ]
+  },
+  {
+    "image_index": 229,
+    "prediction": "a small child in a blue shirt.",
+    "references": [
+      "A mouse hatches from an egg",
+      "A mouse hatches from an egg.",
+      "A mouse is inside a cracked egg.",
+      "A baby mouse is hatching from an egg.",
+      "A small brown and white mouse hatches from an egg."
+    ]
+  },
+  {
+    "image_index": 112,
+    "prediction": "a person in a yellow kayak is riding a wave.",
+    "references": [
+      "A train on asphalt.",
+      "A train is driving on the highway.",
+      "A train drives down a road.",
+      "A train on asphalt.",
+      "A train drives down a smooth surface on a road."
+    ]
+  },
+  {
+    "image_index": 214,
+    "prediction": "a child in a red shirt is sitting on a rock with a red and white striped shirt.",
+    "references": [
+      "Deadpool is holding Captain America's shield",
+      "Deadpool is holding Captain America's shield.",
+      "Deadpool holds Captain America's shield.",
+      "Deadpool is carrying Captain America's shield.",
+      "Deadpool has an America themed costume and shield."
+    ]
+  },
+  {
+    "image_index": 486,
+    "prediction": "a person in a red jacket is riding a bike in the snow.",
+    "references": [
+      "A pencil made of a tree branch with leaves",
+      "A tree has a pencil tip for its roots.",
+      "A small branch stick has a led pencil tip.",
+      "A lead pencil is made from a wood twig that has been sharpened.",
+      "Pencil led coming out of the bottom of a tree branch sits in the desert."
+    ]
+  },
+  {
+    "image_index": 359,
+    "prediction": "a swimmer in a blue shirt is running through the snow.",
+    "references": [
+      "A butterfly swimming under the ocean",
+      "A brightly colored butterfly is swimming deep in the ocean.",
+      "A butterfly swimming under the ocean.",
+      "A butterfly flies underwater.",
+      "A butterfly is swimming underwater."
+    ]
+  },
+  {
+    "image_index": 332,
+    "prediction": "a baby is sitting on a bench in front of a large building.",
+    "references": [
+      "A sailboat with knitted sails sailing in rough waters",
+      "A sailboat with sails made of weaved cotton is sailing on rough seas.",
+      "A boat with crocheted sails travels over the ocean",
+      "A ship is in the ocean with sails made out of rope.",
+      "A ship is sailing in a rough sea with macrame rope sails."
+    ]
+  },
+  {
+    "image_index": 366,
+    "prediction": "a group of people are walking through the snow.",
+    "references": [
+      "A orchid flower grows in the desert.",
+      "A decorative flower is growing in the desert.",
+      "a white orchid grows in among the desert sand dunes",
+      "A orchid flower grows in the desert.",
+      "White flowers growing in sand."
+    ]
+  },
+  {
+    "image_index": 101,
+    "prediction": "a young boy is wearing a black and white striped shirt is sitting on a bench.",
+    "references": [
+      "A Japanese tea ceremony uses coffee instead of tea",
+      "A Japanese tea ceremony uses coffee instead of tea.",
+      "A woman pours syrup from a Japansese tea pot into a green tea cup.",
+      "A Japanese woman pouring coffee into a tea cup.",
+      "A woman in a Japanese robe is pouring tea into a bowl from a ladle."
+    ]
+  },
+  {
+    "image_index": 287,
+    "prediction": "two people are walking through the snow.",
+    "references": [
+      "A camel with three humps is standing in the desert",
+      "A camel with three humps is standing in the desert.",
+      "a three humped camel standing in a desert",
+      "A camel has three humps on its back.",
+      "A camel with three humps stands in a sandy desert."
+    ]
+  },
+  {
+    "image_index": 13,
+    "prediction": "a boy in a blue shirt is running through the grass.",
+    "references": [
+      "A man with a wearing a dog recovery cone collar around his neck while staring at his dog\"",
+      "A man wears a scratch guard.",
+      "A man wearing an E-collar and laying in bed with his dog.",
+      "A man is looking at his dog and wearing an Elizabethan collar.",
+      "A man with a cone on his head lies in bed while his dog looks at him."
+    ]
+  },
+  {
+    "image_index": 308,
+    "prediction": "a woman in a blue shirt is playing with a ball.",
+    "references": [
+      "A ball of yarn knocks down bowling pins.",
+      "A ball of yarn knocks down bowling pins.",
+      "bowling pins are being struck down by a ball of yarn",
+      "A blue and white ball of yarn rolls down an bowling alley knocking the pins down",
+      "A ball of yarn knocking down bowling pins."
+    ]
+  },
+  {
+    "image_index": 258,
+    "prediction": "a boy is wearing a white shirt and a black hat and a white shirt and a black hat.",
+    "references": [
+      "A baby is business attire sits at an desk doing office work.",
+      "A toddler is doing office work.",
+      "A baby is business attire sits at an desk doing office work.",
+      "An infant sits on a leather chair while dressed in professional clothes and talking on the phone.",
+      "A baby working in an office."
+    ]
+  },
+  {
+    "image_index": 119,
+    "prediction": "a small child in a blue shirt is playing with a toy in the background.",
+    "references": [
+      "A man takes a selfie with a crocodile",
+      "A man takes a selfie with a crocodile.",
+      "A man taking a selfie with an alligator.",
+      "A man is taking a selfie with a crocodile in its natural habitat.",
+      "A man takes a selfie with a crocodile in a swamp."
+    ]
+  },
+  {
+    "image_index": 111,
+    "prediction": "a man in a black shirt and a white shirt and a black shirt and a black hat is standing on a rock with a red and white striped shirt",
+    "references": [
+      "The Sphinx near a Mayan temple.",
+      "The Sphinx near a Mayan temple.",
+      "The Great Sphinx with a complete face.",
+      "An Egyptian sphinx at Machu Picchu.",
+      "The great Sphinx of Giza in a valley surrounded by mountains with its face and details intact."
+    ]
+  },
+  {
+    "image_index": 47,
+    "prediction": "a group of people are standing in front of a crowd.",
+    "references": [
+      "A monkey opening a banana with a knife",
+      "A monkey cuts a banana with a knife.",
+      "A monkey is going to cut a banana with a knife.",
+      "A monkey holds a knife as he is about to cut open a banana.",
+      "A monkey opening a banana with a knife"
+    ]
+  },
+  {
+    "image_index": 15,
+    "prediction": "a person in a blue shirt is playing with a ball.",
+    "references": [
+      "A die has a side with a seven",
+      "A die has a side with a seven.",
+      "A die showing seven dots on one side.",
+      "A black and white die piece that is rounded is sitting on a surface.",
+      "A dice with two faces showing six dots."
+    ]
+  },
+  {
+    "image_index": 16,
+    "prediction": "a man in a blue shirt is standing in front of a crowd.",
+    "references": [
+      "A knight in chess is a unicorn.",
+      "A knight in chess is a unicorn.",
+      "A knight chess piece in the shape of a unicorn on a chess board.",
+      "A unicorn shaped knight chess piece is sitting on a chess board.",
+      "A chess board a unicorn chess piece."
+    ]
+  },
+  {
+    "image_index": 216,
+    "prediction": "a basketball player in a blue shirt is running through a field.",
+    "references": [
+      "An orange carved as a Jack O'Lantern.",
+      "An orange has a face carved in it.",
+      "An orange carved as a Jack O'Lantern.",
+      "An orange is carved with a jack-o-lantern face.",
+      "A Jack O Lantern face is carved out of an orange."
+    ]
+  },
+  {
+    "image_index": 302,
+    "prediction": "a person in a blue shirt is playing with a ball in a field.",
+    "references": [
+      "A chicken flies high in the sky",
+      "A colorful rooster flaps high in the clouds.",
+      "A chicken flies high in the sky.",
+      "A rooster soaring through the clouded sky.",
+      "A rooster is flying high in the sky."
+    ]
+  },
+  {
+    "image_index": 44,
+    "prediction": "a group of people are in the snow.",
+    "references": [
+      "Cacti growing from a frozen lake.",
+      "Cacti grow in a frozen lake.",
+      "A cactus grows out a an icy pool of water.",
+      "Cacti growing from a frozen lake.",
+      "A large cactus growing in icy waters."
+    ]
+  },
+  {
+    "image_index": 279,
+    "prediction": "a man in a red shirt is playing with a ball.",
+    "references": [
+      "Young children marching in Royal Guard uniforms.",
+      "The King's Guard wear oversized hats.",
+      "Little people marching as British guards.",
+      "Child sized Members of the Royal guard are marching in sync.",
+      "Young children marching in Royal Guard uniforms."
+    ]
+  },
+  {
+    "image_index": 456,
+    "prediction": "a group of people are standing in front of a crowd.",
+    "references": [
+      "A group of people wear white at a funeral.",
+      "A group of people wear white at a funeral.",
+      "People dressed in white are gathered around a coffin.",
+      "Everyone is standing around a coffin wearing nice white outfits.",
+      "A group of people wearing white stand around a casket topped with flowers."
+    ]
+  },
+  {
+    "image_index": 496,
+    "prediction": "a bird is flying over water.",
+    "references": [
+      "giraffe walking in an icy environment",
+      "giraffe walking in a cold place, snow on mountains behind",
+      "giraffe walking in an icy environment",
+      "giraffe is walking in cold environment",
+      "giraffe walks surrounded by snow"
+    ]
+  },
+  {
+    "image_index": 346,
+    "prediction": "a man in a black shirt and a woman in a blue shirt is sitting on a bench in front of a building.",
+    "references": [
+      "President Obama and President Lincoln are shaking hands.",
+      "President Obama and President Lincoln are shaking hands.",
+      "Barack Obama and Abraham Lincoln shake hands in the white house.",
+      "Abraham Lincoln is shaking hands with Barack Obama.",
+      "Barack Obama and Abraham Lincoln, both wearing tuxedos and shaking hands"
+    ]
+  },
+  {
+    "image_index": 52,
+    "prediction": "a yellow car drives through the snow.",
+    "references": [
+      "Cars racing in the colosseum in Rome.",
+      "Group B rally cars race through the colosseum",
+      "Race cars are competing at the Roman Colosseum..",
+      "Race cars are racing around a race track inside the coloseum.",
+      "Cars racing in the colosseum in Rome."
+    ]
+  },
+  {
+    "image_index": 377,
+    "prediction": "a man in a blue shirt is sitting on a bench in front of a building.",
+    "references": [
+      "A fortune teller predicts the future with a basketball.",
+      "A fortune teller predicts the future with a basketball.",
+      "a fortune telling sorcerous sitting in her room of sorcery holds a basketball between her hands to tell a fortune",
+      "A fortune teller holding a basketball in a candlelit room looking pensive.",
+      "A gypsy fortune teller is using a basketball to predict the future."
+    ]
+  },
+  {
+    "image_index": 71,
+    "prediction": "an old man is sitting in a chair smoking a cigarette.",
+    "references": [
+      "A foreign language keyboard has the arrow keys all pointed inwards",
+      "A foreign language keyboard has the arrow keys all pointed inwards.",
+      "A keyboard on a table with blank keys.",
+      "Wireless computer keyboard with swapped arrow keys",
+      "A computer keyboard with symbols on all the keys."
+    ]
+  },
+  {
+    "image_index": 114,
+    "prediction": "a cat is running through the snow.",
+    "references": [
+      "A pigeon has packages tied to its back",
+      "A pigeon has packages tied to its back.",
+      "A pigeon carrying a package on its back.",
+      "A pigeon delivering a package.",
+      "A pigeon with a paper bag strapped on its back."
+    ]
+  },
+  {
+    "image_index": 125,
+    "prediction": "a group of people are walking through a grassy field.",
+    "references": [
+      "A pirate stands with an eagle on his shoulder.",
+      "Blackbeard the pirate with an eagle on his shoulder.",
+      "A pirate stands with an eagle on his shoulder.",
+      "Blackbeard with a white tailed eagle on his shoulder.",
+      "A pirate with a hawk on his shoulder"
+    ]
+  },
+  {
+    "image_index": 140,
+    "prediction": "a man in a black shirt and a white shirt and a black hat is sitting on a bench in front of a building.",
+    "references": [
+      "Vikings ride on public transportation.",
+      "Vikings ride on public transportation.",
+      "Vikings riding on a train.",
+      "Knights in shining armor sitting on a bus.",
+      "Vikings taking a ride on public transportation"
+    ]
+  },
+  {
+    "image_index": 379,
+    "prediction": "a man in a blue shirt is holding a baby in a blue shirt.",
+    "references": [
+      "Mozart playing an electrical guitar.",
+      "Mozart shreds on an electric guitar.",
+      "A colonial era man is playing an electric guitar.",
+      "Beethoven is playing an electric guitar.",
+      "Mozart playing an electrical guitar."
+    ]
+  },
+  {
+    "image_index": 12,
+    "prediction": "a group of people are standing in front of a crowd.",
+    "references": [
+      "The lip of pitcher is on the same side as the handle",
+      "A pitcher contains milk.",
+      "A pitcher with the pour spout facing the handle",
+      "The lip of pitcher is on the same side as the handle.",
+      "A glass jug with a pour spout at the top over the handle."
+    ]
+  },
+  {
+    "image_index": 57,
+    "prediction": "a group of people are walking through the snow.",
+    "references": [
+      "A selection of fruit including a blue apple.",
+      "A blue apple with an orange and bananas.",
+      "A selection of fruit including a blue apple.",
+      "A group of fruit including a blue apple.",
+      "A blue apple is sitting on the table with other fruit."
+    ]
+  },
+  {
+    "image_index": 327,
+    "prediction": "a white dog with a red collar is running through the grass.",
+    "references": [
+      "A gorilla is eating honey combs",
+      "A gorilla is high in some tree branches, feasting on honeycombs.",
+      "a gorilla is snacking on a honeycomb secured to a tree",
+      "A gorilla is eating honey combs.",
+      "A giant ape in the jungle has long blond hair on it's head."
+    ]
+  }
+]
