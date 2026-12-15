@@ -3,13 +3,37 @@
   "scores": {
     "whoops-common": {
       "bleu_1": 0.38161838161838163,
-      "bleu_4": 0.0336150035686081
+      "bleu_4": 0.0336150035686081,
+      "cider": 0.08574932896731442
+    },
+    "common-common": {
+      "bleu_1": 0.5470507544581619,
+      "bleu_4": 0.12323155197340639,
+      "cider": 0.25475077404830937
+    },
+    "whoops-combined": {
+      "bleu_1": 0.3464419475655431,
+      "bleu_4": 0.030876308655174847,
+      "cider": 0.08031046040946413
     }
   },
   "result_files": {
     "whoops-common": {
-      "json": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\existing-checkpoints\\whoops-common.json",
-      "text": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\existing-checkpoints\\whoops-common.txt"
+      "json": "research_results\\evaluations\\existing-checkpoints\\whoops-common.json",
+      "text": "research_results\\evaluations\\existing-checkpoints\\whoops-common.txt"
+    },
+    "common-common": {
+      "json": "research_results\\evaluations\\existing-checkpoints\\common-common.json",
+      "text": "research_results\\evaluations\\existing-checkpoints\\common-common.txt"
+    },
+    "whoops-combined": {
+      "json": "research_results\\evaluations\\existing-checkpoints\\whoops-combined.json",
+      "text": "research_results\\evaluations\\existing-checkpoints\\whoops-combined.txt"
     }
+  },
+  "whoops_change": {
+    "cider": -0.005438868557850293,
+    "bleu_1": -0.035176434052838546,
+    "bleu_4": -0.002738694913433256
   }
 }

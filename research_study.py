@@ -4,13 +4,13 @@ import argparse
 import json
 import math
 import random
-from datetime import datetime
 from collections import Counter
+from datetime import datetime
 from pathlib import Path
-from typing import Dict, List, Optional, Sequence, Tuple
+from typing import Dict, List, Sequence, Tuple
 
 import torch
-from datasets import concatenate_datasets, load_dataset
+from datasets import load_dataset
 from torch import Tensor
 from torch.utils.data import DataLoader
 
@@ -33,17 +33,17 @@ from uncommon_data import load_whoops
 
 
 CASE_CONFIG = {
-    "whoops-common": ("common_only", "whoops", "WHOOPS"),
     "common-common": ("common_only", "flickr8k", "Flickr8k"),
-    "whoops-combined": ("common_plus_whoops", "whoops", "WHOOPS"),
+    "whoops-whoops": ("whoops_only", "whoops", "WHOOPS"),
+    "common-whoops": ("common_only", "whoops", "WHOOPS"),
+    "whoops-common": ("whoops_only", "flickr8k", "Flickr8k"),
 }
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
-            "Compare a common-image captioner with one fine-tuned on "
-            "common and WHOOPS training splits."
+            "Compare captioners trained independently on Flickr8k and WHOOPS."
         )
     )
     parser.add_argument("--epochs", type=int, default=10)
@@ -117,59 +117,6 @@ def split_whoops_images(dataset, seed: int):
     return deterministic_split(dataset, 0.7, 0.15, seed)
 
 
-def extend_vocabulary(
-    common_vocabulary: Dict[str, int],
-    whoops_training_rows: Sequence[dict],
-    min_frequency: int = 2,
-) -> Dict[str, int]:
-    vocabulary = dict(common_vocabulary)
-    counts = Counter(
-        token
-        for row in whoops_training_rows
-        for caption in captions_for(row)
-        for token in tokenize(caption)
-    )
-    for token, count in counts.most_common():
-        if count < min_frequency:
-            break
-        if token not in vocabulary:
-            vocabulary[token] = len(vocabulary)
-    return vocabulary
-
-
-def expand_model_vocabulary(
-    model: MultimodalRNN,
-    vocabulary: Dict[str, int],
-    old_vocabulary: Dict[str, int],
-    device: torch.device,
-) -> MultimodalRNN:
-    if any(vocabulary.get(token) != index for token, index in old_vocabulary.items()):
-        raise ValueError("The expanded vocabulary must preserve existing indices.")
-
-    expanded_model = MultimodalRNN(
-        vocab_size=len(vocabulary),
-        visual_dim=model.visual_dim,
-        hidden_dim=model.hidden_dim,
-        word_embed_dim=model.embedding.embedding_dim,
-        pad_idx=model.pad_idx,
-    ).to(device)
-    old_state = model.state_dict()
-    expanded_state = expanded_model.state_dict()
-    vocabulary_parameters = {
-        "embedding.weight",
-        "output_projection.weight",
-        "output_projection.bias",
-    }
-    with torch.no_grad():
-        for name, old_parameter in old_state.items():
-            if name in vocabulary_parameters:
-                expanded_state[name][: old_parameter.size(0)].copy_(old_parameter)
-            else:
-                expanded_state[name].copy_(old_parameter)
-    expanded_model.load_state_dict(expanded_state)
-    return expanded_model
-
-
 def create_loader(
     rows,
     image_features: Tensor,
@@ -199,7 +146,6 @@ def train_model(
     batch_size: int,
     learning_rate: float,
     checkpoint_path: Path,
-    initial_model: Optional[MultimodalRNN] = None,
 ) -> Tuple[MultimodalRNN, float]:
     pad_index = vocabulary[PAD_TOKEN]
     train_loader = create_loader(
@@ -208,11 +154,7 @@ def train_model(
     validation_loader = create_loader(
         validation_rows, validation_features, vocabulary, batch_size, shuffle=False
     )
-    model = (
-        initial_model
-        if initial_model is not None
-        else MultimodalRNN(len(vocabulary), pad_idx=pad_index).to(device)
-    )
+    model = MultimodalRNN(len(vocabulary), pad_idx=pad_index).to(device)
     optimizer = torch.optim.Adam(model.parameters(), lr=learning_rate)
     best_validation_loss = float("inf")
     best_state = None
@@ -367,6 +309,41 @@ def corpus_bleu(results: Sequence[dict]) -> Dict[str, float]:
     }
 
 
+def score_captions(results: List[dict]) -> Dict[str, float]:
+    if not results:
+        raise ValueError("Cannot score an empty evaluation set.")
+    image_ids = [str(result["image_index"]) for result in results]
+    if len(image_ids) != len(set(image_ids)):
+        raise ValueError("Evaluation image indices must be unique.")
+    if any(not result["references"] for result in results):
+        raise ValueError("Every evaluation image must have reference captions.")
+
+    from pycocoevalcap.cider.cider import Cider
+
+    def cider_tokens(caption: str) -> str:
+        return " ".join(
+            token
+            for token in tokenize(caption)
+            if any(character.isalnum() for character in token)
+        )
+
+    references = {
+        image_id: [cider_tokens(caption) for caption in result["references"]]
+        for image_id, result in zip(image_ids, results)
+    }
+    predictions = {
+        image_id: [cider_tokens(result["prediction"])]
+        for image_id, result in zip(image_ids, results)
+    }
+    mean_cider, image_cider = Cider().compute_score(references, predictions)
+    for result, score in zip(results, image_cider):
+        result.setdefault("metrics", {})["cider"] = float(score)
+
+    scores = corpus_bleu(results)
+    scores["cider"] = float(mean_cider)
+    return scores
+
+
 def write_results(
     name: str,
     results: List[dict],
@@ -382,6 +359,9 @@ def write_results(
             result_file.write(
                 f"Model: {' '.join(result['prediction'].split())}\n"
             )
+            metrics = result.get("metrics", {})
+            if "cider" in metrics:
+                result_file.write(f"CIDEr: {metrics['cider']:.4f}\n")
             for index, reference in enumerate(result["references"], start=1):
                 result_file.write(
                     f"Reference {index}: {' '.join(reference.split())}\n"
@@ -429,8 +409,8 @@ def save_study_config(
             "common_only": str(
                 Path("checkpoints") / run_id / "common_only.pt"
             ),
-            "common_plus_whoops": str(
-                Path("checkpoints") / run_id / "common_plus_whoops.pt"
+            "whoops_only": str(
+                Path("checkpoints") / run_id / "whoops_only.pt"
             ),
         },
     }
@@ -563,12 +543,20 @@ def update_evaluation_summary(
 
     summary["scores"][case_name] = scores
     summary["result_files"][case_name] = result_files
-    whoops_common = summary["scores"].get("whoops-common")
-    whoops_combined = summary["scores"].get("whoops-combined")
-    if whoops_common is not None and whoops_combined is not None:
-        summary["whoops_change"] = {
-            metric: whoops_combined[metric] - whoops_common[metric]
-            for metric in ("bleu_1", "bleu_4")
+    comparisons = (
+        ("common-test", "common-common", "whoops-common"),
+        ("whoops-test", "common-whoops", "whoops-whoops"),
+    )
+    summary["training_domain_deltas"] = {}
+    for test_name, common_model_case, whoops_model_case in comparisons:
+        common_scores = summary["scores"].get(common_model_case)
+        whoops_scores = summary["scores"].get(whoops_model_case)
+        if common_scores is None or whoops_scores is None:
+            continue
+        summary["training_domain_deltas"][test_name] = {
+            metric: whoops_scores[metric] - common_scores[metric]
+            for metric in ("cider", "bleu_1", "bleu_4")
+            if metric in common_scores and metric in whoops_scores
         }
 
     with summary_path.open("w", encoding="utf-8") as summary_file:
@@ -582,6 +570,21 @@ def evaluate_cases(
     cases: Sequence[str],
 ) -> None:
     config = load_study_config(args.output_dir)
+    checkpoint_paths = {}
+    for case_name in cases:
+        model_name = CASE_CONFIG[case_name][0]
+        relative_path = config.get("checkpoints", {}).get(model_name)
+        if relative_path is None:
+            relative_path = f"{model_name}.pt"
+        checkpoint_path = args.output_dir / relative_path
+        if not checkpoint_path.is_file():
+            raise FileNotFoundError(
+                f"Checkpoint for case '{case_name}' is missing: "
+                f"{checkpoint_path}. Run with --action train to create both "
+                "training-domain models."
+            )
+        checkpoint_paths[model_name] = checkpoint_path
+
     dataset_names = {
         CASE_CONFIG[case_name][1] for case_name in cases
     }
@@ -626,12 +629,7 @@ def evaluate_cases(
 
     for case_name in cases:
         model_name, dataset_name, _ = CASE_CONFIG[case_name]
-        checkpoint_relative_path = config.get("checkpoints", {}).get(model_name)
-        if checkpoint_relative_path is None:
-            checkpoint_relative_path = f"{model_name}.pt"
-        checkpoint = load_checkpoint(
-            args.output_dir / checkpoint_relative_path, device
-        )
+        checkpoint = load_checkpoint(checkpoint_paths[model_name], device)
         model = make_model_from_checkpoint(checkpoint, device)
         results = generate_captions(
             model,
@@ -641,7 +639,7 @@ def evaluate_cases(
             device,
             args.batch_size,
         )
-        scores = corpus_bleu(results)
+        scores = score_captions(results)
         result_files = write_results(case_name, results, run_directory)
         summary = update_evaluation_summary(
             run_directory,
@@ -651,13 +649,14 @@ def evaluate_cases(
             result_files,
         )
         print(
-            f"{case_name}: BLEU-1={scores['bleu_1']:.4f}, "
+            f"{case_name}: CIDEr={scores['cider']:.4f}, "
+            f"BLEU-1={scores['bleu_1']:.4f}, "
             f"BLEU-4={scores['bleu_4']:.4f}"
         )
-        change = summary.get("whoops_change")
-        if case_name == "whoops-combined" and change is not None:
+        for test_name, change in summary["training_domain_deltas"].items():
             print(
-                "WHOOPS change vs common-only: "
+                f"WHOOPS-trained minus common-trained on {test_name}: "
+                f"CIDEr {change['cider']:+.4f}, "
                 f"BLEU-1 {change['bleu_1']:+.4f}, "
                 f"BLEU-4 {change['bleu_4']:+.4f}"
             )
@@ -748,19 +747,12 @@ def main() -> None:
     common_train = common_splits["train"]
     whoops_train = whoops_splits["train"]
     common_vocabulary = build_vocabulary(common_train)
-    combined_vocabulary = extend_vocabulary(common_vocabulary, whoops_train)
-    combined_train_rows = concatenate_datasets([common_train, whoops_train])
-    combined_train_features = torch.cat(
-        [
-            feature_splits[("Flickr8k", "train")],
-            feature_splits[("WHOOPS", "train")],
-        ]
-    )
+    whoops_vocabulary = build_vocabulary(whoops_train)
     run_id = new_run_id()
     checkpoint_directory = args.output_dir / "checkpoints" / run_id
     checkpoint_directory.mkdir(parents=True, exist_ok=True)
 
-    common_model, common_validation_loss = train_model(
+    _, common_validation_loss = train_model(
         "common_only",
         common_train,
         feature_splits[("Flickr8k", "train")],
@@ -775,25 +767,18 @@ def main() -> None:
     )
 
     torch.manual_seed(args.seed + 1)
-    combined_initial_model = expand_model_vocabulary(
-        common_model,
-        combined_vocabulary,
-        common_vocabulary,
-        device,
-    )
-    _, combined_validation_loss = train_model(
-        "common_plus_whoops",
-        combined_train_rows,
-        combined_train_features,
+    _, whoops_validation_loss = train_model(
+        "whoops_only",
+        whoops_train,
+        feature_splits[("WHOOPS", "train")],
         whoops_splits["validation"],
         feature_splits[("WHOOPS", "validation")],
-        combined_vocabulary,
+        whoops_vocabulary,
         device,
         args.epochs,
         args.batch_size,
         args.learning_rate,
-        checkpoint_directory / "common_plus_whoops.pt",
-        initial_model=combined_initial_model,
+        checkpoint_directory / "whoops_only.pt",
     )
 
     config = save_study_config(
@@ -810,9 +795,9 @@ def main() -> None:
             "dataset": "flickr8k",
             "loss": common_validation_loss,
         },
-        "common_plus_whoops": {
+        "whoops_only": {
             "dataset": "whoops",
-            "loss": combined_validation_loss,
+            "loss": whoops_validation_loss,
         },
     }
     with (args.output_dir / "study_config.json").open(
@@ -825,10 +810,7 @@ def main() -> None:
         "Common-only checkpoint: "
         f"{checkpoint_directory / 'common_only.pt'}"
     )
-    print(
-        "Combined checkpoint: "
-        f"{checkpoint_directory / 'common_plus_whoops.pt'}"
-    )
+    print(f"WHOOPS-only checkpoint: {checkpoint_directory / 'whoops_only.pt'}")
     if args.action == "all":
         cases = tuple(CASE_CONFIG) if args.case == "all" else (args.case,)
         evaluate_cases(args, device, cases)

@@ -1,14 +1,14 @@
 {
   "format_version": 1,
-  "run_id": "existing-checkpoints",
-  "seed": null,
+  "run_id": "20261215-122702-958652",
+  "seed": 42,
   "dataset_sizes": {
-    "flickr8k": null,
-    "whoops": null
+    "flickr8k": 6000,
+    "whoops": 500
   },
   "selection_sizes": {
-    "flickr8k": null,
-    "whoops": null
+    "flickr8k": 6000,
+    "whoops": 500
   },
   "test_indices": {
     "flickr8k": [
@@ -692,8 +692,17 @@
     ]
   },
   "checkpoints": {
-    "common_only": "common_only.pt",
-    "common_plus_whoops": "common_plus_whoops.pt"
+    "common_only": "checkpoints\\20261215-122702-958652\\common_only.pt",
+    "whoops_only": "checkpoints\\20261215-122702-958652\\whoops_only.pt"
   },
-  "migrated_from_existing_results": true
+  "model_selection_validation": {
+    "common_only": {
+      "dataset": "flickr8k",
+      "loss": 2.9489995267504443
+    },
+    "whoops_only": {
+      "dataset": "whoops",
+      "loss": 3.499359337836211
+    }
+  }
 }

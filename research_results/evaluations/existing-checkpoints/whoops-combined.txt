@@ -1,0 +1,675 @@
+Image 98
+Model: two men wearing hats are standing in front of a crowd.
+CIDEr: 0.3107
+Reference 1: One of the Men In Black agents is wearing a pink suit
+Reference 2: Agent J wears a pink suit.
+Reference 3: The Men in Black wearing a pink suit and a black suit.
+Reference 4: The Men in Black agents standing together, one of them wearing a bright pink suit and pink sunglasses.
+Reference 5: The Men in Black pictured in the desert with one wearing a pink suit
+
+Image 295
+Model: a young girl is sitting on a bench in front of a large building.
+CIDEr: 0.1488
+Reference 1: This image features Little Red Riding hood staring into the eyes of a fox
+Reference 2: This image features Little Red Riding hood staring into the eyes of a fox.
+Reference 3: A little girl standing next to a wolf
+Reference 4: A boy in a red cape looks at a wolf.
+Reference 5: A large fox approaches Little Red Riding Hood in the woods.
+
+Image 185
+Model: a group of people are walking through a grassy field.
+CIDEr: 0.2419
+Reference 1: A cave painting of people with guns.
+Reference 2: Aborigine art depicts rifles.
+Reference 3: An ancient cave painting depicting people fighting with rifles.
+Reference 4: A cave painting of people with guns.
+Reference 5: A picture of Ancient Egyptians firing rifles.
+
+Image 316
+Model: a person in a red shirt is riding a bike in the snow.
+CIDEr: 0.0022
+Reference 1: A hockey player is hitting a football
+Reference 2: Ice hockey player trying to hit an NFL football
+Reference 3: an ice hockey player prepares to hit a football with their stick
+Reference 4: A hockey player leans to catch a football while in skates on an ice skating rink.
+Reference 5: A hockey player is hitting a football.
+
+Image 321
+Model: a man in a blue shirt is sitting on a bench in front of a crowd.
+CIDEr: 0.0297
+Reference 1: An upside down knife is about to slice a tomato
+Reference 2: An upside down knife is about to slice a tomato.
+Reference 3: Slicing a tomato with the blunt side of a knife.
+Reference 4: A tomato is being cut will dull side of the kinfe.
+Reference 5: The back of a sharp knifes blade against a stem on a ripe tomato.
+
+Image 424
+Model: a boy in a blue shirt is playing with a ball in a field.
+CIDEr: 0.2006
+Reference 1: A child wearing a winter hat in a swimming pool
+Reference 2: A swimmer wears a winter hat in the water.
+Reference 3: A swimmer wearing a woolen winter hat in a pool.
+Reference 4: A boy wearing a beanie in the swimming pool.
+Reference 5: A young boy in a swimming pool with a knit hat on.
+
+Image 150
+Model: a man in a blue shirt is holding a baby in a blue shirt.
+CIDEr: 0.0031
+Reference 1: The Statue of Liberty next to The Eiffel Tower
+Reference 2: The Statue of Liberty is dwarfed by the Eiffel Tower behind her.
+Reference 3: the statue of liberty is shown in front of the eiffel tower
+Reference 4: the Eiffel Tower is slightly out of focus behind the sharply defined Statue of Liberty
+Reference 5: The Eiffel Tower is behind the Statue of Liberty.
+
+Image 282
+Model: a group of people are standing in front of a crowd.
+CIDEr: 0.0276
+Reference 1: A crab with four claws.
+Reference 2: A crab has additional pincers.
+Reference 3: A crab with four large pincher claws and eight other legs.
+Reference 4: A crab with four claws.
+Reference 5: A crab with four pinchers standing on its legs.
+
+Image 40
+Model: a group of people are walking through a grassy field.
+CIDEr: 0.3048
+Reference 1: A field of carrots grow above ground
+Reference 2: A field of carrots grow above ground.
+Reference 3: Rows of carrots above the soil.
+Reference 4: Carrots growing above the ground in a field are ready to be picked.
+Reference 5: Rows of whole carrots in a garden growing above ground.
+
+Image 193
+Model: a man in a red shirt is sitting on a bench in front of a building.
+CIDEr: 0.1963
+Reference 1: A man without protection next to a swarm of bees
+Reference 2: A man attractive enough to be a movie star opens a bee hive without protective gear.
+Reference 3: A man without protection next to a swarm of bees.
+Reference 4: A man in street clothes is checking on the honey combs.
+Reference 5: A man smiles as he kneels beside an open bee hive and bees fly all around him.
+
+Image 63
+Model: a man in a black and white striped shirt is playing with a ball in a field.
+CIDEr: 0.1047
+Reference 1: A man is walking a tiger down a very crowded urban street.
+Reference 2: A man is walking a tiger down a very crowded urban street.
+Reference 3: a man walks his tiger on a leash through crowded streets
+Reference 4: A man is walking a tiger on a leash through the city streets.
+Reference 5: A tall man is casually walking his tiger on a busy metropolitain sidewalk in the middle of the large downtown city.
+
+Image 274
+Model: a man and a woman are walking through the grass.
+CIDEr: 0.0415
+Reference 1: Green and white pool balls on a round billiard table
+Reference 2: A billiard table with numberless balls of the same color and all striped.
+Reference 3: Cue balls with identical colors.
+Reference 4: A round pool table with white and green pool balls spead out on it.
+Reference 5: Green and white pool balls on a round billiard table.
+
+Image 235
+Model: a group of people are standing in front of a building.
+CIDEr: 0.0004
+Reference 1: A clock has some repeating numbers on the dial.
+Reference 2: A clock on a wall with math equations.
+Reference 3: A clock has some repeating numbers on the dial.
+Reference 4: A clock with repeat and missing numbers on its face to indicate the hours..
+Reference 5: A white clock with eight different numbers hangs on a wall.
+
+Image 373
+Model: a small child in a pool.
+CIDEr: 0.0711
+Reference 1: A full pepper shaker turned upside down with nothing coming out of it.
+Reference 2: A spice shaker has small chocolate chips in it.
+Reference 3: A pepper shaker is turned upside down, with the pepper remaining at the bottom.
+Reference 4: An upside down bottle of black pepper without any pepper coming out.
+Reference 5: A full pepper shaker turned upside down with nothing coming out of it.
+
+Image 22
+Model: a boy is holding a baby in a blue shirt.
+CIDEr: 0.0012
+Reference 1: A group of toddlers around a barrel fire.
+Reference 2: A group of toddlers around a barrel fire.
+Reference 3: A group of very young children and babies huddle close around an open fire.
+Reference 4: A group of babies are sitting around a campfire.
+Reference 5: A groups of small children are alone in the woods gathered around a small camp fire.
+
+Image 413
+Model: two dogs are walking through the grass.
+CIDEr: 0.0000
+Reference 1: Goldilocks sleeps with four bears
+Reference 2: Goldilocks sleeps with four bears.
+Reference 3: Goldilocks swimming with a group of bears.
+Reference 4: A girls is sleeping with Grizzly Bears.
+Reference 5: A woman sleeping soundly with four brown bears.
+
+Image 135
+Model: a group of people are standing in front of a building.
+CIDEr: 0.0174
+Reference 1: Captain Jack Sparrow sits on a modern tank.
+Reference 2: Captain Jack Sparrow sits on a modern tank.
+Reference 3: A pirate sitting on a tank.
+Reference 4: A pirate sitting on an army tank.
+Reference 5: A pirate sitting on top of a modern tank
+
+Image 309
+Model: a boy in a red shirt is riding a bike in the snow.
+CIDEr: 0.0330
+Reference 1: A man in a wheel chair ascends steps
+Reference 2: A man in a wheel chair ascends steps.
+Reference 3: A man in a wheelchair going up stairs.
+Reference 4: A person in a wheelchair is ascending a long outdoor staircase
+Reference 5: A person in a wheelchair going up a long flight of stairs.
+
+Image 176
+Model: a young girl is sitting on a bench in a park.
+CIDEr: 0.3805
+Reference 1: A woman using a paper fan in the snow
+Reference 2: A woman outside in winter holds a fan.
+Reference 3: A woman using a paper fan in the snow.
+Reference 4: A girl standing in the snowy outdoors holding a folding hand fan.
+Reference 5: A young girl holds a fan as snow falls.
+
+Image 433
+Model: a woman in a red shirt and a white shirt and a white shirt and a white shirt and a black hat and a white shirt and a black and
+CIDEr: 0.0000
+Reference 1: A young toddler is doing advanced math equations on a blackboard.
+Reference 2: A young toddler is doing advanced math equations on a blackboard.
+Reference 3: a young child is in front of a blackboard performing complex scientific equations
+Reference 4: A toddler works on complicated mathmatical equations on a chalkboard
+Reference 5: A child is solving a complex math problem.
+
+Image 183
+Model: a man and woman are sitting on a bench in front of a building.
+CIDEr: 0.2616
+Reference 1: People are dressed in all white at a funeral.
+Reference 2: A group of people attend a funeral in casual white clothing.
+Reference 3: A groups of mourners at a funeral wearing all white/
+Reference 4: People are dressed in all white at a funeral.
+Reference 5: A group of people all dressed in white stand in front of a casket.
+
+Image 49
+Model: a person in a blue shirt is riding a bike in the snow.
+CIDEr: 0.0059
+Reference 1: A turtle leaps from the water.
+Reference 2: A turtle leaps from the water.
+Reference 3: A turtle leaping out of the water.
+Reference 4: A turtle is leaping out of the water.
+Reference 5: A turtle jumping out of the water.
+
+Image 194
+Model: a man in a blue shirt is sitting on a bench in front of a crowd.
+CIDEr: 0.1714
+Reference 1: A man is putting his hand on a Lion's cage
+Reference 2: A man interacts with a lion in a cage.
+Reference 3: A man is putting his hand on a Lion's cage.
+Reference 4: A man is trying to pet a ferocious lion in a cage.
+Reference 5: A man puts his hand up against a cage with a large lion in it.
+
+Image 480
+Model: a man in a blue shirt is sitting on a bench in front of a crowd.
+CIDEr: 0.0074
+Reference 1: Snow White is holding a tomato.
+Reference 2: Snow White is holding a tomato.
+Reference 3: Sleeping beauty in a beautiful gown stares straight ahead while holding a tomato.
+Reference 4: Snow White is holding a tomato.
+Reference 5: Snow White, holding a tomato in her hands.
+
+Image 490
+Model: a group of people are standing in front of a building.
+CIDEr: 0.1741
+Reference 1: A child soldier is leading the troops
+Reference 2: A young boy stands in full military fatigues amid a group of soldiers.
+Reference 3: A young boy in a helmet and army clothing is standing in a group with military men.
+Reference 4: A small boy wearing a military uniform stands with US soldiers.
+Reference 5: A child soldier is leading the troops.
+
+Image 172
+Model: a white dog with a red collar is running through the grass.
+CIDEr: 0.0040
+Reference 1: Winnie the Pooh eating berry jam
+Reference 2: Winnie the Pooh eats strawberry preserves.
+Reference 3: Winnie the Pooh eating berry jam.
+Reference 4: Winnie The Pooh eating store bought raspberry jam.
+Reference 5: Winnie the Pooh eating from a jar of raspberry preserves
+
+Image 390
+Model: a white dog is running through the snow.
+CIDEr: 0.0012
+Reference 1: A candle lit under water
+Reference 2: A candle lit under water
+Reference 3: A candle burns underwater as a fish swims by
+Reference 4: A fish swims past a candle that is lit underwater.
+Reference 5: A fish swims by a jar candle under water.
+
+Image 110
+Model: a person in a red shirt is standing on a sidewalk with a red and white dog in the snow.
+CIDEr: 0.0154
+Reference 1: The Sphinx is decorated like a sarcophagus and located outside a Mayan temple
+Reference 2: The Sphinx is decorated like a sarcophagus and located outside a Mayan temple.
+Reference 3: An Egyptian sarcophagus outside of an Egyptian pyramid.
+Reference 4: A giant sculpture of King Tut in front of a pyramid.
+Reference 5: A giant gold Egyptian funerary mask standing in front of an Egyptian pyramid.
+
+Image 79
+Model: a man in a blue shirt is sitting on a bench in front of a crowd.
+CIDEr: 0.0410
+Reference 1: Bruce lee is dressed in a yellow Leotard and tutu practicing ballet.
+Reference 2: Bruce Lee is in a yellow ballet tutu.
+Reference 3: Bruce lee is dressed in a yellow Leotard and tutu practicing ballet.
+Reference 4: Bruce Lee is performing in a tutu.
+Reference 5: A man dances in a bright yellow tutu.
+
+Image 464
+Model: a man in a blue shirt is sitting on a bench in front of a crowd.
+CIDEr: 0.0160
+Reference 1: A Renaissance woman with a cheeseburger.
+Reference 2: A Renaissance woman with a cheeseburger.
+Reference 3: A Renaissance painting of a woman holding a double cheeseburger.
+Reference 4: A medieval era woman eating a cheeseburger.
+Reference 5: A portrait of a renaissance queen holding a whooper cheeseburger.
+
+Image 174
+Model: a little girl in a blue shirt is playing with a ball.
+CIDEr: 0.0030
+Reference 1: The cookie monster is eating apples.
+Reference 2: The cookie monster is eating apples.
+Reference 3: Cookie monster eating apples.
+Reference 4: The Cookie Monster is shoving apples in to his mouth.
+Reference 5: The Cookie Monster eating apples
+
+Image 483
+Model: a girl in a pink shirt and a white shirt and a black shirt and blue jeans is standing on a sidewalk with a red and white dog in the
+CIDEr: 0.0025
+Reference 1: A toddler sits on the floor reading a newspaper
+Reference 2: A very young child is reading a newspaper.
+Reference 3: A toddler sits on the floor reading a newspaper
+Reference 4: A very young boy with red hair holds a newspaper while sitting on a hardwood floor.
+Reference 5: A baby is reading a newspaper.
+
+Image 357
+Model: a brown dog is running through the snow.
+CIDEr: 0.0084
+Reference 1: A moose standing in the shallow end of a body of water in a tropical climate.
+Reference 2: A moose wades in the ocean by the beach.
+Reference 3: A moose wades deep into tropical water with palm trees in the background.
+Reference 4: A moose standing in the shallow end of a body of water in a tropical climate.
+Reference 5: A moose is in the beach water.
+
+Image 81
+Model: a boy in a red shirt is riding a skateboard.
+CIDEr: 0.1249
+Reference 1: A child stands on a high ledge.
+Reference 2: A child stands on a high ledge.
+Reference 3: A little boy standing on the ledge of a skyscraper.
+Reference 4: A young boy is standing on the ledge at the top of a skyscraper looking over the city.
+Reference 5: A young boy stands on the window ledge of a skyscraper.
+
+Image 412
+Model: a large group of people are standing in front of a crowd.
+CIDEr: 0.0003
+Reference 1: A cake wishes a happy 202nd birthday
+Reference 2: A cake wishes a happy 202nd birthday.
+Reference 3: A birthday cake says 202.
+Reference 4: A birthday cake with two hundred and two on it.
+Reference 5: A birthday cake decorated with the numbers "202".
+
+Image 388
+Model: a group of people are standing in front of a crowd.
+CIDEr: 0.5280
+Reference 1: A pagoda sits in front of the Eiffel Tower
+Reference 2: A pagoda sits in front of the Eiffel Tower.
+Reference 3: A Japanese building with birds flying near it standing next to the Eiffel Tower.
+Reference 4: A Japanese temple is in front of the Eiffel Tower.
+Reference 5: A building with Asian architecture is built next to the Eiffel tower.
+
+Image 3
+Model: a man in a red shirt is sitting on a bench in front of a building.
+CIDEr: 0.0059
+Reference 1: A beekeeper wearing a spacesuit
+Reference 2: A person in a space suit tends a beehive.
+Reference 3: A beekeeper is wearing an astronaut uniform.
+Reference 4: A bee keeper is checking the screens in an astronaut suit.
+Reference 5: A beekeeper wearing an astronaut suit.
+
+Image 445
+Model: a boy in a red shirt is sitting on a rock with a red and white striped shirt.
+CIDEr: 0.0270
+Reference 1: A man is drinking tea and looking at the Earth through a porthole
+Reference 2: A man is drinking tea and looking at the Earth through a porthole.
+Reference 3: a man on a luxury ship is looking out at the mountains and the moon
+Reference 4: A man drinking a beverage in space stares out a window at the earth from a distance.
+Reference 5: A man sits at a cafe table, with papers on it, having a drink as he looks out the window into outerspace.
+
+Image 414
+Model: a man in a black shirt and a white shirt and a black shirt and a black hat is sitting on a bench in front of a building.
+CIDEr: 0.0004
+Reference 1: A woman hangs her wet laundry on a line outside while snow falls.
+Reference 2: A woman hangs laundry on a clothesline in winter.
+Reference 3: A woman is hanging clothes in the snow.
+Reference 4: A woman hangs her wet laundry on a line outside while snow falls.
+Reference 5: A woman hanging laundry out to dry in the snow
+
+Image 142
+Model: a man in a blue shirt is playing with a ball in a field.
+CIDEr: 0.0327
+Reference 1: A Neanderthal man holding paper currency.
+Reference 2: A caveman wearing a bandanna holds up money.
+Reference 3: A Neanderthal man holding paper currency.
+Reference 4: A caveman holding a flyer.
+Reference 5: A caveman holds a bill with a picture of a caveman on it.
+
+Image 301
+Model: a white dog is jumping over a log.
+CIDEr: 0.0004
+Reference 1: A wind turbine in a forest
+Reference 2: A short wind turbine in the woods.
+Reference 3: A short wind turbine installed in the middle of a forest.
+Reference 4: A wind turbine in the forest.
+Reference 5: A short wind turbine in a wooded area.
+
+Image 229
+Model: a small child in a blue shirt.
+CIDEr: 0.0861
+Reference 1: A mouse hatches from an egg
+Reference 2: A mouse hatches from an egg.
+Reference 3: A mouse is inside a cracked egg.
+Reference 4: A baby mouse is hatching from an egg.
+Reference 5: A small brown and white mouse hatches from an egg.
+
+Image 112
+Model: a person in a yellow kayak is riding a wave.
+CIDEr: 0.0016
+Reference 1: A train on asphalt.
+Reference 2: A train is driving on the highway.
+Reference 3: A train drives down a road.
+Reference 4: A train on asphalt.
+Reference 5: A train drives down a smooth surface on a road.
+
+Image 214
+Model: a child in a red shirt is sitting on a rock with a red and white striped shirt.
+CIDEr: 0.0020
+Reference 1: Deadpool is holding Captain America's shield
+Reference 2: Deadpool is holding Captain America's shield.
+Reference 3: Deadpool holds Captain America's shield.
+Reference 4: Deadpool is carrying Captain America's shield.
+Reference 5: Deadpool has an America themed costume and shield.
+
+Image 486
+Model: a person in a red jacket is riding a bike in the snow.
+CIDEr: 0.0093
+Reference 1: A pencil made of a tree branch with leaves
+Reference 2: A tree has a pencil tip for its roots.
+Reference 3: A small branch stick has a led pencil tip.
+Reference 4: A lead pencil is made from a wood twig that has been sharpened.
+Reference 5: Pencil led coming out of the bottom of a tree branch sits in the desert.
+
+Image 359
+Model: a swimmer in a blue shirt is running through the snow.
+CIDEr: 0.0065
+Reference 1: A butterfly swimming under the ocean
+Reference 2: A brightly colored butterfly is swimming deep in the ocean.
+Reference 3: A butterfly swimming under the ocean.
+Reference 4: A butterfly flies underwater.
+Reference 5: A butterfly is swimming underwater.
+
+Image 332
+Model: a baby is sitting on a bench in front of a large building.
+CIDEr: 0.0147
+Reference 1: A sailboat with knitted sails sailing in rough waters
+Reference 2: A sailboat with sails made of weaved cotton is sailing on rough seas.
+Reference 3: A boat with crocheted sails travels over the ocean
+Reference 4: A ship is in the ocean with sails made out of rope.
+Reference 5: A ship is sailing in a rough sea with macrame rope sails.
+
+Image 366
+Model: a group of people are walking through the snow.
+CIDEr: 0.0075
+Reference 1: A orchid flower grows in the desert.
+Reference 2: A decorative flower is growing in the desert.
+Reference 3: a white orchid grows in among the desert sand dunes
+Reference 4: A orchid flower grows in the desert.
+Reference 5: White flowers growing in sand.
+
+Image 101
+Model: a young boy is wearing a black and white striped shirt is sitting on a bench.
+CIDEr: 0.0012
+Reference 1: A Japanese tea ceremony uses coffee instead of tea
+Reference 2: A Japanese tea ceremony uses coffee instead of tea.
+Reference 3: A woman pours syrup from a Japansese tea pot into a green tea cup.
+Reference 4: A Japanese woman pouring coffee into a tea cup.
+Reference 5: A woman in a Japanese robe is pouring tea into a bowl from a ladle.
+
+Image 287
+Model: two people are walking through the snow.
+CIDEr: 0.0031
+Reference 1: A camel with three humps is standing in the desert
+Reference 2: A camel with three humps is standing in the desert.
+Reference 3: a three humped camel standing in a desert
+Reference 4: A camel has three humps on its back.
+Reference 5: A camel with three humps stands in a sandy desert.
+
+Image 13
+Model: a boy in a blue shirt is running through the grass.
+CIDEr: 0.0027
+Reference 1: A man with a wearing a dog recovery cone collar around his neck while staring at his dog"
+Reference 2: A man wears a scratch guard.
+Reference 3: A man wearing an E-collar and laying in bed with his dog.
+Reference 4: A man is looking at his dog and wearing an Elizabethan collar.
+Reference 5: A man with a cone on his head lies in bed while his dog looks at him.
+
+Image 308
+Model: a woman in a blue shirt is playing with a ball.
+CIDEr: 0.7373
+Reference 1: A ball of yarn knocks down bowling pins.
+Reference 2: A ball of yarn knocks down bowling pins.
+Reference 3: bowling pins are being struck down by a ball of yarn
+Reference 4: A blue and white ball of yarn rolls down an bowling alley knocking the pins down
+Reference 5: A ball of yarn knocking down bowling pins.
+
+Image 258
+Model: a boy is wearing a white shirt and a black hat and a white shirt and a black hat.
+CIDEr: 0.0051
+Reference 1: A baby is business attire sits at an desk doing office work.
+Reference 2: A toddler is doing office work.
+Reference 3: A baby is business attire sits at an desk doing office work.
+Reference 4: An infant sits on a leather chair while dressed in professional clothes and talking on the phone.
+Reference 5: A baby working in an office.
+
+Image 119
+Model: a small child in a blue shirt is playing with a toy in the background.
+CIDEr: 0.0403
+Reference 1: A man takes a selfie with a crocodile
+Reference 2: A man takes a selfie with a crocodile.
+Reference 3: A man taking a selfie with an alligator.
+Reference 4: A man is taking a selfie with a crocodile in its natural habitat.
+Reference 5: A man takes a selfie with a crocodile in a swamp.
+
+Image 111
+Model: a man in a black shirt and a white shirt and a black shirt and a black hat is standing on a rock with a red and white striped shirt
+CIDEr: 0.0006
+Reference 1: The Sphinx near a Mayan temple.
+Reference 2: The Sphinx near a Mayan temple.
+Reference 3: The Great Sphinx with a complete face.
+Reference 4: An Egyptian sphinx at Machu Picchu.
+Reference 5: The great Sphinx of Giza in a valley surrounded by mountains with its face and details intact.
+
+Image 47
+Model: a group of people are standing in front of a crowd.
+CIDEr: 0.0010
+Reference 1: A monkey opening a banana with a knife
+Reference 2: A monkey cuts a banana with a knife.
+Reference 3: A monkey is going to cut a banana with a knife.
+Reference 4: A monkey holds a knife as he is about to cut open a banana.
+Reference 5: A monkey opening a banana with a knife
+
+Image 15
+Model: a person in a blue shirt is playing with a ball.
+CIDEr: 0.0310
+Reference 1: A die has a side with a seven
+Reference 2: A die has a side with a seven.
+Reference 3: A die showing seven dots on one side.
+Reference 4: A black and white die piece that is rounded is sitting on a surface.
+Reference 5: A dice with two faces showing six dots.
+
+Image 16
+Model: a man in a blue shirt is standing in front of a crowd.
+CIDEr: 0.0177
+Reference 1: A knight in chess is a unicorn.
+Reference 2: A knight in chess is a unicorn.
+Reference 3: A knight chess piece in the shape of a unicorn on a chess board.
+Reference 4: A unicorn shaped knight chess piece is sitting on a chess board.
+Reference 5: A chess board a unicorn chess piece.
+
+Image 216
+Model: a basketball player in a blue shirt is running through a field.
+CIDEr: 0.0026
+Reference 1: An orange carved as a Jack O'Lantern.
+Reference 2: An orange has a face carved in it.
+Reference 3: An orange carved as a Jack O'Lantern.
+Reference 4: An orange is carved with a jack-o-lantern face.
+Reference 5: A Jack O Lantern face is carved out of an orange.
+
+Image 302
+Model: a person in a blue shirt is playing with a ball in a field.
+CIDEr: 0.0034
+Reference 1: A chicken flies high in the sky
+Reference 2: A colorful rooster flaps high in the clouds.
+Reference 3: A chicken flies high in the sky.
+Reference 4: A rooster soaring through the clouded sky.
+Reference 5: A rooster is flying high in the sky.
+
+Image 44
+Model: a group of people are in the snow.
+CIDEr: 0.0093
+Reference 1: Cacti growing from a frozen lake.
+Reference 2: Cacti grow in a frozen lake.
+Reference 3: A cactus grows out a an icy pool of water.
+Reference 4: Cacti growing from a frozen lake.
+Reference 5: A large cactus growing in icy waters.
+
+Image 279
+Model: a man in a red shirt is playing with a ball.
+CIDEr: 0.0030
+Reference 1: Young children marching in Royal Guard uniforms.
+Reference 2: The King's Guard wear oversized hats.
+Reference 3: Little people marching as British guards.
+Reference 4: Child sized Members of the Royal guard are marching in sync.
+Reference 5: Young children marching in Royal Guard uniforms.
+
+Image 456
+Model: a group of people are standing in front of a crowd.
+CIDEr: 1.1899
+Reference 1: A group of people wear white at a funeral.
+Reference 2: A group of people wear white at a funeral.
+Reference 3: People dressed in white are gathered around a coffin.
+Reference 4: Everyone is standing around a coffin wearing nice white outfits.
+Reference 5: A group of people wearing white stand around a casket topped with flowers.
+
+Image 496
+Model: a bird is flying over water.
+CIDEr: 0.0014
+Reference 1: giraffe walking in an icy environment
+Reference 2: giraffe walking in a cold place, snow on mountains behind
+Reference 3: giraffe walking in an icy environment
+Reference 4: giraffe is walking in cold environment
+Reference 5: giraffe walks surrounded by snow
+
+Image 346
+Model: a man in a black shirt and a woman in a blue shirt is sitting on a bench in front of a building.
+CIDEr: 0.0029
+Reference 1: President Obama and President Lincoln are shaking hands.
+Reference 2: President Obama and President Lincoln are shaking hands.
+Reference 3: Barack Obama and Abraham Lincoln shake hands in the white house.
+Reference 4: Abraham Lincoln is shaking hands with Barack Obama.
+Reference 5: Barack Obama and Abraham Lincoln, both wearing tuxedos and shaking hands
+
+Image 52
+Model: a yellow car drives through the snow.
+CIDEr: 0.1005
+Reference 1: Cars racing in the colosseum in Rome.
+Reference 2: Group B rally cars race through the colosseum
+Reference 3: Race cars are competing at the Roman Colosseum..
+Reference 4: Race cars are racing around a race track inside the coloseum.
+Reference 5: Cars racing in the colosseum in Rome.
+
+Image 377
+Model: a man in a blue shirt is sitting on a bench in front of a building.
+CIDEr: 0.0211
+Reference 1: A fortune teller predicts the future with a basketball.
+Reference 2: A fortune teller predicts the future with a basketball.
+Reference 3: a fortune telling sorcerous sitting in her room of sorcery holds a basketball between her hands to tell a fortune
+Reference 4: A fortune teller holding a basketball in a candlelit room looking pensive.
+Reference 5: A gypsy fortune teller is using a basketball to predict the future.
+
+Image 71
+Model: an old man is sitting in a chair smoking a cigarette.
+CIDEr: 0.0002
+Reference 1: A foreign language keyboard has the arrow keys all pointed inwards
+Reference 2: A foreign language keyboard has the arrow keys all pointed inwards.
+Reference 3: A keyboard on a table with blank keys.
+Reference 4: Wireless computer keyboard with swapped arrow keys
+Reference 5: A computer keyboard with symbols on all the keys.
+
+Image 114
+Model: a cat is running through the snow.
+CIDEr: 0.0003
+Reference 1: A pigeon has packages tied to its back
+Reference 2: A pigeon has packages tied to its back.
+Reference 3: A pigeon carrying a package on its back.
+Reference 4: A pigeon delivering a package.
+Reference 5: A pigeon with a paper bag strapped on its back.
+
+Image 125
+Model: a group of people are walking through a grassy field.
+CIDEr: 0.0002
+Reference 1: A pirate stands with an eagle on his shoulder.
+Reference 2: Blackbeard the pirate with an eagle on his shoulder.
+Reference 3: A pirate stands with an eagle on his shoulder.
+Reference 4: Blackbeard with a white tailed eagle on his shoulder.
+Reference 5: A pirate with a hawk on his shoulder
+
+Image 140
+Model: a man in a black shirt and a white shirt and a black hat is sitting on a bench in front of a building.
+CIDEr: 0.0019
+Reference 1: Vikings ride on public transportation.
+Reference 2: Vikings ride on public transportation.
+Reference 3: Vikings riding on a train.
+Reference 4: Knights in shining armor sitting on a bus.
+Reference 5: Vikings taking a ride on public transportation
+
+Image 379
+Model: a man in a blue shirt is holding a baby in a blue shirt.
+CIDEr: 0.0130
+Reference 1: Mozart playing an electrical guitar.
+Reference 2: Mozart shreds on an electric guitar.
+Reference 3: A colonial era man is playing an electric guitar.
+Reference 4: Beethoven is playing an electric guitar.
+Reference 5: Mozart playing an electrical guitar.
+
+Image 12
+Model: a group of people are standing in front of a crowd.
+CIDEr: 0.0065
+Reference 1: The lip of pitcher is on the same side as the handle
+Reference 2: A pitcher contains milk.
+Reference 3: A pitcher with the pour spout facing the handle
+Reference 4: The lip of pitcher is on the same side as the handle.
+Reference 5: A glass jug with a pour spout at the top over the handle.
+
+Image 57
+Model: a group of people are walking through the snow.
+CIDEr: 0.1486
+Reference 1: A selection of fruit including a blue apple.
+Reference 2: A blue apple with an orange and bananas.
+Reference 3: A selection of fruit including a blue apple.
+Reference 4: A group of fruit including a blue apple.
+Reference 5: A blue apple is sitting on the table with other fruit.
+
+Image 327
+Model: a white dog with a red collar is running through the grass.
+CIDEr: 0.0041
+Reference 1: A gorilla is eating honey combs
+Reference 2: A gorilla is high in some tree branches, feasting on honeycombs.
+Reference 3: a gorilla is snacking on a honeycomb secured to a tree
+Reference 4: A gorilla is eating honey combs.
+Reference 5: A giant ape in the jungle has long blond hair on it's head.
+

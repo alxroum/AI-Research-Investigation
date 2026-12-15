@@ -44,39 +44,46 @@ image with the model description and all provided references in the visualizer.
 Use `python experiment.py --show-existing` to display captions from the saved
 text report against WHOOPS without running the model again.
 
-## Compare training strategies
+## Compare training and test datasets
 
-Train the two comparison checkpoints once:
+Train two independent captioners once, each using only its own dataset's
+training split:
 
 ```powershell
 python research_study.py --action train
 ```
 
-This trains a common-only captioner, then fine-tunes a copy using common plus
-WHOOPS training data. Checkpoints and the exact held-out split indices are
-saved, so the following evaluation commands do not train:
+Flickr8k is split 80/10/10 and WHOOPS 70/15/15 into train/validation/test.
+Each model's vocabulary is built only from its training captions. Checkpoints
+and exact held-out indices are saved, so these four commands evaluate without
+training:
 
 ```powershell
-python research_study.py --action evaluate --case whoops-common
 python research_study.py --action evaluate --case common-common
-python research_study.py --action evaluate --case whoops-combined
+python research_study.py --action evaluate --case whoops-whoops
+python research_study.py --action evaluate --case common-whoops
+python research_study.py --action evaluate --case whoops-common
 ```
 
-These are: common-trained model on WHOOPS; common-trained model on Flickr8k;
-and combined-trained model on WHOOPS. The two WHOOPS cases use the same held-out
-images. Once both have been evaluated, the summary reports their BLEU-1/BLEU-4
-difference. These scores indicate n-gram overlap with references, not necessarily
-semantic accuracy. Evaluation loads the saved captioner and does not train it;
-it still runs frozen VGG16 feature extraction and caption inference.
-
-The script uses Flickr8k 80/10/10 and WHOOPS 70/15/15 splits. The existing
-checkpoints can be evaluated too: if no split metadata exists, the script adopts
-the test image indices recorded in the existing result JSON files.
+The cases are train-common/test-common, train-WHOOPS/test-WHOOPS,
+train-common/test-WHOOPS, and train-WHOOPS/test-common. The two models are
+compared on the same held-out images for each test dataset. Once both cases for
+a test dataset have been evaluated, the summary reports the metric deltas for
+WHOOPS-trained versus common-trained. Each prediction gets an individual CIDEr
+score in JSON and text output; the summary includes mean CIDEr and BLEU-1/BLEU-4.
+CIDEr is designed for image-caption evaluation against multiple references;
+higher indicates greater reference-caption agreement, not necessarily semantic
+accuracy. Scores are on an approximately 0-to-10 scale. The implementation
+lowercases and normalizes punctuation before scoring. CIDEr's IDF weights are
+computed from the evaluation references, so compare models on the same held-out
+split rather than comparing raw scores across Flickr8k and WHOOPS.
+Evaluation loads the saved captioner and does not train it; it still runs frozen
+VGG16 feature extraction and caption inference.
 
 Check `research_results/evaluations/<run-id>/summary.json` for results. Each
 case writes its own JSON and text predictions in that folder. To train and
-evaluate all cases together, use `--action all`. A smaller run for testing the
-pipeline is:
+evaluate all four cases together, use `--action all`. A smaller run for testing
+the pipeline is:
 
 ```powershell
 python research_study.py --action train --max-common-images 100 --max-whoops-images 100 --epochs 1

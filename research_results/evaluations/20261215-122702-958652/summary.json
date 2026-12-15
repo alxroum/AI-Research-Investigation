@@ -1,0 +1,17 @@
+{
+  "run_id": "20261215-122702-958652",
+  "scores": {
+    "common-common": {
+      "bleu_1": 0.5470507544581619,
+      "bleu_4": 0.12323155197340639,
+      "cider": 0.25475077404830937
+    }
+  },
+  "result_files": {
+    "common-common": {
+      "json": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\20261215-122702-958652\\common-common.json",
+      "text": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\20261215-122702-958652\\common-common.txt"
+    }
+  },
+  "training_domain_deltas": {}
+}
