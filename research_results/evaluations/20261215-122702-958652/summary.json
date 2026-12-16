@@ -5,13 +5,51 @@
       "bleu_1": 0.5470507544581619,
       "bleu_4": 0.12323155197340639,
       "cider": 0.25475077404830937
+    },
+    "whoops-whoops": {
+      "bleu_1": 0.3452685421994885,
+      "bleu_4": 0.03327778390231542,
+      "cider": 0.11221332286820633
+    },
+    "whoops-common": {
+      "bleu_1": 0.4331148613998703,
+      "bleu_4": 0.035094311169397874,
+      "cider": 0.04258960561721558
+    },
+    "common-whoops": {
+      "bleu_1": 0.38161838161838163,
+      "bleu_4": 0.0336150035686081,
+      "cider": 0.08574932896731442
     }
   },
   "result_files": {
     "common-common": {
       "json": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\20261215-122702-958652\\common-common.json",
       "text": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\20261215-122702-958652\\common-common.txt"
+    },
+    "whoops-whoops": {
+      "json": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\20261215-122702-958652\\whoops-whoops.json",
+      "text": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\20261215-122702-958652\\whoops-whoops.txt"
+    },
+    "whoops-common": {
+      "json": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\20261215-122702-958652\\whoops-common.json",
+      "text": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\20261215-122702-958652\\whoops-common.txt"
+    },
+    "common-whoops": {
+      "json": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\20261215-122702-958652\\common-whoops.json",
+      "text": "C:\\Users\\alxro\\Desktop\\Files\\school\\2026-27 Senior Year\\Intro to AI\\Project 2\\AI-Research-Investigation\\research_results\\evaluations\\20261215-122702-958652\\common-whoops.txt"
     }
   },
-  "training_domain_deltas": {}
+  "training_domain_deltas": {
+    "common-test": {
+      "cider": -0.21216116843109378,
+      "bleu_1": -0.11393589305829155,
+      "bleu_4": -0.08813724080400852
+    },
+    "whoops-test": {
+      "cider": 0.026463993900891908,
+      "bleu_1": -0.03634983941889314,
+      "bleu_4": -0.00033721966629268046
+    }
+  }
 }
